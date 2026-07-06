@@ -1,0 +1,43 @@
+.hero-bg {
+  background-image: url('/bg1.svg');
+  background-position: center;
+  background-size: cover;
+}
+
+ .finalCta {
+   font-size: 32px !important;
+   width: 60%;
+   margin: 0 auto 20px;
+ }
+
+ .finalCta2 {
+   font-size: 19px !important;
+   width: 40%;
+   margin: 0 auto 20px;
+ }
+
+ @media (max-width: 768px) {
+
+   h1 {
+     font-size: 32px !important;
+   }
+
+   .mobileTop {
+     margin-top: -40px;
+   }
+
+   .finalCta {
+     font-size: 20px !important;
+     width: 100%;
+   }
+
+   .finalCta2 {
+     font-size: 19px !important;
+     width: 100%;
+   }
+
+   .contactanos {
+     width: 110px !important;
+     font-size: 13px !important;
+   }
+ }

@@ -1,0 +1,671 @@
+@import 'tailwindcss';
+@import './custom.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --spacing-6xl: 75rem;
+  --container-screen-2xl: 83.75rem;
+
+  --shadow-service: 0px 3px 20px 0px #8e9ca90d;
+  --shadow-deatail_shadow: 0px 20px 80px 0px #68758d26;
+  --shadow-dark-md: rgba(145, 158, 171, 0.2) 0px 0px 2px 0px,
+    rgba(145, 158, 171, 0.12) 0px 12px 24px -4px;
+
+  --transition-duration-150: 150ms;
+
+  --spacing-25: 25rem;
+  --spacing-29: 28rem;
+  --spacing-45: 45rem;
+  --spacing-50: 50rem;
+  --spacing-94: 22.5rem;
+  --spacing-120: 120rem;
+  --spacing-6_25: 6.25rem;
+  --spacing-70\%: 70%;
+  --spacing-40\%: 40%;
+  --spacing-30\%: 30%;
+  --spacing-60\%: 60%;
+  --spacing-8_5: 8.5rem;
+  --spacing-3_75: 3.75rem;
+
+  --height-150: 750px;
+  --height-6_25: 6.25rem;
+
+  --leading-extra-loose: 2.5;
+  --leading-2_5: 2.5rem;
+
+  --inset-5\%: 5%;
+  --inset-35\%: 35%;
+
+  --z-index-1: 1;
+  --z-index-2: 2;
+  --z-index-999: 999;
+
+  --color-primary: #2f73f2;
+  --color-secondary: #547593;
+  --color-midnight_text: #102d47;
+  --color-grey: #668199;
+  --color-border: #ccd7e1;
+  --color-success: #3cd278;
+  --color-section: #f8fafc;
+  --color-darkmode: #081738;
+  --color-darklight: #000f30;
+  --color-dark_border: #224767;
+  --color-Sky-blue-mist: #c0d5fb;
+
+  --background-image-gradient-radial: radial-gradient(var(--tw-gradient-stops));
+  --background-image-gradient-conic: conic-gradient(from 180deg at 50% 50%,
+      var(--tw-gradient-stops));
+}
+
+/*
+  The default border color has changed to `currentColor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+@layer base {
+
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  @apply overflow-x-hidden;
+}
+
+@layer base {
+  section {
+    @apply py-16;
+  }
+}
+
+.margin_top {
+  @apply md:mt-[6.25rem] mt-0;
+}
+
+/* Slick Slider */
+.slick-slide,
+.portfolio_slide {
+  @apply focus-visible:outline-0!;
+}
+
+.slick-dots li.slick-active button:before {
+  @apply opacity-100! text-primary! w-4! h-4!;
+}
+
+.slick-dots li button:before {
+  @apply text-base! text-[#BBC8D5]! opacity-100!;
+}
+
+/* Portfolio Slider Arrows */
+.slider-container .slick-prev,
+.slider-container .slick-next {
+  z-index: 10;
+  width: 50px;
+  height: 50px;
+  background: rgba(47, 115, 242, 0.9);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.slider-container .slick-prev:hover,
+.slider-container .slick-next:hover {
+  background: rgba(47, 115, 242, 1);
+  transform: scale(1.1);
+}
+
+.slider-container .slick-prev {
+  left: -25px;
+}
+
+.slider-container .slick-next {
+  right: -25px;
+}
+
+.slider-container .slick-prev:before,
+.slider-container .slick-next:before {
+  content: '';
+  display: none;
+}
+
+.slider-container .slick-prev svg,
+.slider-container .slick-next svg {
+  width: 24px;
+  height: 24px;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .slider-container .slick-prev {
+    left: 10px;
+  }
+
+  .slider-container .slick-next {
+    right: 10px;
+  }
+}
+
+/* Productos Slider - Flechas más grandes */
+.productos-slider .slick-prev,
+.productos-slider .slick-next {
+  z-index: 10;
+  width: 60px;
+  height: 60px;
+  background: rgba(47, 115, 242, 0.9);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.productos-slider .slick-prev {
+  left: -30px;
+}
+
+.productos-slider .slick-next {
+  right: -30px;
+}
+
+.productos-slider .slick-prev:before,
+.productos-slider .slick-next:before {
+  content: '';
+  display: none;
+}
+
+.productos-slider .slick-prev svg,
+.productos-slider .slick-next svg {
+  width: 40px;
+  height: 40px;
+  color: white;
+}
+
+/* Separar bullets 20px de la imagen */
+.productos-slider .slick-slider {
+  margin-bottom: 0;
+}
+
+.productos-slider .slick-list {
+  margin-bottom: 20px;
+}
+
+.productos-slider .slick-dots {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+  position: relative;
+  bottom: auto;
+}
+
+@media (max-width: 768px) {
+
+  .productos-slider .slick-prev,
+  .productos-slider .slick-next {
+    top: auto;
+    bottom: 0;
+    transform: translateY(50%);
+  }
+
+  .productos-slider .slick-prev {
+    left: 0;
+  }
+
+  .productos-slider .slick-next {
+    right: 0;
+    left: auto;
+  }
+}
+
+.blog-details p,
+.blog-details hr {
+  @apply mb-8;
+}
+
+.blog-details hr {
+  @apply border-border dark:border-dark_border;
+}
+
+.blog-details strong {
+  @apply font-bold dark:text-white;
+}
+
+.blog-details ul {
+  @apply mb-8 list-inside list-disc space-y-3;
+}
+
+.blog-details ol {
+  @apply mb-8 list-inside list-decimal space-y-3;
+}
+
+.blog-details h1 {
+  @apply mb-8 text-3xl font-bold text-midnight_text dark:text-white sm:text-4xl md:text-[40px] md:leading-[1.28];
+}
+
+.blog-details h2 {
+  @apply mb-8 text-2xl font-bold text-midnight_text dark:text-white sm:text-3xl md:text-[35px] md:leading-[1.28];
+}
+
+.blog-details h3 {
+  @apply mb-6 text-2xl font-bold dark:text-white sm:text-[28px] sm:leading-[40px];
+}
+
+/* Shiny Text Animation */
+@keyframes shiny {
+  0% {
+    background-position: 200% center;
+  }
+
+  100% {
+    background-position: -200% center;
+  }
+}
+
+.shiny-text {
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline-block;
+  animation: shiny 3s linear infinite;
+}
+
+.logos svg {
+  width: 250px !important;
+}
+
+/* Hero Fly Animation */
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.heroFly {
+  position: absolute;
+  top: -26px;
+  left: 124px;
+  right: 0;
+  /* bottom: 0; */
+  width: 231px;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Hero section background gradient */
+.bg-inicio-gradient {
+  background: #3a82c9;
+  background: linear-gradient(158deg, rgb(7 26 43) 0%, rgb(0 91 180) 95%);
+}
+
+/* Services section background */
+.bg-services-section {
+  background: rgb(7 26 43);
+}
+
+/* Services card background */
+.bg-services-card {
+  background: #0c1736;
+  border: 1px solid #1e336b;
+}
+
+/* Contactanos button */
+.contactanos {
+  border-radius: 4px;
+  border: none;
+  color: #FFFFFF;
+  text-align: center;
+  width: 150px;
+  transition: all 0.5s;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.contactanos span {
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  transition: 0.5s;
+}
+
+.contactanos span:after {
+  content: '\00bb';
+  position: absolute;
+  opacity: 0;
+  top: 0;
+  right: -20px;
+  transition: 0.5s;
+}
+
+.contactanos:hover span {
+  padding-right: 25px;
+}
+
+.contactanos:hover span:after {
+  opacity: 1;
+  right: 0;
+}
+
+.bg-fire {
+  background: linear-gradient(145deg, rgb(0 0 0) 0%, rgb(25 12 1) 100%);
+  border-color: rgb(67 16 0);
+}
+
+/* Link Pack emprendedor en el header (sin hover por ahora) */
+.fire {
+  background: #ad1a1a;
+  background: linear-gradient(90deg, rgba(173, 26, 26, 1) 0%, rgb(175 97 0) 100%);
+  border: none;
+  color: white;
+}
+
+.emprendedor {
+  padding: 8px 8px;
+  border-radius: 7px;
+  border: 1px solid #d6180b;
+  background: #ad1a1a;
+  background: linear-gradient(90deg, rgba(173, 26, 26, 1) 0%, rgb(175 97 0) 100%);
+}
+
+.emprendedor:hover {
+  color: inherit;
+}
+
+.dark .emprendedor:hover {
+  color: white;
+}
+
+/* Subrayado hover izquierda → derecha (Nuestros productos, Portafolio) */
+.header-link-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0;
+  background: var(--color-primary, #2f73f2);
+  transition: width 0.25s ease;
+}
+
+.header-link-underline:hover::after {
+  width: 100%;
+}
+
+/* Pack emprendedor: sin animación AOS en mobile para h2 y p */
+@media (max-width: 767px) {
+  .pack-no-aos-mobile .no-aos-mobile {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Ocultar badge de reCAPTCHA */
+.grecaptcha-badge {
+  visibility: hidden !important;
+  opacity: 0 !important;
+  display: none !important;
+}
+
+
+
+.bgRibbon {
+  background: #9f2d22;
+}
+
+.translate-y-\[-12\%\] {
+  --tw-translate-y: -12%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.-rotate-\[20deg\] {
+  --tw-rotate: -20deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.rotate-45 {
+  --tw-rotate: 45deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.before\:absolute::before {
+  content: var(--tw-content);
+  position: absolute;
+}
+
+.before\:left-0::before {
+  content: var(--tw-content);
+  left: 0px;
+}
+
+.before\:top-0::before {
+  content: var(--tw-content);
+  top: 0px;
+}
+
+.before\:border-4::before {
+  content: var(--tw-content);
+  border-width: 4px;
+}
+
+.before\:border-light::before {
+  content: var(--tw-content);
+
+  border-color: rgb(89 22 17);
+}
+
+.after\:absolute::after {
+  content: var(--tw-content);
+  position: absolute;
+}
+
+.after\:bottom-0::after {
+  content: var(--tw-content);
+  bottom: 0px;
+}
+
+.after\:right-0::after {
+  content: var(--tw-content);
+  right: 0px;
+}
+
+.after\:border-4::after {
+  content: var(--tw-content);
+  border-width: 4px;
+}
+
+.after\:border-light::after {
+  content: var(--tw-content);
+  z-index: -1;
+  border-color: rgb(89 22 17);
+}
+
+.w-60 {
+  width: 15rem;
+}
+
+.-right-14 {
+  right: -3.5rem;
+}
+
+/* Modal Pack Emprendedor: borde inputs #963010 */
+.contact-modal--pack input,
+.contact-modal--pack textarea {
+  border-color: #963010;
+}
+
+.contact-modal--pack input:focus,
+.contact-modal--pack textarea:focus {
+  border-color: #963010;
+  outline: none;
+}
+
+/* ─── Pack Emprendedor – Premium Animations ─── */
+@keyframes shimmer-btn {
+  0% {
+    left: -100%;
+  }
+
+  100% {
+    left: 200%;
+  }
+}
+
+@keyframes blob-float {
+
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  33% {
+    transform: translate(30px, -50px) scale(1.05);
+  }
+
+  66% {
+    transform: translate(-20px, 20px) scale(0.95);
+  }
+}
+
+@keyframes pulse-glow {
+
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+
+  50% {
+    opacity: 0.8;
+  }
+}
+
+@keyframes feature-fade-in {
+  from {
+    opacity: 0;
+    transform: translateX(-12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.pack-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.pack-blob--1 {
+  width: 350px;
+  height: 350px;
+  background: radial-gradient(circle, #e85d04 0%, transparent 70%);
+  top: -80px;
+  left: -100px;
+  animation: blob-float 15s ease-in-out infinite;
+}
+
+.pack-blob--2 {
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, #963010 0%, transparent 70%);
+  bottom: -60px;
+  right: -80px;
+  animation: blob-float 18s ease-in-out infinite reverse;
+  animation-delay: -5s;
+}
+
+.pack-card-premium {
+  position: relative;
+  background: linear-gradient(160deg, rgba(20, 8, 2, 0.95) 0%, rgba(40, 15, 5, 0.9) 50%, rgba(15, 5, 2, 0.95) 100%);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(232, 93, 4, 0.2);
+  box-shadow:
+    0 0 40px rgba(150, 48, 16, 0.15),
+    0 25px 50px -12px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+}
+
+.pack-card-premium:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    0 0 60px rgba(150, 48, 16, 0.25),
+    0 30px 60px -12px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.pack-cta-btn {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(90deg, #ad1a1a 0%, #e85d04 50%, #ff8c00 100%);
+  background-size: 200% auto;
+  transition: all 0.4s ease;
+}
+
+.pack-cta-btn:hover {
+  background-position: right center;
+  transform: scale(1.03);
+  box-shadow: 0 8px 25px rgba(232, 93, 4, 0.4);
+}
+
+.pack-cta-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25), transparent);
+  animation: shimmer-btn 3s ease-in-out infinite;
+}
+
+.pack-price-gradient {
+  background: linear-gradient(135deg, #fff 40%, #ff8c00 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.pack-feature-item {
+  transition: transform 0.2s ease, background 0.2s ease;
+  border-radius: 8px;
+  padding: 6px 8px;
+  margin: -6px -8px;
+}
+
+.pack-feature-item:hover {
+  transform: translateX(4px);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.pack-check-icon {
+  background: linear-gradient(135deg, #e85d04 0%, #963010 100%);
+  box-shadow: 0 0 10px rgba(232, 93, 4, 0.3);
+}
+
+.emprendedor-section {
+  background: radial-gradient(ellipse at 20% 50%, rgba(20, 8, 2, 1) 0%, #030918 60%);
+  position: relative;
+  overflow: hidden;
+}
