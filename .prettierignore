@@ -1,0 +1,2 @@
+# Tailwind v4 usa sintaxis especial (ej: opacity-100!) que Prettier rompe
+src/app/globals.css
