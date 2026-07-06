@@ -118,28 +118,7 @@ const Footer: FC = () => {
               </div>
             </div>
           </div>
-          <div className='md:col-span-4 col-span-12 border-t md:border-none border-solid border-dark_border sm:flex items-center justify-end md:min-h-25 py-10 shrink-0'>
-            <div className='md:w-3/4 w-full sm:text-start text-center'>
-              <span className='font-bold text-white pb-4 inline-block text-2xl'>
-                Suscríbete al boletín
-              </span>
-              <p className='text-MistyBlue text-base pb-7 text-white/50'>
-                Mantente actualizado con las últimas tendencias y productos
-              </p>
-              <form className='newsletter-form flex rounded-lg sm:w-full w-3/4 sm:mx-0 mx-auto'>
-                <input
-                  type='email'
-                  placeholder='Email*'
-                  className='p-4 text-base border-transparent rounded-s-lg rounded-e-none! outline-0 focus:border-primary dark:focus:border-primary w-[calc(100%_-_137px)] flex bg-white dark:bg-midnight_text dark:text-white dark:border-solid dark:border dark:border-border_color'
-                />
-                <button
-                  type='submit'
-                  className='p-[0.625rem] text-base font-medium bg-primary text-white border-none cursor-pointer rounded-e-lg outline-0 text-center w-[8.5625rem] hover:bg-blue-700 hover:shadow-none'>
-                  Suscribirse
-                </button>
-              </form>
-            </div>
-          </div>
+
         </div>
       </div>
       <div className='text-center gap-4 md:gap-0 flex-wrap p-7 border-t border-solid border-dark_border'>
