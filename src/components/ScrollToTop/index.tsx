@@ -30,7 +30,7 @@ export default function ScrollToTop() {
   }, []);
 
   return (
-    <div className="fixed bottom-24 right-8 z-999 flex flex-col items-center gap-1">
+    <div className="fixed bottom-6 right-[70px] z-999 flex flex-col items-center gap-1">
       {isVisible && (
         <>
           <span className="text-[10px] text-midnight_text dark:text-white/80 font-medium uppercase tracking-wide">Go to top</span>

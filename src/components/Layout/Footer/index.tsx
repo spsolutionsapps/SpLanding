@@ -153,7 +153,7 @@ const Footer: FC = () => {
         </div>
         <div>
           <p className='text-base text-white/50'>
-            © Todos los derechos reservados. SP Solutions
+              © Todos los derechos reservados. SP Solutions
           </p>
         </div>
       </div>
