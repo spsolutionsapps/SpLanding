@@ -1,9 +1,8 @@
 'use client'
 
-import React, { useState } from 'react'
+import React from 'react'
 import ShinyText from '@/components/TextAnimations/ShinyText'
 import { Icon } from '@iconify/react'
-import ContactModal from '@/components/Home/ContactModal'
 
 const planFeatures = [
   { text: 'Diseño responsive de landing page', icon: 'solar:monitor-smartphone-bold-duotone' },
@@ -15,10 +14,7 @@ const planFeatures = [
   { text: 'Certificado SSL + Cuentas de correo', icon: 'solar:shield-check-bold-duotone' },
 ]
 
-const PACK_TITLE = 'Quiero el Pack Emprendedor'
-
 export default function PackEmprendedor() {
-  const [isModalOpen, setIsModalOpen] = useState(false)
 
   return (
     <section
@@ -151,26 +147,19 @@ export default function PackEmprendedor() {
                 </ul>
 
                 {/* CTA Button */}
-                <button
-                  type="button"
-                  onClick={() => setIsModalOpen(true)}
+                <a
+                  href="https://wa.me/5491125657495"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="pack-cta-btn block w-full text-center py-4 px-6 rounded-xl font-bold text-white text-base border-0 cursor-pointer"
                 >
                   🚀 Quiero el Pack Emprendedor!
-                </button>
+                </a>
               </div>
             </div>
           </div>
         </div>
       </div>
-
-      <ContactModal
-        isOpen={isModalOpen}
-        onClose={() => setIsModalOpen(false)}
-        title={PACK_TITLE}
-        defaultAsunto={PACK_TITLE}
-        variant="pack"
-      />
     </section>
   )
 }

@@ -3,14 +3,11 @@
 import React, { useState } from 'react'
 import Image from 'next/image'
 import { Icon } from '@iconify/react'
-import ContactModal from '@/components/Home/ContactModal'
 import Portfolio from '@/components/SharedComponent/portfollio'
 import { getImgPath } from '@/utils/image'
 
 export default function PackEmprendedorPage() {
-  const [isModalOpen, setIsModalOpen] = useState(false)
   const [openFaq, setOpenFaq] = useState<number | null>(null)
-  const PACK_TITLE = 'Quiero mi Pack Emprendedor'
 
   const features = [
     { icon: 'mdi:web', title: 'Diseño web personalizado', desc: 'Diseño único adaptado a tu marca.' },
@@ -46,13 +43,15 @@ export default function PackEmprendedorPage() {
                 Por solo $200.000 pesos, finales.
               </p>
               <div className="flex flex-wrap gap-4 mb-10">
-                <button
-                  onClick={() => setIsModalOpen(true)}
+                <a
+                  href="https://wa.me/5491125657495"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="fire px-8 py-4 rounded-xl font-bold flex items-center gap-2 transition-all transform hover:scale-105"
                 >
                   ¡Quiero mi Pack Emprendedor!
                   <Icon icon="mdi:arrow-right" className="text-xl" />
-                </button>
+                </a>
 
               </div>
               <div className="flex flex-wrap gap-6 text-sm text-gray-500 dark:text-gray-400">
@@ -175,13 +174,15 @@ export default function PackEmprendedorPage() {
                 Una web profesional, hecha a tu medida,  sin que tengas que aprender nada raro.
               </p>
               <div className="flex flex-wrap justify-center gap-6">
-                <button
-                  onClick={() => setIsModalOpen(true)}
+                <a
+                  href="https://wa.me/5491125657495"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className=" fire hover:bg-yellow-300 text-midnight_text px-10 py-4 rounded-xl font-bold flex items-center gap-2 transition-all transform hover:scale-105"
                 >
                   Quiero el Pack Emprendedor
                   <Icon icon="mdi:arrow-right" />
-                </button>
+                </a>
 
               </div>
             </div>
@@ -211,14 +212,6 @@ export default function PackEmprendedorPage() {
           ))}
         </div>
       </div>
-
-      <ContactModal
-        isOpen={isModalOpen}
-        onClose={() => setIsModalOpen(false)}
-        title={PACK_TITLE}
-        defaultAsunto={PACK_TITLE}
-        variant="pack"
-      />
     </div>
   )
 }
