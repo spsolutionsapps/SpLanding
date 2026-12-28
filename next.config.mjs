@@ -20,6 +20,13 @@ const nextConfig = {
     qualities: [75, 100],
   },
   trailingSlash: true,
+  async rewrites() {
+    return [
+      // Servir la landing estática de sublisolutions en /sublisolutions/
+      { source: '/sublisolutions', destination: '/sublisolutions/index.html' },
+      { source: '/sublisolutions/', destination: '/sublisolutions/index.html' },
+    ];
+  },
   env: {
     NEXT_PUBLIC_BASE_PATH: basePath,
   },
