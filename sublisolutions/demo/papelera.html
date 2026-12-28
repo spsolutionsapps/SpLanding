@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es" data-user="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2747">
+<title>Papelera · TorcuatoSublimacion (DEMO)</title>
+<script src="assets/js/theme.js"></script>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-nav="papelera" data-title="Papelera">
+<div class="app-shell" id="appShell">
+    <div class="main">
+        <main class="content">
+
+            <div class="card">
+                <h2 style="margin:0">Papelera</h2>
+                <p class="card-sub">Los tickets eliminados no aparecen en los listados ni en el seguimiento público.
+                    Podés restaurarlos o eliminarlos definitivamente (esta última acción no se puede deshacer).</p>
+            </div>
+
+            <div class="card">
+                <div class="table-wrap">
+                    <table class="data">
+                        <thead>
+                            <tr>
+                                <th>Número</th><th>Título</th><th>Cliente</th><th>Estado</th>
+                                <th>Eliminado</th><th>Por</th><th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="num-tk">TK-1032</td>
+                                <td>Banderas de Argentina</td>
+                                <td>Textil Norte SRL</td>
+                                <td><span class="badge muted">En impresión</span></td>
+                                <td>16/12/2026 14:32</td>
+                                <td>SEBASTIAN</td>
+                                <td>
+                                    <div class="btn-row">
+                                        <form class="inline-form" method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                                            <input type="hidden" name="action" value="restore">
+                                            <input type="hidden" name="id" value="1032">
+                                            <input type="hidden" name="redirect" value="papelera.html">
+                                            <button class="btn btn-ok btn-sm" type="submit"
+                                                    data-confirm="¿Restaurar el ticket TK-1032? Volverá a la lista de pedidos activos.">Restaurar</button>
+                                        </form>
+                                        <button class="btn btn-bad btn-sm" type="button"
+                                                data-modal-open="purge1032">Eliminar definitivamente</button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="num-tk">TK-1031</td>
+                                <td>Stickers troquelados</td>
+                                <td>Gimnasio FitZone</td>
+                                <td><span class="badge muted">En cola de impresión</span></td>
+                                <td>15/12/2026 09:10</td>
+                                <td>SEBASTIAN</td>
+                                <td>
+                                    <div class="btn-row">
+                                        <form class="inline-form" method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                                            <input type="hidden" name="action" value="restore">
+                                            <input type="hidden" name="id" value="1031">
+                                            <input type="hidden" name="redirect" value="papelera.html">
+                                            <button class="btn btn-ok btn-sm" type="submit"
+                                                    data-confirm="¿Restaurar el ticket TK-1031? Volverá a la lista de pedidos activos.">Restaurar</button>
+                                        </form>
+                                        <button class="btn btn-bad btn-sm" type="button"
+                                                data-modal-open="purge1031">Eliminar definitivamente</button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Modal de eliminación definitiva · TK-1032 -->
+            <div class="modal-backdrop" id="purge1032">
+                <div class="modal">
+                    <h3>Eliminar definitivamente</h3>
+                    <p class="modal-sub text-danger">
+                        Esta acción borrará el ticket, su historial y sus archivos de forma permanente.
+                        NO se podrá recuperar desde la aplicación.
+                    </p>
+                    <div class="modal-list">
+                        <div><span>Número</span><strong>TK-1032</strong></div>
+                        <div><span>Título</span><strong>Banderas de Argentina</strong></div>
+                        <div><span>Cliente</span><strong>Textil Norte SRL</strong></div>
+                    </div>
+                    <form method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                        <input type="hidden" name="action" value="purge">
+                        <input type="hidden" name="id" value="1032">
+                        <input type="hidden" name="redirect" value="papelera.html">
+                        <div class="check-row">
+                            <input type="checkbox" id="cb1032" required data-enable-submit>
+                            <label for="cb1032" style="margin:0">Entiendo que esta acción es irreversible</label>
+                        </div>
+                        <div class="modal-actions">
+                            <button class="btn btn-ghost" type="button" data-modal-close>CANCELAR</button>
+                            <button class="btn btn-bad" type="submit" disabled>ELIMINAR DEFINITIVAMENTE</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Modal de eliminación definitiva · TK-1031 -->
+            <div class="modal-backdrop" id="purge1031">
+                <div class="modal">
+                    <h3>Eliminar definitivamente</h3>
+                    <p class="modal-sub text-danger">
+                        Esta acción borrará el ticket, su historial y sus archivos de forma permanente.
+                        NO se podrá recuperar desde la aplicación.
+                    </p>
+                    <div class="modal-list">
+                        <div><span>Número</span><strong>TK-1031</strong></div>
+                        <div><span>Título</span><strong>Stickers troquelados</strong></div>
+                        <div><span>Cliente</span><strong>Gimnasio FitZone</strong></div>
+                    </div>
+                    <form method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                        <input type="hidden" name="action" value="purge">
+                        <input type="hidden" name="id" value="1031">
+                        <input type="hidden" name="redirect" value="papelera.html">
+                        <div class="check-row">
+                            <input type="checkbox" id="cb1031" required data-enable-submit>
+                            <label for="cb1031" style="margin:0">Entiendo que esta acción es irreversible</label>
+                        </div>
+                        <div class="modal-actions">
+                            <button class="btn btn-ghost" type="button" data-modal-close>CANCELAR</button>
+                            <button class="btn btn-bad" type="submit" disabled>ELIMINAR DEFINITIVAMENTE</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+<div class="overlay" id="overlay"></div>
+<script src="assets/js/demo.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

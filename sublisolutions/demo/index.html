@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1220">
+<title>Ingresar · TorcuatoSublimacion (DEMO)</title>
+<link rel="stylesheet" href="assets/css/app.css">
+<style>
+    .demo-login-note{margin-top:14px;padding:10px 12px;border-radius:10px;background:rgba(255,183,3,.14);
+        border:1px solid rgba(255,183,3,.5);font-size:.8rem;line-height:1.4;color:#f4e6c2;text-align:left}
+    .demo-login-note b{color:#ffca5a}
+    .demo-ribbon{position:absolute;top:16px;left:50%;transform:translateX(-50%);background:#ffb703;color:#3a2a00;
+        font-size:.7rem;font-weight:800;letter-spacing:.14em;padding:5px 12px;border-radius:999px;z-index:5}
+</style>
+</head>
+<body>
+<div class="login-page">
+    <span class="demo-ribbon">VERSIÓN DEMO</span>
+    <form class="login-card" method="get" action="dashboard.html" autocomplete="off">
+        <img class="login-logo" src="logo-torcuato.png" alt="TorcuatoSublimacion">
+        <p class="login-sub">Sistema de gestión de producción</p>
+        <label for="usuario">Usuario</label>
+        <input type="text" id="usuario" name="usuario" value="sebastian" autocapitalize="none" autocomplete="username">
+        <label for="password">Contraseña</label>
+        <input type="password" id="password" name="password" value="demo1234" autocomplete="current-password">
+        <button class="btn btn-lg btn-block mt-2" type="submit">Ingresar</button>
+        <p class="small mt-2" style="text-align:center"><a href="#" data-demo-block="En la versión DEMO no hace falta recuperar la contraseña.">Olvidé mi contraseña</a></p>
+        <div class="demo-login-note">
+            <b>Demostración:</b> el acceso ya viene completo. Entrá con cualquier usuario y contraseña para
+            recorrer la app. Los datos que ves son de ejemplo y <b>no se guarda nada</b>.
+        </div>
+    </form>
+</div>
+</body>
+</html>

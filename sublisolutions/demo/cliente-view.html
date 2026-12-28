@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es" data-user="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2747">
+<title>Cliente · TorcuatoSublimacion (DEMO)</title>
+<script src="assets/js/theme.js"></script>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-nav="clientes" data-title="Cliente">
+<div class="app-shell" id="appShell">
+    <div class="main">
+        <main class="content">
+
+            <div class="row row-between mb-1">
+                <a class="btn btn-ghost btn-sm" href="clientes.html">‹ Volver a clientes</a>
+            </div>
+
+            <div class="card">
+                <div class="tv-hero-top">
+                    <div class="tv-hero-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M16 20v-1.6a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20"/><circle cx="9.5" cy="7.5" r="3.2"/><path d="M18 8.5a3 3 0 0 1 0 6"/></svg>
+                    </div>
+
+                    <div class="tv-hero-info">
+                        <div class="tv-hero-head">
+                            <h2 class="tv-hero-title">Imprenta San Martín</h2>
+                            <div class="tv-chips">
+                                <span class="badge done">Activo</span>
+                                <span class="badge muted">2 tickets</span>
+                            </div>
+                        </div>
+                        <p class="tv-hero-sub muted small">
+                            Contacto: Martín Gómez · WhatsApp: 11 5555-1234 · Mail: ventas@impsanmartin.com.ar
+                        </p>
+                    </div>
+
+                    <div class="tv-hero-actions btn-row">
+                        <a class="btn btn-ok btn-sm" href="https://wa.me/1155551234?text=Hola%20Imprenta%20San%20Mart%C3%ADn!" target="_blank" rel="noopener">
+                            <svg class="btn-icon" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.9 7L4 20l1-4.1A8 8 0 1 1 20 12Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></svg>
+                            WhatsApp
+                        </a>
+                        <a class="btn btn-ghost btn-sm" href="mailto:ventas@impsanmartin.com.ar">
+                            <svg class="btn-icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+                            Mail
+                        </a>
+                        <button class="btn btn-ghost btn-sm" type="button" data-modal-open="modalClienteEdit">
+                            <svg class="btn-icon" viewBox="0 0 24 24"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                            Editar
+                        </button>
+                        <a class="btn btn-sm" href="ticket-new.html">
+                            <svg class="btn-icon" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+                            Nuevo ticket
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="row row-between mb-1">
+                    <h2 style="margin:0">Tickets del cliente</h2>
+                    <span class="muted small">2 tickets</span>
+                </div>
+
+                <div class="table-wrap">
+                    <table class="data">
+                        <thead>
+                            <tr>
+                                <th>Ticket</th><th>Trabajo</th><th>Estado</th>
+                                <th>Entrega</th><th class="num"></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><a class="num-tk" href="ticket-view.html">TK-1042</a></td>
+                                <td>Banners de lona 3×1 m</td>
+                                <td>
+                                    <span class="badge pending">En cola de impresión</span>
+                                    <span class="badge ok">Faltan 2 días hábiles</span>
+                                </td>
+                                <td>22/12/2026</td>
+                                <td class="num"><a href="ticket-view.html">Ver</a></td>
+                            </tr>
+                            <tr>
+                                <td><a class="num-tk" href="ticket-view.html">TK-1036</a></td>
+                                <td>Flyers A5 full color</td>
+                                <td>
+                                    <span class="badge warning">En control</span>
+                                </td>
+                                <td>19/12/2026</td>
+                                <td class="num"><a href="ticket-view.html">Ver</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="row row-between">
+                    <div>
+                        <h2 style="margin:0">Zona del cliente</h2>
+                        <p class="muted small mb-0">Dar de baja no borra al cliente: deja de aparecer en la agenda y sus tickets quedan intactos.</p>
+                    </div>
+                    <form method="post" action="actions.php" data-confirm="¿Dar de baja a este cliente?">
+                        <input type="hidden" name="action" value="cliente_toggle">
+                        <input type="hidden" name="id" value="1">
+                        <input type="hidden" name="redirect" value="cliente-view.html">
+                        <button class="btn btn-bad btn-sm" type="submit" data-demo-block="En la versión DEMO no se guardan datos.">Dar de baja</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- ================== MODAL: EDITAR CLIENTE ================== -->
+            <div class="modal-backdrop" id="modalClienteEdit">
+                <div class="modal" role="dialog" aria-modal="true" aria-labelledby="cliEditTitle">
+                    <h3 id="cliEditTitle">Editar cliente</h3>
+                    <p class="modal-sub">Modificá los datos de contacto del cliente.</p>
+                    <form method="post" action="actions.php">
+                        <input type="hidden" name="action" value="cliente_update">
+                        <input type="hidden" name="id" value="1">
+                        <input type="hidden" name="redirect" value="cliente-view.html">
+
+                        <div class="grid-2">
+                            <div>
+                                <label for="cliv-nombre">Nombre <span class="req">*</span></label>
+                                <input id="cliv-nombre" type="text" name="nombre" required maxlength="80" autocomplete="off" value="Imprenta San Martín">
+                            </div>
+                            <div>
+                                <label for="cliv-apellido">Apellido</label>
+                                <input id="cliv-apellido" type="text" name="apellido" maxlength="80" autocomplete="off" value="">
+                            </div>
+                        </div>
+
+                        <label for="cliv-whatsapp">WhatsApp</label>
+                        <input id="cliv-whatsapp" type="tel" name="whatsapp" maxlength="40" inputmode="tel" autocomplete="off" value="11 5555-1234">
+                        <div class="hint">Con código de país para que el enlace de WhatsApp funcione (ej. 5491123456789).</div>
+
+                        <label for="cliv-email">Mail</label>
+                        <input id="cliv-email" type="email" name="email" maxlength="120" inputmode="email" autocomplete="off" value="ventas@impsanmartin.com.ar">
+
+                        <div class="modal-actions">
+                            <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
+                            <button class="btn btn-ok" type="submit" data-demo-block="En la versión DEMO no se guardan datos.">Guardar cambios</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+<div class="overlay" id="overlay"></div>
+<script src="assets/js/demo.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es" data-user="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2747">
+<title>Clientes · TorcuatoSublimacion (DEMO)</title>
+<script src="assets/js/theme.js"></script>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-nav="clientes" data-title="Clientes">
+<div class="app-shell" id="appShell">
+    <div class="main">
+        <main class="content">
+
+            <div class="kpi-grid clientes-kpi-grid mb-1">
+                <div class="kpi k-cli-on">
+                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.6a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20"/><circle cx="9.5" cy="7.5" r="3.2"/><path d="M18 8.5a3 3 0 0 1 0 6"/></svg></span>
+                    <div class="kpi-num">5</div>
+                    <div class="kpi-lbl">Clientes activos</div>
+                </div>
+                <div class="kpi k-cli-wa">
+                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.9 7L4 20l1-4.1A8 8 0 1 1 20 12Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></svg></span>
+                    <div class="kpi-num">5</div>
+                    <div class="kpi-lbl">Con WhatsApp</div>
+                </div>
+                <div class="kpi k-cli-mail">
+                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>
+                    <div class="kpi-num">4</div>
+                    <div class="kpi-lbl">Con mail</div>
+                </div>
+                <div class="kpi k-cli-off">
+                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M6 6l12 12"/></svg></span>
+                    <div class="kpi-num">1</div>
+                    <div class="kpi-lbl">Dados de baja</div>
+                </div>
+            </div>
+
+            <div class="card" data-modal-auto="">
+                <div class="clientes-toolbar">
+                    <form method="get" class="clientes-search" role="search">
+                        <input type="search" name="q" value="" placeholder="Buscar por nombre, WhatsApp o mail…" aria-label="Buscar cliente" autocomplete="off">
+                        <button class="btn btn-ghost" type="submit">Buscar</button>
+                    </form>
+                    <button class="btn" type="button" data-modal-open="modalCliente">＋ Cliente</button>
+                </div>
+
+                <div class="table-wrap">
+                    <table class="data">
+                        <thead>
+                            <tr>
+                                <th>Cliente</th><th>WhatsApp</th><th>Mail</th>
+                                <th class="num">Tickets</th><th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <a class="clientes-name" href="cliente-view.html">Imprenta San Martín</a>
+                                </td>
+                                <td>
+                                    <a class="clientes-wa" href="https://wa.me/1155551234" target="_blank" rel="noopener">11 5555-1234</a>
+                                </td>
+                                <td>
+                                    <a href="mailto:ventas@impsanmartin.com.ar">ventas@impsanmartin.com.ar</a>
+                                </td>
+                                <td class="num">2</td>
+                                <td class="clientes-actions-cell">
+                                    <div class="clientes-actions">
+                                        <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                            <span>Nuevo ticket</span>
+                                        </a>
+                                        <button class="btn btn-ghost btn-sm" type="button"
+                                                data-modal-open="modalClienteEdit" data-cliente-edit
+                                                data-id="1"
+                                                data-nombre="Imprenta San Martín"
+                                                data-apellido=""
+                                                data-whatsapp="11 5555-1234"
+                                                data-email="ventas@impsanmartin.com.ar">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                            <span>Editar</span>
+                                        </button>
+                                        <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                                aria-label="Dar de baja Imprenta San Martín"
+                                                title="Dar de baja"
+                                                data-cliente-toggle data-id="1"
+                                                data-nombre="Imprenta San Martín" data-activo="1">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <a class="clientes-name" href="cliente-view.html">Colegio Belgrano</a>
+                                </td>
+                                <td>
+                                    <a class="clientes-wa" href="https://wa.me/1155552211" target="_blank" rel="noopener">11 5555-2211</a>
+                                </td>
+                                <td>
+                                    <a href="mailto:admin@colegiobelgrano.edu.ar">admin@colegiobelgrano.edu.ar</a>
+                                </td>
+                                <td class="num">2</td>
+                                <td class="clientes-actions-cell">
+                                    <div class="clientes-actions">
+                                        <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                            <span>Nuevo ticket</span>
+                                        </a>
+                                        <button class="btn btn-ghost btn-sm" type="button"
+                                                data-modal-open="modalClienteEdit" data-cliente-edit
+                                                data-id="2"
+                                                data-nombre="Colegio Belgrano"
+                                                data-apellido=""
+                                                data-whatsapp="11 5555-2211"
+                                                data-email="admin@colegiobelgrano.edu.ar">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                            <span>Editar</span>
+                                        </button>
+                                        <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                                aria-label="Dar de baja Colegio Belgrano"
+                                                title="Dar de baja"
+                                                data-cliente-toggle data-id="2"
+                                                data-nombre="Colegio Belgrano" data-activo="1">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <a class="clientes-name" href="cliente-view.html">Gimnasio FitZone</a>
+                                </td>
+                                <td>
+                                    <a class="clientes-wa" href="https://wa.me/1155557788" target="_blank" rel="noopener">11 5555-7788</a>
+                                </td>
+                                <td>
+                                    <a href="mailto:contacto@fitzone.com.ar">contacto@fitzone.com.ar</a>
+                                </td>
+                                <td class="num">2</td>
+                                <td class="clientes-actions-cell">
+                                    <div class="clientes-actions">
+                                        <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                            <span>Nuevo ticket</span>
+                                        </a>
+                                        <button class="btn btn-ghost btn-sm" type="button"
+                                                data-modal-open="modalClienteEdit" data-cliente-edit
+                                                data-id="3"
+                                                data-nombre="Gimnasio FitZone"
+                                                data-apellido=""
+                                                data-whatsapp="11 5555-7788"
+                                                data-email="contacto@fitzone.com.ar">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                            <span>Editar</span>
+                                        </button>
+                                        <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                                aria-label="Dar de baja Gimnasio FitZone"
+                                                title="Dar de baja"
+                                                data-cliente-toggle data-id="3"
+                                                data-nombre="Gimnasio FitZone" data-activo="1">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <a class="clientes-name" href="cliente-view.html">Estudio Contable Pérez</a>
+                                </td>
+                                <td>
+                                    <a class="clientes-wa" href="https://wa.me/1155559090" target="_blank" rel="noopener">11 5555-9090</a>
+                                </td>
+                                <td>
+                                    <a href="mailto:hola@estudioperez.com.ar">hola@estudioperez.com.ar</a>
+                                </td>
+                                <td class="num">1</td>
+                                <td class="clientes-actions-cell">
+                                    <div class="clientes-actions">
+                                        <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                            <span>Nuevo ticket</span>
+                                        </a>
+                                        <button class="btn btn-ghost btn-sm" type="button"
+                                                data-modal-open="modalClienteEdit" data-cliente-edit
+                                                data-id="4"
+                                                data-nombre="Estudio Contable Pérez"
+                                                data-apellido=""
+                                                data-whatsapp="11 5555-9090"
+                                                data-email="hola@estudioperez.com.ar">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                            <span>Editar</span>
+                                        </button>
+                                        <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                                aria-label="Dar de baja Estudio Contable Pérez"
+                                                title="Dar de baja"
+                                                data-cliente-toggle data-id="4"
+                                                data-nombre="Estudio Contable Pérez" data-activo="1">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <a class="clientes-name" href="cliente-view.html">Club Atlético Tigre</a>
+                                </td>
+                                <td>
+                                    <a class="clientes-wa" href="https://wa.me/1155554433" target="_blank" rel="noopener">11 5555-4433</a>
+                                </td>
+                                <td>
+                                    <a href="mailto:indumentaria@catigre.com.ar">indumentaria@catigre.com.ar</a>
+                                </td>
+                                <td class="num">1</td>
+                                <td class="clientes-actions-cell">
+                                    <div class="clientes-actions">
+                                        <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                            <span>Nuevo ticket</span>
+                                        </a>
+                                        <button class="btn btn-ghost btn-sm" type="button"
+                                                data-modal-open="modalClienteEdit" data-cliente-edit
+                                                data-id="5"
+                                                data-nombre="Club Atlético Tigre"
+                                                data-apellido=""
+                                                data-whatsapp="11 5555-4433"
+                                                data-email="indumentaria@catigre.com.ar">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                            <span>Editar</span>
+                                        </button>
+                                        <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                                aria-label="Dar de baja Club Atlético Tigre"
+                                                title="Dar de baja"
+                                                data-cliente-toggle data-id="5"
+                                                data-nombre="Club Atlético Tigre" data-activo="1">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <a class="clientes-name" href="cliente-view.html">Textil Norte SRL</a>
+                                    <span class="badge muted">Dado de baja</span>
+                                </td>
+                                <td>
+                                    <a class="clientes-wa" href="https://wa.me/1155556677" target="_blank" rel="noopener">11 5555-6677</a>
+                                </td>
+                                <td>
+                                    <a href="mailto:compras@textilnorte.com.ar">compras@textilnorte.com.ar</a>
+                                </td>
+                                <td class="num">2</td>
+                                <td class="clientes-actions-cell">
+                                    <div class="clientes-actions">
+                                        <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                            <span>Nuevo ticket</span>
+                                        </a>
+                                        <button class="btn btn-ghost btn-sm" type="button"
+                                                data-modal-open="modalClienteEdit" data-cliente-edit
+                                                data-id="6"
+                                                data-nombre="Textil Norte SRL"
+                                                data-apellido=""
+                                                data-whatsapp="11 5555-6677"
+                                                data-email="compras@textilnorte.com.ar">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                            <span>Editar</span>
+                                        </button>
+                                        <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                                aria-label="Reactivar Textil Norte SRL"
+                                                title="Reactivar"
+                                                data-cliente-toggle data-id="6"
+                                                data-nombre="Textil Norte SRL" data-activo="0">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 4v4h4"/></svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="muted small mt-1">Mostrando 6 de 6 clientes.</p>
+
+                <p class="muted small mb-0"><a href="clientes.html">Ver clientes dados de baja (1)</a></p>
+            </div>
+
+            <!-- ================== MODAL: NUEVO CLIENTE ================== -->
+            <div class="modal-backdrop" id="modalCliente">
+                <div class="modal" role="dialog" aria-modal="true" aria-labelledby="cliTitle">
+                    <h3 id="cliTitle">Nuevo cliente</h3>
+                    <p class="modal-sub">Cargá los datos de contacto para asociarlo a sus tickets.</p>
+                    <form method="post" action="actions.php">
+                        <input type="hidden" name="action" value="cliente_add">
+                        <input type="hidden" name="redirect" value="clientes.html">
+
+                        <div class="grid-2">
+                            <div>
+                                <label for="cli-nombre">Nombre <span class="req">*</span></label>
+                                <input id="cli-nombre" type="text" name="nombre" required maxlength="80" autocomplete="off" placeholder="Ej.: Juan">
+                            </div>
+                            <div>
+                                <label for="cli-apellido">Apellido</label>
+                                <input id="cli-apellido" type="text" name="apellido" maxlength="80" autocomplete="off" placeholder="Ej.: Pérez">
+                            </div>
+                        </div>
+
+                        <label for="cli-whatsapp">WhatsApp</label>
+                        <input id="cli-whatsapp" type="tel" name="whatsapp" maxlength="40" inputmode="tel" autocomplete="off" placeholder="Ej.: 5491123456789">
+                        <div class="hint">Con código de país para que el enlace de WhatsApp funcione (ej. 5491123456789).</div>
+
+                        <label for="cli-email">Mail</label>
+                        <input id="cli-email" type="email" name="email" maxlength="120" inputmode="email" autocomplete="off" placeholder="cliente@mail.com">
+
+                        <div class="modal-actions">
+                            <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
+                            <button class="btn btn-ok" type="submit" data-demo-block="En la versión DEMO no se guardan datos.">Guardar cliente</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- ================== MODAL: EDITAR CLIENTE ================== -->
+            <div class="modal-backdrop" id="modalClienteEdit">
+                <div class="modal" role="dialog" aria-modal="true" aria-labelledby="cliEditTitle">
+                    <h3 id="cliEditTitle">Editar cliente</h3>
+                    <p class="modal-sub">Modificá los datos de contacto del cliente.</p>
+                    <form method="post" action="actions.php">
+                        <input type="hidden" name="action" value="cliente_update">
+                        <input type="hidden" name="id">
+                        <input type="hidden" name="redirect" value="clientes.html">
+
+                        <div class="grid-2">
+                            <div>
+                                <label for="cli-edit-nombre">Nombre <span class="req">*</span></label>
+                                <input id="cli-edit-nombre" type="text" name="nombre" required maxlength="80" autocomplete="off">
+                            </div>
+                            <div>
+                                <label for="cli-edit-apellido">Apellido</label>
+                                <input id="cli-edit-apellido" type="text" name="apellido" maxlength="80" autocomplete="off">
+                            </div>
+                        </div>
+
+                        <label for="cli-edit-whatsapp">WhatsApp</label>
+                        <input id="cli-edit-whatsapp" type="tel" name="whatsapp" maxlength="40" inputmode="tel" autocomplete="off">
+
+                        <label for="cli-edit-email">Mail</label>
+                        <input id="cli-edit-email" type="email" name="email" maxlength="120" inputmode="email" autocomplete="off">
+
+                        <div class="modal-actions">
+                            <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
+                            <button class="btn btn-ok" type="submit" data-demo-block="En la versión DEMO no se guardan datos.">Guardar cambios</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- ================== MODAL: BAJA / REACTIVAR CLIENTE ================== -->
+            <div class="modal-backdrop" id="modalClienteBaja">
+                <div class="modal fin-delete-modal" role="alertdialog" aria-modal="true" aria-labelledby="cliBajaTitle">
+                    <div class="fin-warning-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M12 3 2.8 19h18.4L12 3Z"/><path d="M12 9v4m0 3h.01"/></svg>
+                    </div>
+                    <h3 id="cliBajaTitle">¿Dar de baja este cliente?</h3>
+                    <p class="modal-sub" id="cliBajaSub">Deja de aparecer en la agenda. Sus tickets no se modifican.</p>
+                    <form method="post" action="actions.php">
+                        <input type="hidden" name="action" value="cliente_toggle">
+                        <input type="hidden" name="id" value="">
+                        <input type="hidden" name="redirect" value="clientes.html">
+                        <div class="modal-actions">
+                            <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
+                            <button class="btn btn-bad" type="submit" id="cliBajaConfirm" data-demo-block="En la versión DEMO no se guardan datos.">Sí, dar de baja</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+<div class="overlay" id="overlay"></div>
+<script src="assets/js/demo.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

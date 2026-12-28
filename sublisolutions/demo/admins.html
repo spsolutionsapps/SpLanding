@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es" data-user="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2747">
+<title>Administradores · TorcuatoSublimacion (DEMO)</title>
+<script src="assets/js/theme.js"></script>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-nav="admins" data-title="Administradores">
+<div class="app-shell" id="appShell">
+    <div class="main">
+        <main class="content">
+
+            <div class="card">
+                <h2 style="margin:0">Usuarios autorizados</h2>
+                <p class="card-sub">Hasta 2 administradores con acceso total (NAHUEL y SEBASTIAN) y usuarios de <strong>Producción</strong> sin límite, que solo pueden ver tickets y hacer el control final y la entrega. Cada uno tiene su usuario y contraseña.</p>
+            </div>
+
+            <div class="card">
+                <div class="table-wrap">
+                    <table class="data">
+                        <thead><tr><th>Nombre</th><th>Usuario</th><th>Rol</th><th>Estado</th><th>Último ingreso</th><th>Acciones</th></tr></thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>SEBASTIAN</strong> (vos)</td>
+                                <td>@sebastian</td>
+                                <td><span class="badge done">Administrador</span></td>
+                                <td><span class="badge done">Activo</span></td>
+                                <td>19/12/2026 08:45</td>
+                                <td>
+                                    <div class="btn-row">
+                                        <button class="btn btn-ghost btn-sm" type="button" data-modal-open="pwd1">Cambiar clave</button>
+                                        <form class="inline-form" method="post" action="actions.php">
+                                            <input type="hidden" name="action" value="admin_recovery">
+                                            <input type="hidden" name="id" value="1">
+                                            <input type="hidden" name="redirect" value="admins.php">
+                                            <button class="btn btn-ghost btn-sm" type="submit"
+                                                    data-demo-block="En la versión DEMO no se guardan datos."
+                                                    data-confirm="¿Generar un código de recuperación nuevo para SEBASTIAN? El código anterior dejará de funcionar.">Código de recuperación</button>
+                                        </form>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>NAHUEL</strong></td>
+                                <td>@nahuel</td>
+                                <td><span class="badge muted">Producción</span></td>
+                                <td><span class="badge done">Activo</span></td>
+                                <td>18/12/2026 17:30</td>
+                                <td>
+                                    <div class="btn-row">
+                                        <button class="btn btn-ghost btn-sm" type="button" data-modal-open="pwd2">Cambiar clave</button>
+                                        <form class="inline-form" method="post" action="actions.php">
+                                            <input type="hidden" name="action" value="admin_recovery">
+                                            <input type="hidden" name="id" value="2">
+                                            <input type="hidden" name="redirect" value="admins.php">
+                                            <button class="btn btn-ghost btn-sm" type="submit"
+                                                    data-demo-block="En la versión DEMO no se guardan datos."
+                                                    data-confirm="¿Generar un código de recuperación nuevo para NAHUEL? El código anterior dejará de funcionar.">Código de recuperación</button>
+                                        </form>
+                                        <form class="inline-form" method="post" action="actions.php">
+                                            <input type="hidden" name="action" value="admin_toggle">
+                                            <input type="hidden" name="id" value="2">
+                                            <input type="hidden" name="redirect" value="admins.php">
+                                            <button class="btn btn-ghost btn-sm" type="submit"
+                                                    data-demo-block="En la versión DEMO no se guardan datos."
+                                                    data-confirm="¿Cambiar el estado de esta cuenta?">Desactivar</button>
+                                        </form>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="modal-backdrop" id="pwd1">
+                <div class="modal">
+                    <h3>Cambiar contraseña de SEBASTIAN</h3>
+                    <form method="post" action="actions.php">
+                        <input type="hidden" name="action" value="admin_password">
+                        <input type="hidden" name="id" value="1">
+                        <input type="hidden" name="redirect" value="admins.php">
+                        <label>Nueva contraseña (mín. 8)</label>
+                        <input type="password" name="password" required minlength="8">
+                        <div class="modal-actions">
+                            <button class="btn btn-ghost" type="button" data-modal-close>CANCELAR</button>
+                            <button class="btn" type="submit" data-demo-block="En la versión DEMO no se guardan datos.">Guardar</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="modal-backdrop" id="pwd2">
+                <div class="modal">
+                    <h3>Cambiar contraseña de NAHUEL</h3>
+                    <form method="post" action="actions.php">
+                        <input type="hidden" name="action" value="admin_password">
+                        <input type="hidden" name="id" value="2">
+                        <input type="hidden" name="redirect" value="admins.php">
+                        <label>Nueva contraseña (mín. 8)</label>
+                        <input type="password" name="password" required minlength="8">
+                        <div class="modal-actions">
+                            <button class="btn btn-ghost" type="button" data-modal-close>CANCELAR</button>
+                            <button class="btn" type="submit" data-demo-block="En la versión DEMO no se guardan datos.">Guardar</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Agregar usuario</h2>
+                <form method="post" action="actions.php" autocomplete="off">
+                    <input type="hidden" name="action" value="admin_add">
+                    <input type="hidden" name="redirect" value="admins.php">
+                    <div class="form-grid">
+                        <div>
+                            <label>Nombre</label>
+                            <input type="text" name="nombre" required maxlength="80">
+                        </div>
+                        <div>
+                            <label>Usuario</label>
+                            <input type="text" name="usuario" required pattern="[A-Za-z0-9._-]{3,30}" maxlength="30" autocapitalize="none">
+                        </div>
+                        <div class="full">
+                            <label>Contraseña (mín. 8)</label>
+                            <input type="password" name="password" required minlength="8">
+                        </div>
+                        <div class="full">
+                            <label>Rol</label>
+                            <select name="rol">
+                                <option value="produccion">Producción (acceso limitado)</option>
+                                <option value="admin">Administrador (acceso total)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="btn mt-2" type="submit" data-demo-block="En la versión DEMO no se guardan datos.">Crear usuario</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <h2>Registro de actividad (auditoría)</h2>
+                <p class="card-sub">Registro inmutable de acciones. No puede editarse ni borrarse desde la interfaz.</p>
+                <div class="table-wrap" style="max-height:460px; overflow-y:auto">
+                    <table class="data">
+                        <thead><tr><th>Fecha</th><th>Administrador</th><th>Acción</th><th>Detalle</th><th>IP</th></tr></thead>
+                        <tbody>
+                            <tr>
+                                <td>19/12/2026 10:12</td>
+                                <td>SEBASTIAN</td>
+                                <td><code>ticket_create</code></td>
+                                <td class="small">Creó el ticket TK-1042 «Banners de lona 3×1 m»</td>
+                                <td class="small muted">190.12.34.56</td>
+                            </tr>
+                            <tr>
+                                <td>19/12/2026 10:05</td>
+                                <td>NAHUEL</td>
+                                <td><code>control_approve</code></td>
+                                <td class="small">Control aprobado del ticket TK-1036</td>
+                                <td class="small muted">190.12.34.78</td>
+                            </tr>
+                            <tr>
+                                <td>19/12/2026 09:40</td>
+                                <td>SEBASTIAN</td>
+                                <td><code>payment_add</code></td>
+                                <td class="small">Registró un pago del ticket TK-1034</td>
+                                <td class="small muted">190.12.34.56</td>
+                            </tr>
+                            <tr>
+                                <td>19/12/2026 09:10</td>
+                                <td>NAHUEL</td>
+                                <td><code>ticket_stage</code></td>
+                                <td class="small">TK-1040 pasó de «Nuevo» a «En cola de sublimación»</td>
+                                <td class="small muted">190.12.34.78</td>
+                            </tr>
+                            <tr>
+                                <td>19/12/2026 08:45</td>
+                                <td>SEBASTIAN</td>
+                                <td><code>login</code></td>
+                                <td class="small">Inicio de sesión correcto</td>
+                                <td class="small muted">190.12.34.56</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+<div class="overlay" id="overlay"></div>
+<script src="assets/js/demo.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

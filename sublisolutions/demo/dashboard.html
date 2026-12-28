@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es" data-user="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2747">
+<title>Panel · TorcuatoSublimacion (DEMO)</title>
+<script src="assets/js/theme.js"></script>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-nav="panel" data-title="Panel">
+<div class="app-shell" id="appShell">
+    <div class="main">
+        <main class="content">
+
+            <div class="kpi-grid mb-1">
+                <a class="kpi k-total" href="tickets.html">
+                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.5 12 3 3 8.5v7L12 21l9-5.5v-7Z"/><path d="m3 8.5 9 5.5 9-5.5"/><path d="M12 21v-7"/></svg></span>
+                    <div class="kpi-num">8</div>
+                    <div class="kpi-lbl">Tickets activos</div>
+                </a>
+                <a class="kpi k-pending kpi--cola_impresion" href="tickets.html?estado=cola_impresion">
+                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.5 12 3 3 8.5v7L12 21l9-5.5v-7Z"/><path d="m3 8.5 9 5.5 9-5.5"/><path d="M12 21v-7"/></svg></span>
+                    <div class="kpi-num">1</div>
+                    <div class="kpi-lbl">En cola de impresión</div>
+                </a>
+                <a class="kpi k-pending kpi--impresion" href="tickets.html?estado=impresion">
+                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.5 12 3 3 8.5v7L12 21l9-5.5v-7Z"/><path d="m3 8.5 9 5.5 9-5.5"/><path d="M12 21v-7"/></svg></span>
+                    <div class="kpi-num">1</div>
+                    <div class="kpi-lbl">En impresión</div>
+                </a>
+                <a class="kpi k-pending kpi--cola_sublimacion" href="tickets.html?estado=cola_sublimacion">
+                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.5 12 3 3 8.5v7L12 21l9-5.5v-7Z"/><path d="m3 8.5 9 5.5 9-5.5"/><path d="M12 21v-7"/></svg></span>
+                    <div class="kpi-num">1</div>
+                    <div class="kpi-lbl">En cola de sublimación</div>
+                </a>
+                <a class="kpi k-production kpi--sublimacion" href="tickets.html?estado=sublimacion">
+                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.5 12 3 3 8.5v7L12 21l9-5.5v-7Z"/><path d="m3 8.5 9 5.5 9-5.5"/><path d="M12 21v-7"/></svg></span>
+                    <div class="kpi-num">1</div>
+                    <div class="kpi-lbl">En sublimación</div>
+                </a>
+                <a class="kpi k-production kpi--corte" href="tickets.html?estado=corte">
+                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.5 12 3 3 8.5v7L12 21l9-5.5v-7Z"/><path d="m3 8.5 9 5.5 9-5.5"/><path d="M12 21v-7"/></svg></span>
+                    <div class="kpi-num">1</div>
+                    <div class="kpi-lbl">En corte</div>
+                </a>
+                <a class="kpi k-production kpi--confeccion" href="tickets.html?estado=confeccion">
+                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.5 12 3 3 8.5v7L12 21l9-5.5v-7Z"/><path d="m3 8.5 9 5.5 9-5.5"/><path d="M12 21v-7"/></svg></span>
+                    <div class="kpi-num">1</div>
+                    <div class="kpi-lbl">En confección</div>
+                </a>
+                <a class="kpi k-warning kpi--control k-control" href="tickets.html?estado=control">
+                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.5 12 3 3 8.5v7L12 21l9-5.5v-7Z"/><path d="m3 8.5 9 5.5 9-5.5"/><path d="M12 21v-7"/></svg></span>
+                    <div class="kpi-num">1</div>
+                    <div class="kpi-lbl">En control</div>
+                </a>
+                <a class="kpi k-ready kpi--listo_entrega" href="tickets.html?estado=listo_entrega">
+                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.5 12 3 3 8.5v7L12 21l9-5.5v-7Z"/><path d="m3 8.5 9 5.5 9-5.5"/><path d="M12 21v-7"/></svg></span>
+                    <div class="kpi-num">1</div>
+                    <div class="kpi-lbl">Listo para entregar</div>
+                </a>
+                <a class="kpi k-done kpi--terminado" href="entregados.html">
+                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.5 12 3 3 8.5v7L12 21l9-5.5v-7Z"/><path d="m3 8.5 9 5.5 9-5.5"/><path d="M12 21v-7"/></svg></span>
+                    <div class="kpi-num">2</div>
+                    <div class="kpi-lbl">Entregados</div>
+                </a>
+                <a class="kpi k-late" href="tickets.html?filtro=demorados">
+                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                    <div class="kpi-num">2</div>
+                    <div class="kpi-lbl">Demorados</div>
+                </a>
+                <a class="kpi k-trash" href="papelera.html">
+                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18"/><path d="M8 6V4.5A1.5 1.5 0 0 1 9.5 3h5A1.5 1.5 0 0 1 16 4.5V6"/><path d="M6 6v13a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V6"/></svg></span>
+                    <div class="kpi-num">2</div>
+                    <div class="kpi-lbl">En papelera</div>
+                </a>
+            </div>
+
+            <div class="card card-alert-warn">
+                <div class="row row-between">
+                    <div>
+                        <h2>Hay 1 pedido pendiente de CONTROL</h2>
+                        <p class="muted small" style="margin:0">Revisá el trabajo completo antes de confirmar la entrega al cliente.</p>
+                    </div>
+                    <a class="btn btn-warn btn-lg" href="control.html">Ir a CONTROL</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="row row-between mb-1">
+                    <h2 style="margin:0">Tickets recientes</h2>
+                    <div class="btn-row">
+                        <a class="btn btn-ghost btn-sm" href="tickets.html">Ver todos</a>
+                        <a class="btn btn-sm" href="ticket-new.html">＋ Nuevo ticket</a>
+                    </div>
+                </div>
+                <div class="table-wrap">
+                <table class="data">
+                    <thead>
+                        <tr>
+                            <th>Ticket</th><th>Título</th><th>Cliente</th><th>Responsable</th>
+                            <th>Estado</th><th>Entrega</th><th>Plazo</th><th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="num-tk">TK-1042</td>
+                            <td><a href="ticket-view.html">Banners de lona 3×1 m</a></td>
+                            <td>Imprenta San Martín</td>
+                            <td>NAHUEL</td>
+                            <td><span class="badge pending">En cola de impresión</span></td>
+                            <td>22/12/2026</td>
+                            <td>—</td>
+                            <td><a class="btn btn-ghost btn-sm btn-icon-only" href="ticket-view.html" title="Ver ticket" aria-label="Ver ticket"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></a></td>
+                        </tr>
+                        <tr>
+                            <td class="num-tk">TK-1041</td>
+                            <td><a href="ticket-view.html">Remeras sublimadas para evento</a></td>
+                            <td>Gimnasio FitZone</td>
+                            <td>SEBASTIAN</td>
+                            <td><span class="badge pending">En impresión</span></td>
+                            <td>21/12/2026</td>
+                            <td>—</td>
+                            <td><a class="btn btn-ghost btn-sm btn-icon-only" href="ticket-view.html" title="Ver ticket" aria-label="Ver ticket"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></a></td>
+                        </tr>
+                        <tr>
+                            <td class="num-tk">TK-1040</td>
+                            <td><a href="ticket-view.html">Banderines de tela institucionales</a></td>
+                            <td>Colegio Belgrano</td>
+                            <td>NAHUEL</td>
+                            <td><span class="badge pending">En cola de sublimación</span></td>
+                            <td>20/12/2026</td>
+                            <td>—</td>
+                            <td><a class="btn btn-ghost btn-sm btn-icon-only" href="ticket-view.html" title="Ver ticket" aria-label="Ver ticket"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></a></td>
+                        </tr>
+                        <tr>
+                            <td class="num-tk">TK-1039</td>
+                            <td><a href="ticket-view.html">Almohadones personalizados</a></td>
+                            <td>Club Atlético Tigre</td>
+                            <td>SEBASTIAN</td>
+                            <td><span class="badge production">En sublimación</span></td>
+                            <td>20/12/2026</td>
+                            <td>—</td>
+                            <td><a class="btn btn-ghost btn-sm btn-icon-only" href="ticket-view.html" title="Ver ticket" aria-label="Ver ticket"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></a></td>
+                        </tr>
+                        <tr>
+                            <td class="num-tk">TK-1038</td>
+                            <td><a href="ticket-view.html">Cortinas blackout medidas</a></td>
+                            <td>Textil Norte SRL</td>
+                            <td>NAHUEL</td>
+                            <td><span class="badge production">En corte</span></td>
+                            <td>17/12/2026</td>
+                            <td><span class="badge late">Demorado</span></td>
+                            <td><a class="btn btn-ghost btn-sm btn-icon-only" href="ticket-view.html" title="Ver ticket" aria-label="Ver ticket"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></a></td>
+                        </tr>
+                        <tr>
+                            <td class="num-tk">TK-1037</td>
+                            <td><a href="ticket-view.html">Uniformes de trabajo bordados</a></td>
+                            <td>Estudio Contable Pérez</td>
+                            <td>SEBASTIAN</td>
+                            <td><span class="badge production">En confección</span></td>
+                            <td>18/12/2026</td>
+                            <td><span class="badge late">Demorado</span></td>
+                            <td><a class="btn btn-ghost btn-sm btn-icon-only" href="ticket-view.html" title="Ver ticket" aria-label="Ver ticket"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></a></td>
+                        </tr>
+                        <tr>
+                            <td class="num-tk">TK-1036</td>
+                            <td><a href="ticket-view.html">Flyers A5 full color</a></td>
+                            <td>Imprenta San Martín</td>
+                            <td>NAHUEL</td>
+                            <td><span class="badge warning">En control</span></td>
+                            <td>19/12/2026</td>
+                            <td>—</td>
+                            <td><a class="btn btn-ghost btn-sm btn-icon-only" href="ticket-view.html" title="Ver ticket" aria-label="Ver ticket"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></a></td>
+                        </tr>
+                        <tr>
+                            <td class="num-tk">TK-1035</td>
+                            <td><a href="ticket-view.html">Tazas sublimadas con logo</a></td>
+                            <td>Gimnasio FitZone</td>
+                            <td>SEBASTIAN</td>
+                            <td><span class="badge ready">Listo para entregar</span></td>
+                            <td>19/12/2026</td>
+                            <td>—</td>
+                            <td><a class="btn btn-ghost btn-sm btn-icon-only" href="ticket-view.html" title="Ver ticket" aria-label="Ver ticket"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></a></td>
+                        </tr>
+                        <tr>
+                            <td class="num-tk">TK-1034</td>
+                            <td><a href="ticket-view.html">Lona publicitaria 4×2 m</a></td>
+                            <td>Colegio Belgrano</td>
+                            <td>NAHUEL</td>
+                            <td><span class="badge done">Entregado</span></td>
+                            <td>12/12/2026</td>
+                            <td>—</td>
+                            <td><a class="btn btn-ghost btn-sm btn-icon-only" href="ticket-view.html" title="Ver ticket" aria-label="Ver ticket"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></a></td>
+                        </tr>
+                        <tr>
+                            <td class="num-tk">TK-1033</td>
+                            <td><a href="ticket-view.html">Etiquetas textiles</a></td>
+                            <td>Textil Norte SRL</td>
+                            <td>SEBASTIAN</td>
+                            <td><span class="badge done">Entregado</span></td>
+                            <td>10/12/2026</td>
+                            <td>—</td>
+                            <td><a class="btn btn-ghost btn-sm btn-icon-only" href="ticket-view.html" title="Ver ticket" aria-label="Ver ticket"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></a></td>
+                        </tr>
+                    </tbody>
+                </table>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+<div class="overlay" id="overlay"></div>
+<script src="assets/js/demo.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

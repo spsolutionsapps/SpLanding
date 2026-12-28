@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es" data-user="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2747">
+<title>Comprobantes · TorcuatoSublimacion (DEMO)</title>
+<script src="assets/js/theme.js"></script>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-nav="comprobantes" data-title="Comprobantes">
+<div class="app-shell" id="appShell">
+    <div class="main">
+        <main class="content">
+
+            <div class="row row-between mb-1">
+                <div class="row" style="gap:8px">
+                    <a class="btn btn-ghost btn-sm" href="comprobantes.html?mes=2026-11" title="Mes anterior">‹</a>
+                    <strong style="text-transform:capitalize;font-size:1.05rem">diciembre 2026</strong>
+                    <a class="btn btn-ghost btn-sm" href="comprobantes.html?mes=2027-01" title="Mes siguiente">›</a>
+                </div>
+                <form method="get" class="search-form">
+                    <div class="search-group">
+                        <input type="search" name="q" value="" placeholder="Buscar por ticket o cliente…" aria-label="Buscar comprobantes">
+                        <button class="search-go" type="submit" aria-label="Buscar" title="Buscar">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="kpi-grid comprobantes-kpi-grid mb-1">
+                <div class="kpi k-fin-in">
+                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span>
+                    <div class="kpi-num">4</div>
+                    <div class="kpi-lbl">Comprobantes del mes</div>
+                </div>
+                <div class="kpi k-total">
+                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v1.5a2.5 2.5 0 0 0 0 5V17a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3.5a2.5 2.5 0 0 0 0-5V7Z"/><path d="M14 7v10"/></svg></span>
+                    <div class="kpi-num">4</div>
+                    <div class="kpi-lbl">Tickets con comprobante</div>
+                </div>
+                <div class="kpi k-late">
+                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                    <div class="kpi-num">6</div>
+                    <div class="kpi-lbl">Entregados sin comprobante</div>
+                </div>
+            </div>
+
+            <div class="card comp-group">
+                <div class="row row-between comp-group-head">
+                    <div class="row" style="gap:12px;flex-wrap:wrap">
+                        <a class="comp-tk" href="ticket-view.html">TK-1036</a>
+                        <strong>Flyers A5 full color</strong>
+                        <span class="muted">· Imprenta San Martín</span>
+                    </div>
+                    <div class="row" style="gap:12px;align-items:center">
+                        <span class="badge warning">En control</span>
+                        <span class="comp-head-date">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 3v3M16 3v3"/></svg>
+                            Entrega: 19/12/2026
+                        </span>
+                    </div>
+                </div>
+                <ul class="comp-file-list">
+                    <li class="comp-file">
+                        <span class="comp-tag">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.5 12.6 21a5 5 0 0 1-7-7l8.4-8.4a3.4 3.4 0 0 1 4.8 4.8l-8.5 8.5a1.8 1.8 0 0 1-2.6-2.6l7.9-7.9"/></svg>
+                            Comprobante
+                        </span>
+                        <button type="button" class="comp-thumb comp-thumb-img" data-file-preview data-src="logo-torcuato.png" data-kind="image" data-name="comprobante-tk1036.jpg" title="Ver comprobante" aria-label="Ver comprobante-tk1036.jpg">
+                            <img src="logo-torcuato.png" alt="comprobante-tk1036.jpg" loading="lazy">
+                        </button>
+                        <button type="button" class="comp-name comp-name-btn" data-file-preview data-src="logo-torcuato.png" data-kind="image" data-name="comprobante-tk1036.jpg">comprobante-tk1036.jpg</button>
+                        <span class="comp-size">248 KB</span>
+                        <form class="inline-form comp-del" method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                            <input type="hidden" name="action" value="delete_file">
+                            <input type="hidden" name="file_id" value="1">
+                            <input type="hidden" name="redirect" value="comprobantes.html?mes=2026-12">
+                            <button class="btn btn-ghost btn-sm comp-del-btn" type="submit">
+                                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9.5 7V4.8h5V7M6.5 7l.9 13h9.2l.9-13"/></svg>
+                                Quitar
+                            </button>
+                        </form>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="card comp-group">
+                <div class="row row-between comp-group-head">
+                    <div class="row" style="gap:12px;flex-wrap:wrap">
+                        <a class="comp-tk" href="ticket-view.html">TK-1035</a>
+                        <strong>Tazas sublimadas con logo</strong>
+                        <span class="muted">· Gimnasio FitZone</span>
+                    </div>
+                    <div class="row" style="gap:12px;align-items:center">
+                        <span class="badge ready">Listo para entregar</span>
+                        <span class="comp-head-date">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 3v3M16 3v3"/></svg>
+                            Entrega: 19/12/2026
+                        </span>
+                    </div>
+                </div>
+                <ul class="comp-file-list">
+                    <li class="comp-file">
+                        <span class="comp-tag">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.5 12.6 21a5 5 0 0 1-7-7l8.4-8.4a3.4 3.4 0 0 1 4.8 4.8l-8.5 8.5a1.8 1.8 0 0 1-2.6-2.6l7.9-7.9"/></svg>
+                            Comprobante
+                        </span>
+                        <button type="button" class="comp-thumb comp-thumb-img" data-file-preview data-src="logo-torcuato.png" data-kind="image" data-name="comprobante-tk1035.jpg" title="Ver comprobante" aria-label="Ver comprobante-tk1035.jpg">
+                            <img src="logo-torcuato.png" alt="comprobante-tk1035.jpg" loading="lazy">
+                        </button>
+                        <button type="button" class="comp-name comp-name-btn" data-file-preview data-src="logo-torcuato.png" data-kind="image" data-name="comprobante-tk1035.jpg">comprobante-tk1035.jpg</button>
+                        <span class="comp-size">312 KB</span>
+                        <form class="inline-form comp-del" method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                            <input type="hidden" name="action" value="delete_file">
+                            <input type="hidden" name="file_id" value="2">
+                            <input type="hidden" name="redirect" value="comprobantes.html?mes=2026-12">
+                            <button class="btn btn-ghost btn-sm comp-del-btn" type="submit">
+                                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9.5 7V4.8h5V7M6.5 7l.9 13h9.2l.9-13"/></svg>
+                                Quitar
+                            </button>
+                        </form>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="card comp-group">
+                <div class="row row-between comp-group-head">
+                    <div class="row" style="gap:12px;flex-wrap:wrap">
+                        <a class="comp-tk" href="ticket-view.html">TK-1034</a>
+                        <strong>Lona publicitaria 4×2 m</strong>
+                        <span class="muted">· Colegio Belgrano</span>
+                    </div>
+                    <div class="row" style="gap:12px;align-items:center">
+                        <span class="badge done">Entregado</span>
+                        <span class="comp-head-date">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 3v3M16 3v3"/></svg>
+                            Entrega: 12/12/2026
+                        </span>
+                    </div>
+                </div>
+                <ul class="comp-file-list">
+                    <li class="comp-file">
+                        <span class="comp-tag">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.5 12.6 21a5 5 0 0 1-7-7l8.4-8.4a3.4 3.4 0 0 1 4.8 4.8l-8.5 8.5a1.8 1.8 0 0 1-2.6-2.6l7.9-7.9"/></svg>
+                            Comprobante
+                        </span>
+                        <button type="button" class="comp-thumb comp-thumb-img" data-file-preview data-src="logo-torcuato.png" data-kind="image" data-name="comprobante-tk1034.jpg" title="Ver comprobante" aria-label="Ver comprobante-tk1034.jpg">
+                            <img src="logo-torcuato.png" alt="comprobante-tk1034.jpg" loading="lazy">
+                        </button>
+                        <button type="button" class="comp-name comp-name-btn" data-file-preview data-src="logo-torcuato.png" data-kind="image" data-name="comprobante-tk1034.jpg">comprobante-tk1034.jpg</button>
+                        <span class="comp-size">156 KB</span>
+                        <form class="inline-form comp-del" method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                            <input type="hidden" name="action" value="delete_file">
+                            <input type="hidden" name="file_id" value="3">
+                            <input type="hidden" name="redirect" value="comprobantes.html?mes=2026-12">
+                            <button class="btn btn-ghost btn-sm comp-del-btn" type="submit">
+                                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9.5 7V4.8h5V7M6.5 7l.9 13h9.2l.9-13"/></svg>
+                                Quitar
+                            </button>
+                        </form>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="card comp-group">
+                <div class="row row-between comp-group-head">
+                    <div class="row" style="gap:12px;flex-wrap:wrap">
+                        <a class="comp-tk" href="ticket-view.html">TK-1033</a>
+                        <strong>Etiquetas textiles</strong>
+                        <span class="muted">· Textil Norte SRL</span>
+                    </div>
+                    <div class="row" style="gap:12px;align-items:center">
+                        <span class="badge done">Entregado</span>
+                        <span class="comp-head-date">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 3v3M16 3v3"/></svg>
+                            Entrega: 10/12/2026
+                        </span>
+                    </div>
+                </div>
+                <ul class="comp-file-list">
+                    <li class="comp-file">
+                        <span class="comp-tag">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.5 12.6 21a5 5 0 0 1-7-7l8.4-8.4a3.4 3.4 0 0 1 4.8 4.8l-8.5 8.5a1.8 1.8 0 0 1-2.6-2.6l7.9-7.9"/></svg>
+                            Comprobante
+                        </span>
+                        <button type="button" class="comp-thumb comp-thumb-img" data-file-preview data-src="logo-torcuato.png" data-kind="image" data-name="comprobante-tk1033.jpg" title="Ver comprobante" aria-label="Ver comprobante-tk1033.jpg">
+                            <img src="logo-torcuato.png" alt="comprobante-tk1033.jpg" loading="lazy">
+                        </button>
+                        <button type="button" class="comp-name comp-name-btn" data-file-preview data-src="logo-torcuato.png" data-kind="image" data-name="comprobante-tk1033.jpg">comprobante-tk1033.jpg</button>
+                        <span class="comp-size">204 KB</span>
+                        <form class="inline-form comp-del" method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                            <input type="hidden" name="action" value="delete_file">
+                            <input type="hidden" name="file_id" value="4">
+                            <input type="hidden" name="redirect" value="comprobantes.html?mes=2026-12">
+                            <button class="btn btn-ghost btn-sm comp-del-btn" type="submit">
+                                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9.5 7V4.8h5V7M6.5 7l.9 13h9.2l.9-13"/></svg>
+                                Quitar
+                            </button>
+                        </form>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- ================== VISOR DE ARCHIVOS ================== -->
+            <div class="modal-backdrop" id="modalFilePreview">
+                <div class="modal modal-img">
+                    <h3 data-preview-name>Archivo</h3>
+                    <img class="comp-modal-img" data-preview-img alt="" hidden>
+                    <embed data-preview-pdf type="application/pdf" hidden>
+                    <div class="modal-actions">
+                        <a class="btn btn-ghost" data-preview-download href="#">Descargar</a>
+                        <button class="btn" type="button" data-modal-close>Cerrar</button>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+<div class="overlay" id="overlay"></div>
+<script src="assets/js/demo.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

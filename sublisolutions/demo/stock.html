@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="es" data-user="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2747">
+<title>Stock · TorcuatoSublimacion (DEMO)</title>
+<script src="assets/js/theme.js"></script>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-nav="stock" data-title="Stock">
+<div class="app-shell" id="appShell">
+    <div class="main">
+        <main class="content">
+
+            <div class="card">
+                <div class="stock-toolbar">
+                    <input id="st-items-q" type="search" class="stock-search" placeholder="Buscar insumo…" aria-label="Buscar insumo" autocomplete="off">
+                    <button class="btn" type="button" data-modal-open="modalStockMov" data-stock-mov data-tipo="ingreso">＋ Entrada</button>
+                </div>
+
+                <div class="stock-chips" role="group" aria-label="Filtrar por categoría">
+                    <button class="stock-filter is-on" type="button" data-stock-cat="" aria-pressed="true">Todas</button>
+                    <button class="stock-filter" type="button" data-stock-cat="Vinilo" aria-pressed="false">Vinilo</button>
+                    <button class="stock-filter" type="button" data-stock-cat="Papel" aria-pressed="false">Papel</button>
+                    <button class="stock-filter" type="button" data-stock-cat="Tinta" aria-pressed="false">Tinta</button>
+                    <button class="stock-filter" type="button" data-stock-cat="Indumentaria" aria-pressed="false">Indumentaria</button>
+                    <button class="stock-filter" type="button" data-stock-cat="Otro" aria-pressed="false">Otro</button>
+                </div>
+
+                <div class="stock-chips stock-signals" role="group" aria-label="Filtrar por estado del inventario">
+                    <button class="stock-filter is-on" type="button" data-stock-sig="" aria-pressed="true">Todos</button>
+                    <button class="stock-filter stock-sig is-cero is-hot" type="button" data-stock-sig="cero" aria-pressed="false">
+                        En cero · 1
+                    </button>
+                    <button class="stock-filter stock-sig is-bajo is-warn" type="button" data-stock-sig="bajo" aria-pressed="false">
+                        Bajo mínimo · 2
+                    </button>
+                    <button class="stock-filter stock-sig is-hoy" type="button" data-stock-sig="hoy" aria-pressed="false">
+                        Movidos hoy · 1
+                    </button>
+                </div>
+
+                <div id="st-items">
+                    <section class="stock-group" data-stock-group>
+                        <h2>Vinilo</h2>
+                        <div class="stock-row" data-stock-row
+                             data-search="vinilo sublimable 1,60 m vinilo"
+                             data-cat="Vinilo"
+                             data-zero="0"
+                             data-low="0"
+                             data-today="0">
+                            <button class="stock-row-name" type="button"
+                                    data-modal-open="modalStockFicha" data-stock-ficha
+                                    data-id="1"
+                                    data-nombre="Vinilo sublimable 1,60 m"
+                                    data-categoria="Vinilo"
+                                    data-unidad="rollo"
+                                    data-minimo="5"
+                                    data-stock="12 rollo"
+                                    data-zero="0"
+                                    data-activo="1">
+                                Vinilo sublimable 1,60 m
+                            </button>
+                            <p class="stock-row-qty ">
+                                <span class="stock-num">12</span>
+                                <span class="stock-unit">rollo</span>
+                            </p>
+                            <div class="stock-step">
+                                <form class="stock-inline" method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                                    <input type="hidden" name="action" value="stock_mov_add">
+                                    <input type="hidden" name="tipo" value="egreso">
+                                    <input type="hidden" name="item_id" value="1">
+                                    <input type="hidden" name="redirect" value="stock.html">
+                                    <label class="visually-hidden" for="sti-1">Cantidad de Vinilo sublimable 1,60 m (salida)</label>
+                                    <input id="sti-1" class="stock-inline-qty" type="number"
+                                           name="cantidad" step="0.001" min="0.001" required inputmode="decimal"
+                                           autocomplete="off" placeholder="rollo">
+                                    <button class="stock-inline-go" type="submit" title="Registrar salida (Enter)" aria-label="Registrar salida de Vinilo sublimable 1,60 m">↵</button>
+                                </form>
+                                <button class="is-out" type="button"
+                                        aria-label="Registrar salida de Vinilo sublimable 1,60 m"
+                                        data-modal-open="modalStockMov" data-stock-mov
+                                        data-item="1" data-tipo="egreso"
+                                        data-nombre="Vinilo sublimable 1,60 m">−</button>
+                                <button class="is-in" type="button"
+                                        aria-label="Registrar entrada de Vinilo sublimable 1,60 m"
+                                        data-modal-open="modalStockMov" data-stock-mov
+                                        data-item="1" data-tipo="ingreso"
+                                        data-nombre="Vinilo sublimable 1,60 m">+</button>
+                            </div>
+                        </div>
+                        <div class="stock-row" data-stock-row
+                             data-search="vinilo sublimable 1,10 m vinilo"
+                             data-cat="Vinilo"
+                             data-zero="0"
+                             data-low="1"
+                             data-today="0">
+                            <button class="stock-row-name" type="button"
+                                    data-modal-open="modalStockFicha" data-stock-ficha
+                                    data-id="2"
+                                    data-nombre="Vinilo sublimable 1,10 m"
+                                    data-categoria="Vinilo"
+                                    data-unidad="rollo"
+                                    data-minimo="5"
+                                    data-stock="2 rollo"
+                                    data-zero="0"
+                                    data-activo="1">
+                                Vinilo sublimable 1,10 m
+                            </button>
+                            <p class="stock-row-qty is-low">
+                                <span class="stock-num">2</span>
+                                <span class="stock-unit">rollo</span>
+                            </p>
+                            <div class="stock-step">
+                                <form class="stock-inline" method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                                    <input type="hidden" name="action" value="stock_mov_add">
+                                    <input type="hidden" name="tipo" value="egreso">
+                                    <input type="hidden" name="item_id" value="2">
+                                    <input type="hidden" name="redirect" value="stock.html">
+                                    <label class="visually-hidden" for="sti-2">Cantidad de Vinilo sublimable 1,10 m (salida)</label>
+                                    <input id="sti-2" class="stock-inline-qty" type="number"
+                                           name="cantidad" step="0.001" min="0.001" required inputmode="decimal"
+                                           autocomplete="off" placeholder="rollo">
+                                    <button class="stock-inline-go" type="submit" title="Registrar salida (Enter)" aria-label="Registrar salida de Vinilo sublimable 1,10 m">↵</button>
+                                </form>
+                                <button class="is-out" type="button"
+                                        aria-label="Registrar salida de Vinilo sublimable 1,10 m"
+                                        data-modal-open="modalStockMov" data-stock-mov
+                                        data-item="2" data-tipo="egreso"
+                                        data-nombre="Vinilo sublimable 1,10 m">−</button>
+                                <button class="is-in" type="button"
+                                        aria-label="Registrar entrada de Vinilo sublimable 1,10 m"
+                                        data-modal-open="modalStockMov" data-stock-mov
+                                        data-item="2" data-tipo="ingreso"
+                                        data-nombre="Vinilo sublimable 1,10 m">+</button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="stock-group" data-stock-group>
+                        <h2>Papel</h2>
+                        <div class="stock-row" data-stock-row
+                             data-search="papel transfer a3 papel"
+                             data-cat="Papel"
+                             data-zero="0"
+                             data-low="0"
+                             data-today="1">
+                            <button class="stock-row-name" type="button"
+                                    data-modal-open="modalStockFicha" data-stock-ficha
+                                    data-id="3"
+                                    data-nombre="Papel transfer A3"
+                                    data-categoria="Papel"
+                                    data-unidad="hoja"
+                                    data-minimo="100"
+                                    data-stock="180 hoja"
+                                    data-zero="0"
+                                    data-activo="1">
+                                Papel transfer A3
+                            </button>
+                            <p class="stock-row-qty ">
+                                <span class="stock-num">180</span>
+                                <span class="stock-unit">hoja</span>
+                            </p>
+                            <div class="stock-step">
+                                <form class="stock-inline" method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                                    <input type="hidden" name="action" value="stock_mov_add">
+                                    <input type="hidden" name="tipo" value="egreso">
+                                    <input type="hidden" name="item_id" value="3">
+                                    <input type="hidden" name="redirect" value="stock.html">
+                                    <label class="visually-hidden" for="sti-3">Cantidad de Papel transfer A3 (salida)</label>
+                                    <input id="sti-3" class="stock-inline-qty" type="number"
+                                           name="cantidad" step="0.001" min="0.001" required inputmode="decimal"
+                                           autocomplete="off" placeholder="hoja">
+                                    <button class="stock-inline-go" type="submit" title="Registrar salida (Enter)" aria-label="Registrar salida de Papel transfer A3">↵</button>
+                                </form>
+                                <button class="is-out" type="button"
+                                        aria-label="Registrar salida de Papel transfer A3"
+                                        data-modal-open="modalStockMov" data-stock-mov
+                                        data-item="3" data-tipo="egreso"
+                                        data-nombre="Papel transfer A3">−</button>
+                                <button class="is-in" type="button"
+                                        aria-label="Registrar entrada de Papel transfer A3"
+                                        data-modal-open="modalStockMov" data-stock-mov
+                                        data-item="3" data-tipo="ingreso"
+                                        data-nombre="Papel transfer A3">+</button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="stock-group" data-stock-group>
+                        <h2>Tinta</h2>
+                        <div class="stock-row" data-stock-row
+                             data-search="tinta sublimática cyan tinta"
+                             data-cat="Tinta"
+                             data-zero="1"
+                             data-low="0"
+                             data-today="0">
+                            <button class="stock-row-name" type="button"
+                                    data-modal-open="modalStockFicha" data-stock-ficha
+                                    data-id="4"
+                                    data-nombre="Tinta sublimática cyan"
+                                    data-categoria="Tinta"
+                                    data-unidad="unidad"
+                                    data-minimo="2"
+                                    data-stock="0 unidad"
+                                    data-zero="1"
+                                    data-activo="1">
+                                Tinta sublimática cyan
+                            </button>
+                            <p class="stock-row-qty is-zero">
+                                <span class="stock-num">0</span>
+                                <span class="stock-unit">unidad</span>
+                            </p>
+                            <div class="stock-step">
+                                <form class="stock-inline" method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                                    <input type="hidden" name="action" value="stock_mov_add">
+                                    <input type="hidden" name="tipo" value="egreso">
+                                    <input type="hidden" name="item_id" value="4">
+                                    <input type="hidden" name="redirect" value="stock.html">
+                                    <label class="visually-hidden" for="sti-4">Cantidad de Tinta sublimática cyan (salida)</label>
+                                    <input id="sti-4" class="stock-inline-qty" type="number"
+                                           name="cantidad" step="0.001" min="0.001" required inputmode="decimal"
+                                           autocomplete="off" placeholder="unidad">
+                                    <button class="stock-inline-go" type="submit" title="Registrar salida (Enter)" aria-label="Registrar salida de Tinta sublimática cyan">↵</button>
+                                </form>
+                                <button class="is-out" type="button"
+                                        aria-label="Registrar salida de Tinta sublimática cyan"
+                                        data-modal-open="modalStockMov" data-stock-mov
+                                        data-item="4" data-tipo="egreso"
+                                        data-nombre="Tinta sublimática cyan">−</button>
+                                <button class="is-in" type="button"
+                                        aria-label="Registrar entrada de Tinta sublimática cyan"
+                                        data-modal-open="modalStockMov" data-stock-mov
+                                        data-item="4" data-tipo="ingreso"
+                                        data-nombre="Tinta sublimática cyan">+</button>
+                            </div>
+                        </div>
+                        <div class="stock-row" data-stock-row
+                             data-search="tinta sublimática magenta tinta"
+                             data-cat="Tinta"
+                             data-zero="0"
+                             data-low="0"
+                             data-today="0">
+                            <button class="stock-row-name" type="button"
+                                    data-modal-open="modalStockFicha" data-stock-ficha
+                                    data-id="5"
+                                    data-nombre="Tinta sublimática magenta"
+                                    data-categoria="Tinta"
+                                    data-unidad="unidad"
+                                    data-minimo="2"
+                                    data-stock="3 unidad"
+                                    data-zero="0"
+                                    data-activo="1">
+                                Tinta sublimática magenta
+                            </button>
+                            <p class="stock-row-qty ">
+                                <span class="stock-num">3</span>
+                                <span class="stock-unit">unidad</span>
+                            </p>
+                            <div class="stock-step">
+                                <form class="stock-inline" method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                                    <input type="hidden" name="action" value="stock_mov_add">
+                                    <input type="hidden" name="tipo" value="egreso">
+                                    <input type="hidden" name="item_id" value="5">
+                                    <input type="hidden" name="redirect" value="stock.html">
+                                    <label class="visually-hidden" for="sti-5">Cantidad de Tinta sublimática magenta (salida)</label>
+                                    <input id="sti-5" class="stock-inline-qty" type="number"
+                                           name="cantidad" step="0.001" min="0.001" required inputmode="decimal"
+                                           autocomplete="off" placeholder="unidad">
+                                    <button class="stock-inline-go" type="submit" title="Registrar salida (Enter)" aria-label="Registrar salida de Tinta sublimática magenta">↵</button>
+                                </form>
+                                <button class="is-out" type="button"
+                                        aria-label="Registrar salida de Tinta sublimática magenta"
+                                        data-modal-open="modalStockMov" data-stock-mov
+                                        data-item="5" data-tipo="egreso"
+                                        data-nombre="Tinta sublimática magenta">−</button>
+                                <button class="is-in" type="button"
+                                        aria-label="Registrar entrada de Tinta sublimática magenta"
+                                        data-modal-open="modalStockMov" data-stock-mov
+                                        data-item="5" data-tipo="ingreso"
+                                        data-nombre="Tinta sublimática magenta">+</button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="stock-group" data-stock-group>
+                        <h2>Indumentaria</h2>
+                        <div class="stock-row" data-stock-row
+                             data-search="remeras blancas poliéster indumentaria"
+                             data-cat="Indumentaria"
+                             data-zero="0"
+                             data-low="0"
+                             data-today="0">
+                            <button class="stock-row-name" type="button"
+                                    data-modal-open="modalStockFicha" data-stock-ficha
+                                    data-id="6"
+                                    data-nombre="Remeras blancas poliéster"
+                                    data-categoria="Indumentaria"
+                                    data-unidad="unidad"
+                                    data-minimo="30"
+                                    data-stock="45 unidad"
+                                    data-zero="0"
+                                    data-activo="1">
+                                Remeras blancas poliéster
+                            </button>
+                            <p class="stock-row-qty ">
+                                <span class="stock-num">45</span>
+                                <span class="stock-unit">unidad</span>
+                            </p>
+                            <div class="stock-step">
+                                <form class="stock-inline" method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                                    <input type="hidden" name="action" value="stock_mov_add">
+                                    <input type="hidden" name="tipo" value="egreso">
+                                    <input type="hidden" name="item_id" value="6">
+                                    <input type="hidden" name="redirect" value="stock.html">
+                                    <label class="visually-hidden" for="sti-6">Cantidad de Remeras blancas poliéster (salida)</label>
+                                    <input id="sti-6" class="stock-inline-qty" type="number"
+                                           name="cantidad" step="0.001" min="0.001" required inputmode="decimal"
+                                           autocomplete="off" placeholder="unidad">
+                                    <button class="stock-inline-go" type="submit" title="Registrar salida (Enter)" aria-label="Registrar salida de Remeras blancas poliéster">↵</button>
+                                </form>
+                                <button class="is-out" type="button"
+                                        aria-label="Registrar salida de Remeras blancas poliéster"
+                                        data-modal-open="modalStockMov" data-stock-mov
+                                        data-item="6" data-tipo="egreso"
+                                        data-nombre="Remeras blancas poliéster">−</button>
+                                <button class="is-in" type="button"
+                                        aria-label="Registrar entrada de Remeras blancas poliéster"
+                                        data-modal-open="modalStockMov" data-stock-mov
+                                        data-item="6" data-tipo="ingreso"
+                                        data-nombre="Remeras blancas poliéster">+</button>
+                            </div>
+                        </div>
+                        <div class="stock-row" data-stock-row
+                             data-search="tazas blancas para sublimar indumentaria"
+                             data-cat="Indumentaria"
+                             data-zero="0"
+                             data-low="1"
+                             data-today="0">
+                            <button class="stock-row-name" type="button"
+                                    data-modal-open="modalStockFicha" data-stock-ficha
+                                    data-id="7"
+                                    data-nombre="Tazas blancas para sublimar"
+                                    data-categoria="Indumentaria"
+                                    data-unidad="unidad"
+                                    data-minimo="20"
+                                    data-stock="8 unidad"
+                                    data-zero="0"
+                                    data-activo="1">
+                                Tazas blancas para sublimar
+                            </button>
+                            <p class="stock-row-qty is-low">
+                                <span class="stock-num">8</span>
+                                <span class="stock-unit">unidad</span>
+                            </p>
+                            <div class="stock-step">
+                                <form class="stock-inline" method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                                    <input type="hidden" name="action" value="stock_mov_add">
+                                    <input type="hidden" name="tipo" value="egreso">
+                                    <input type="hidden" name="item_id" value="7">
+                                    <input type="hidden" name="redirect" value="stock.html">
+                                    <label class="visually-hidden" for="sti-7">Cantidad de Tazas blancas para sublimar (salida)</label>
+                                    <input id="sti-7" class="stock-inline-qty" type="number"
+                                           name="cantidad" step="0.001" min="0.001" required inputmode="decimal"
+                                           autocomplete="off" placeholder="unidad">
+                                    <button class="stock-inline-go" type="submit" title="Registrar salida (Enter)" aria-label="Registrar salida de Tazas blancas para sublimar">↵</button>
+                                </form>
+                                <button class="is-out" type="button"
+                                        aria-label="Registrar salida de Tazas blancas para sublimar"
+                                        data-modal-open="modalStockMov" data-stock-mov
+                                        data-item="7" data-tipo="egreso"
+                                        data-nombre="Tazas blancas para sublimar">−</button>
+                                <button class="is-in" type="button"
+                                        aria-label="Registrar entrada de Tazas blancas para sublimar"
+                                        data-modal-open="modalStockMov" data-stock-mov
+                                        data-item="7" data-tipo="ingreso"
+                                        data-nombre="Tazas blancas para sublimar">+</button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="stock-group" data-stock-group>
+                        <h2>Otro</h2>
+                        <div class="stock-row" data-stock-row
+                             data-search="cinta térmica otro"
+                             data-cat="Otro"
+                             data-zero="0"
+                             data-low="0"
+                             data-today="0">
+                            <button class="stock-row-name" type="button"
+                                    data-modal-open="modalStockFicha" data-stock-ficha
+                                    data-id="8"
+                                    data-nombre="Cinta térmica"
+                                    data-categoria="Otro"
+                                    data-unidad="rollo"
+                                    data-minimo="5"
+                                    data-stock="15 rollo"
+                                    data-zero="0"
+                                    data-activo="1">
+                                Cinta térmica
+                            </button>
+                            <p class="stock-row-qty ">
+                                <span class="stock-num">15</span>
+                                <span class="stock-unit">rollo</span>
+                            </p>
+                            <div class="stock-step">
+                                <form class="stock-inline" method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                                    <input type="hidden" name="action" value="stock_mov_add">
+                                    <input type="hidden" name="tipo" value="egreso">
+                                    <input type="hidden" name="item_id" value="8">
+                                    <input type="hidden" name="redirect" value="stock.html">
+                                    <label class="visually-hidden" for="sti-8">Cantidad de Cinta térmica (salida)</label>
+                                    <input id="sti-8" class="stock-inline-qty" type="number"
+                                           name="cantidad" step="0.001" min="0.001" required inputmode="decimal"
+                                           autocomplete="off" placeholder="rollo">
+                                    <button class="stock-inline-go" type="submit" title="Registrar salida (Enter)" aria-label="Registrar salida de Cinta térmica">↵</button>
+                                </form>
+                                <button class="is-out" type="button"
+                                        aria-label="Registrar salida de Cinta térmica"
+                                        data-modal-open="modalStockMov" data-stock-mov
+                                        data-item="8" data-tipo="egreso"
+                                        data-nombre="Cinta térmica">−</button>
+                                <button class="is-in" type="button"
+                                        aria-label="Registrar entrada de Cinta térmica"
+                                        data-modal-open="modalStockMov" data-stock-mov
+                                        data-item="8" data-tipo="ingreso"
+                                        data-nombre="Cinta térmica">+</button>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+                <p id="st-items-empty" class="muted" hidden aria-live="polite">Ningún insumo coincide con la búsqueda.</p>
+            </div>
+
+            <details class="form-section stock-fold">
+                <summary>Movimientos de los últimos 7 días · 3</summary>
+                <div class="stock-fold-body">
+                    <ul class="stock-recent">
+                        <li class="stock-recent-row">
+                            <span class="muted small">19/12/2026</span>
+                            <span class="stock-recent-name">Papel transfer A3</span>
+                            <span class="badge in">Entrada</span>
+                            <span class="stock-sign-in">+5 hoja</span>
+                            <span class="muted small">SEBASTIAN</span>
+                            <button class="btn btn-ghost stock-void" type="button"
+                                    aria-label="Anular movimiento de Papel transfer A3"
+                                    data-modal-open="modalStockVoid" data-stock-void
+                                    data-id="12">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                            </button>
+                        </li>
+                        <li class="stock-recent-row">
+                            <span class="muted small">18/12/2026</span>
+                            <span class="stock-recent-name">Vinilo sublimable 1,60 m</span>
+                            <span class="badge out">Salida</span>
+                            <span class="stock-sign-out">−20 rollo</span>
+                            <span class="muted small">NAHUEL</span>
+                            <button class="btn btn-ghost stock-void" type="button"
+                                    aria-label="Anular movimiento de Vinilo sublimable 1,60 m"
+                                    data-modal-open="modalStockVoid" data-stock-void
+                                    data-id="11">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                            </button>
+                        </li>
+                        <li class="stock-recent-row">
+                            <span class="muted small">17/12/2026</span>
+                            <span class="stock-recent-name">Remeras blancas poliéster</span>
+                            <span class="badge in">Entrada</span>
+                            <span class="stock-sign-in">+50 unidad</span>
+                            <span class="muted small">SEBASTIAN</span>
+                            <button class="btn btn-ghost stock-void" type="button"
+                                    aria-label="Anular movimiento de Remeras blancas poliéster"
+                                    data-modal-open="modalStockVoid" data-stock-void
+                                    data-id="13">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="form-section stock-fold">
+                <summary>Configurar insumos y categorías</summary>
+                <div class="stock-fold-body">
+                    <div class="btn-row mb-1">
+                        <button class="btn btn-ghost" type="button" data-modal-open="modalStockItem">＋ Insumo</button>
+                        <button class="btn btn-ghost" type="button" data-modal-open="modalStockCat">＋ Categoría</button>
+                    </div>
+
+                    <div class="stock-cats">
+                        <span class="stock-chip ">
+                            Vinilo
+                            <form class="inline-form" method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                                <input type="hidden" name="action" value="stock_categoria_toggle">
+                                <input type="hidden" name="id" value="1">
+                                <input type="hidden" name="redirect" value="stock.html">
+                                <button type="submit" title="Dar de baja la categoría"
+                                        aria-label="Dar de baja Vinilo">×</button>
+                            </form>
+                        </span>
+                        <span class="stock-chip ">
+                            Papel
+                            <form class="inline-form" method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                                <input type="hidden" name="action" value="stock_categoria_toggle">
+                                <input type="hidden" name="id" value="2">
+                                <input type="hidden" name="redirect" value="stock.html">
+                                <button type="submit" title="Dar de baja la categoría"
+                                        aria-label="Dar de baja Papel">×</button>
+                            </form>
+                        </span>
+                        <span class="stock-chip ">
+                            Tinta
+                            <form class="inline-form" method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                                <input type="hidden" name="action" value="stock_categoria_toggle">
+                                <input type="hidden" name="id" value="3">
+                                <input type="hidden" name="redirect" value="stock.html">
+                                <button type="submit" title="Dar de baja la categoría"
+                                        aria-label="Dar de baja Tinta">×</button>
+                            </form>
+                        </span>
+                        <span class="stock-chip ">
+                            Indumentaria
+                            <form class="inline-form" method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                                <input type="hidden" name="action" value="stock_categoria_toggle">
+                                <input type="hidden" name="id" value="4">
+                                <input type="hidden" name="redirect" value="stock.html">
+                                <button type="submit" title="Dar de baja la categoría"
+                                        aria-label="Dar de baja Indumentaria">×</button>
+                            </form>
+                        </span>
+                        <span class="stock-chip ">
+                            Otro
+                            <form class="inline-form" method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                                <input type="hidden" name="action" value="stock_categoria_toggle">
+                                <input type="hidden" name="id" value="5">
+                                <input type="hidden" name="redirect" value="stock.html">
+                                <button type="submit" title="Dar de baja la categoría"
+                                        aria-label="Dar de baja Otro">×</button>
+                            </form>
+                        </span>
+                    </div>
+                    <p class="muted small mb-0">Las categorías dadas de baja no aparecen al crear un insumo.</p>
+                </div>
+            </details>
+
+            <script type="application/json" id="stock-ficha-data">{"1":[{"id":11,"fecha":"18/12/2026","tipo":"Salida","signo":"−","qty":"20 rollo","motivo":"NAHUEL","in":false}],"3":[{"id":12,"fecha":"19/12/2026","tipo":"Entrada","signo":"+","qty":"5 hoja","motivo":"SEBASTIAN","in":true}],"6":[{"id":13,"fecha":"17/12/2026","tipo":"Entrada","signo":"+","qty":"50 unidad","motivo":"SEBASTIAN","in":true}]}</script>
+
+            <!-- ================== MODAL: NUEVO INSUMO ================== -->
+            <div class="modal-backdrop" id="modalStockItem">
+                <div class="modal" role="dialog" aria-modal="true" aria-labelledby="stItemTitle">
+                    <h3 id="stItemTitle">Nuevo insumo</h3>
+                    <p class="modal-sub">Cargá un insumo o material para controlar su stock.</p>
+                    <form method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                        <input type="hidden" name="action" value="stock_item_add">
+                        <input type="hidden" name="redirect" value="stock.html">
+
+                        <label for="st-nombre">Nombre</label>
+                        <input id="st-nombre" type="text" name="nombre" required maxlength="120" autocomplete="off" placeholder="Ej.: Vinilo blanco 61cm">
+
+                        <label for="st-categoria">Categoría</label>
+                        <select id="st-categoria" name="categoria">
+                            <option value="Vinilo">Vinilo</option>
+                            <option value="Papel">Papel</option>
+                            <option value="Tinta">Tinta</option>
+                            <option value="Indumentaria">Indumentaria</option>
+                            <option value="Otro">Otro</option>
+                            <option value="__new__">＋ Nueva categoría…</option>
+                        </select>
+                        <input id="st-categoria-nueva" type="text" name="categoria_nueva" maxlength="40" autocomplete="off"
+                               placeholder="Nombre de la nueva categoría" hidden>
+
+                        <label for="st-unidad">Unidad</label>
+                        <select id="st-unidad" name="unidad">
+                            <option value="metro">Metro</option>
+                            <option value="unidad" selected>Unidad</option>
+                            <option value="par">Par</option>
+                            <option value="docena">Docena</option>
+                            <option value="rollo">Rollo</option>
+                            <option value="hoja">Hoja</option>
+                            <option value="kg">Kg</option>
+                            <option value="otro">Otro</option>
+                        </select>
+
+                        <div class="grid-2">
+                            <div>
+                                <label for="st-inicial">Stock inicial (opcional)</label>
+                                <input id="st-inicial" type="number" name="cantidad_inicial" step="0.001" min="0" inputmode="decimal" autocomplete="off" placeholder="0">
+                            </div>
+                            <div>
+                                <label for="st-minimo">Mínimo (opcional)</label>
+                                <input id="st-minimo" type="number" name="minimo" step="0.001" min="0" inputmode="decimal" autocomplete="off" placeholder="0">
+                            </div>
+                        </div>
+                        <p class="muted small mb-1">El stock inicial se registra como una entrada. El mínimo solo avisa (en ámbar) cuando el stock baja de ese valor.</p>
+
+                        <div class="modal-actions">
+                            <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
+                            <button class="btn btn-ok" type="submit">Guardar insumo</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- ================== MODAL: NUEVA CATEGORÍA ================== -->
+            <div class="modal-backdrop" id="modalStockCat">
+                <div class="modal" role="dialog" aria-modal="true" aria-labelledby="stCatTitle">
+                    <h3 id="stCatTitle">Nueva categoría</h3>
+                    <p class="modal-sub">Agrupá tus insumos. Por ejemplo: Vinilo, Papel, Tinta.</p>
+                    <form method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                        <input type="hidden" name="action" value="stock_categoria_add">
+                        <input type="hidden" name="redirect" value="stock.html">
+
+                        <label for="stc-nombre">Nombre</label>
+                        <input id="stc-nombre" type="text" name="nombre" required maxlength="40" autocomplete="off" placeholder="Ej.: Remeras">
+
+                        <div class="modal-actions">
+                            <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
+                            <button class="btn btn-ok" type="submit">Guardar categoría</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- ================== MODAL: MOVIMIENTO CORTO ================== -->
+            <div class="modal-backdrop" id="modalStockMov">
+                <div class="modal" role="dialog" aria-modal="true" aria-labelledby="stm-title">
+                    <h3 id="stm-title">Registrar una entrada</h3>
+                    <p class="modal-sub" id="stm-sub">Elegí el insumo y cuánto entró.</p>
+                    <form method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                        <input type="hidden" name="action" value="stock_mov_add">
+                        <input type="hidden" name="redirect" value="stock.html">
+                        <input type="hidden" name="tipo" id="stm-tipo" value="ingreso">
+
+                        <div id="stm-item-wrap">
+                            <label for="stm-item">Insumo</label>
+                            <select id="stm-item" name="item_id" required>
+                                <option value="1">Vinilo sublimable 1,60 m (12 rollo)</option>
+                                <option value="2">Vinilo sublimable 1,10 m (2 rollo)</option>
+                                <option value="3">Papel transfer A3 (180 hoja)</option>
+                                <option value="4">Tinta sublimática cyan (0 unidad)</option>
+                                <option value="5">Tinta sublimática magenta (3 unidad)</option>
+                                <option value="6">Remeras blancas poliéster (45 unidad)</option>
+                                <option value="7">Tazas blancas para sublimar (8 unidad)</option>
+                                <option value="8">Cinta térmica (15 rollo)</option>
+                            </select>
+                        </div>
+
+                        <label for="stm-cantidad">Cantidad</label>
+                        <input id="stm-cantidad" type="number" name="cantidad" step="0.001" min="0.001" required inputmode="decimal" autocomplete="off" placeholder="0">
+
+                        <details id="stm-more" class="stock-more">
+                            <summary>Más opciones</summary>
+                            <label for="stm-fecha">Fecha</label>
+                            <input id="stm-fecha" type="date" name="fecha" value="2026-12-19" data-hoy="2026-12-19" autocomplete="off">
+                            <label for="stm-motivo">Motivo (opcional)</label>
+                            <input id="stm-motivo" type="text" name="motivo" maxlength="150" autocomplete="off" placeholder="Ej.: compra, consumo…">
+                        </details>
+
+                        <div class="modal-actions">
+                            <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
+                            <button class="btn btn-ok" type="submit" id="stm-submit">Registrar entrada</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- ================== MODAL: FICHA DEL INSUMO ================== -->
+            <div class="modal-backdrop" id="modalStockFicha">
+                <div class="modal stock-ficha" role="dialog" aria-modal="true" aria-labelledby="ficha-title">
+                    <h3 id="ficha-title">Insumo</h3>
+                    <p class="stock-ficha-qty" id="ficha-stock"></p>
+
+                    <h4>Últimos movimientos</h4>
+                    <ul class="stock-ficha-list" id="ficha-movs"></ul>
+                    <p class="muted small" id="ficha-movs-empty" hidden>Todavía no hay movimientos de este insumo.</p>
+
+                    <details id="ficha-edit" class="stock-more">
+                        <summary>Editar insumo</summary>
+                        <form method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                            <input type="hidden" name="action" value="stock_item_update">
+                            <input type="hidden" name="id" id="ficha-id" value="">
+                            <input type="hidden" name="redirect" value="stock.html">
+
+                            <label for="ficha-nombre">Nombre</label>
+                            <input id="ficha-nombre" type="text" name="nombre" required maxlength="120" autocomplete="off">
+
+                            <label for="ficha-categoria">Categoría</label>
+                            <select id="ficha-categoria" name="categoria">
+                                <option value="Vinilo">Vinilo</option>
+                                <option value="Papel">Papel</option>
+                                <option value="Tinta">Tinta</option>
+                                <option value="Indumentaria">Indumentaria</option>
+                                <option value="Otro">Otro</option>
+                                <option value="__new__">＋ Nueva categoría…</option>
+                            </select>
+                            <input id="ficha-categoria-nueva" type="text" name="categoria_nueva" maxlength="40" autocomplete="off"
+                                   placeholder="Nombre de la nueva categoría" hidden>
+
+                            <label for="ficha-unidad">Unidad</label>
+                            <select id="ficha-unidad" name="unidad">
+                                <option value="metro">Metro</option>
+                                <option value="unidad">Unidad</option>
+                                <option value="par">Par</option>
+                                <option value="docena">Docena</option>
+                                <option value="rollo">Rollo</option>
+                                <option value="hoja">Hoja</option>
+                                <option value="kg">Kg</option>
+                                <option value="otro">Otro</option>
+                            </select>
+
+                            <label for="ficha-minimo">Mínimo (opcional)</label>
+                            <input id="ficha-minimo" type="number" name="minimo" step="0.001" min="0" inputmode="decimal" autocomplete="off" placeholder="0">
+                            <p class="muted small mb-1">Marcá en ámbar este insumo cuando el stock baje de este valor. Cero = sin aviso.</p>
+
+                            <div class="modal-actions">
+                                <button class="btn btn-ok" type="submit">Guardar cambios</button>
+                            </div>
+                        </form>
+                    </details>
+
+                    <button class="btn btn-ghost stock-baja-link" type="button" id="ficha-baja"
+                            data-modal-open="modalStockItemBaja" data-stock-item-baja data-id="">Dar de baja</button>
+                    <form id="ficha-reactivar" method="post" action="actions.php" hidden data-demo-block="En la versión DEMO no se guardan datos.">
+                        <input type="hidden" name="action" value="stock_item_toggle">
+                        <input type="hidden" name="id" id="ficha-reactivar-id" value="">
+                        <input type="hidden" name="redirect" value="stock.html">
+                        <button class="btn btn-ghost" type="submit">Reactivar</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- ================== MODAL: CONFIRMAR BAJA DE INSUMO ================== -->
+            <div class="modal-backdrop" id="modalStockItemBaja">
+                <div class="modal fin-delete-modal" role="alertdialog" aria-modal="true" aria-labelledby="stItemBajaTitle">
+                    <div class="fin-warning-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M12 3 2.8 19h18.4L12 3Z"/><path d="M12 9v4m0 3h.01"/></svg>
+                    </div>
+                    <h3 id="stItemBajaTitle">¿Dar de baja este insumo?</h3>
+                    <p class="modal-sub">Deja de aparecer en la lista. Podés volver a activarlo desde Configurar insumos y categorías.</p>
+                    <form method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                        <input type="hidden" name="action" value="stock_item_toggle">
+                        <input type="hidden" name="id" value="">
+                        <input type="hidden" name="redirect" value="stock.html">
+                        <div class="modal-actions">
+                            <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
+                            <button class="btn btn-bad" type="submit">Sí, dar de baja</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- ================== MODAL: CONFIRMAR ANULACIÓN ================== -->
+            <div class="modal-backdrop" id="modalStockVoid">
+                <div class="modal fin-delete-modal" role="alertdialog" aria-modal="true" aria-labelledby="stVoidTitle">
+                    <div class="fin-warning-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M12 3 2.8 19h18.4L12 3Z"/><path d="M12 9v4m0 3h.01"/></svg>
+                    </div>
+                    <h3 id="stVoidTitle">¿Anular este movimiento?</h3>
+                    <p class="modal-sub">Deja de contar para el stock y queda registrado en el historial.</p>
+                    <form method="post" action="actions.php" data-demo-block="En la versión DEMO no se guardan datos.">
+                        <input type="hidden" name="action" value="stock_mov_void">
+                        <input type="hidden" name="mov_id" value="">
+                        <input type="hidden" name="redirect" value="stock.html">
+                        <div class="modal-actions">
+                            <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
+                            <button class="btn btn-bad" type="submit">Sí, anular</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+<div class="overlay" id="overlay"></div>
+<script src="assets/js/demo.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

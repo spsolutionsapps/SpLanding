@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es" data-user="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2747">
+<title>Entregados · TorcuatoSublimacion (DEMO)</title>
+<script src="assets/js/theme.js"></script>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-nav="entregados" data-title="Entregados">
+<div class="app-shell" id="appShell">
+    <div class="main">
+        <main class="content">
+
+            <div class="card filter-card">
+                <div class="filter-head">
+                    <button class="filter-toggle" type="button" data-filter-toggle aria-expanded="false" aria-controls="filtrosEntregados">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 3H2l8 9.46V19l4 2v-8.54L22 3Z"/></svg>
+                        <span>Filtrar</span>
+                        <svg class="filter-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                    <div class="view-toggle" data-view-toggle role="group" aria-label="Vista">
+                        <button type="button" class="vt-btn is-active" data-view-set="cards">Cards</button>
+                        <button type="button" class="vt-btn" data-view-set="table">Tabla</button>
+                    </div>
+                </div>
+                <form method="get" class="filters" id="filtrosEntregados">
+                    <div>
+                        <label>Buscar</label>
+                        <input type="text" name="q" placeholder="N°, título, cliente o teléfono">
+                    </div>
+                    <div>
+                        <label>Responsable</label>
+                        <select name="responsable">
+                            <option value="">Todos</option>
+                            <option value="NAHUEL">NAHUEL</option>
+                            <option value="SEBASTIAN">SEBASTIAN</option>
+                        </select>
+                    </div>
+                    <div class="btn-row">
+                        <button class="btn" type="submit">Aplicar</button>
+                        <a class="btn btn-ghost" href="entregados.html">Limpiar</a>
+                    </div>
+                </form>
+            </div>
+
+            <div class="acc">
+                <details class="acc-item" open>
+                    <summary class="acc-head">
+                        <span class="acc-month">Diciembre 2026</span>
+                        <span class="acc-count">2 entregados</span>
+                        <span class="acc-chev">▾</span>
+                    </summary>
+                    <div class="acc-body">
+                        <div class="ticket-cards view-cards">
+                            <div class="ticket-card s-done">
+                                <div class="tc-top">
+                                    <span class="num-tk">TK-1034</span>
+                                    <span class="badge done">Entregado</span>
+                                </div>
+                                <div class="tc-title">Lona publicitaria 4×2 m</div>
+                                <div class="tc-meta">Colegio Belgrano</div>
+                                <div class="tc-obs"><span class="tc-obs-t">Obs.</span> Se retira por el taller.</div>
+                                <div class="tc-meta">Entregado el 12/12/2026 16:30</div>
+
+                                <details class="tc-more">
+                                    <summary class="tc-more-sum">Ver detalle</summary>
+                                    <div class="tc-more-body">
+                                        <div class="tc-meta">Tipo: Sublimación por metro · 4 unidad</div>
+                                        <div class="tc-meta">Responsable: NAHUEL</div>
+                                        <div class="tc-meta">1 remito adjunto</div>
+
+                                        <div class="remito-box">
+                                            <div class="remito-title">Remito / comprobante de entrega</div>
+                                            <ul class="remito-list">
+                                                <li>
+                                                    <a href="#" data-demo-block="En la versión DEMO no se abren archivos.">remito-TK-1034.pdf</a>
+                                                    <span class="muted small">· 12/12/2026 16:30</span>
+                                                    <form class="inline-form" method="post">
+                                                        <button class="btn btn-ghost btn-sm" type="button" data-demo-block="En la versión DEMO no se guardan datos.">Quitar</button>
+                                                    </form>
+                                                </li>
+                                            </ul>
+                                            <form class="remito-form" method="post" enctype="multipart/form-data" data-demo-block="En la versión DEMO no se guardan datos.">
+                                                <input type="file" name="archivo" accept=".jpg,.jpeg,.png,.pdf,.webp,.tif,.tiff">
+                                                <button class="btn btn-sm" type="submit" style="display:none" aria-hidden="true" tabindex="-1">Subir remito</button>
+                                            </form>
+                                        </div>
+
+                                        <div class="btn-row">
+                                            <a class="btn btn-ghost btn-sm" href="ticket-view.html">Ver ticket</a>
+                                            <button class="btn btn-bad btn-sm" type="button" data-demo-block="En la versión DEMO no se guardan datos.">Eliminar</button>
+                                        </div>
+                                    </div>
+                                </details>
+                            </div>
+
+                            <div class="ticket-card s-done">
+                                <div class="tc-top">
+                                    <span class="num-tk">TK-1033</span>
+                                    <span class="badge done">Entregado</span>
+                                </div>
+                                <div class="tc-title">Etiquetas textiles</div>
+                                <div class="tc-meta">Textil Norte SRL</div>
+                                <div class="tc-meta">Entregado el 10/12/2026 11:15</div>
+
+                                <details class="tc-more">
+                                    <summary class="tc-more-sum">Ver detalle</summary>
+                                    <div class="tc-more-body">
+                                        <div class="tc-meta">Tipo: Otro · 1000,00 unidad</div>
+                                        <div class="tc-meta">Responsable: SEBASTIAN</div>
+
+                                        <div class="remito-box">
+                                            <div class="remito-title">Remito / comprobante de entrega</div>
+                                            <p class="muted small" style="margin:6px 0">Sin remito adjunto.</p>
+                                            <form class="remito-form" method="post" enctype="multipart/form-data" data-demo-block="En la versión DEMO no se guardan datos.">
+                                                <input type="file" name="archivo" accept=".jpg,.jpeg,.png,.pdf,.webp,.tif,.tiff">
+                                                <button class="btn btn-sm" type="submit" style="display:none" aria-hidden="true" tabindex="-1">Subir remito</button>
+                                            </form>
+                                        </div>
+
+                                        <div class="btn-row">
+                                            <a class="btn btn-ghost btn-sm" href="ticket-view.html">Ver ticket</a>
+                                            <button class="btn btn-bad btn-sm" type="button" data-demo-block="En la versión DEMO no se guardan datos.">Eliminar</button>
+                                        </div>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+
+                        <div class="table-wrap view-table">
+                            <table class="ticket-table">
+                                <thead>
+                                    <tr>
+                                        <th>N°</th><th>Título</th><th>Cliente</th><th>Tipo</th>
+                                        <th>Responsable</th><th>Entregado</th><th>Obs.</th><th></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="nowrap"><span class="num-tk">TK-1034</span></td>
+                                        <td>Lona publicitaria 4×2 m</td>
+                                        <td>Colegio Belgrano</td>
+                                        <td>Sublimación por metro <span class="muted small">· 4 unidad</span></td>
+                                        <td>NAHUEL</td>
+                                        <td class="nowrap">12/12/2026 16:30</td>
+                                        <td class="td-obs">Se retira por el taller.</td>
+                                        <td class="nowrap"><a class="btn btn-ghost btn-sm" href="ticket-view.html">Ver</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td class="nowrap"><span class="num-tk">TK-1033</span></td>
+                                        <td>Etiquetas textiles</td>
+                                        <td>Textil Norte SRL</td>
+                                        <td>Otro <span class="muted small">· 1000 unidad</span></td>
+                                        <td>SEBASTIAN</td>
+                                        <td class="nowrap">10/12/2026 11:15</td>
+                                        <td class="td-obs"><span class="muted">—</span></td>
+                                        <td class="nowrap"><a class="btn btn-ghost btn-sm" href="ticket-view.html">Ver</a></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="acc-item">
+                    <summary class="acc-head">
+                        <span class="acc-month">Noviembre 2026</span>
+                        <span class="acc-count">1 entregado</span>
+                        <span class="acc-chev">▾</span>
+                    </summary>
+                    <div class="acc-body">
+                        <div class="ticket-cards view-cards">
+                            <div class="ticket-card s-done">
+                                <div class="tc-top">
+                                    <span class="num-tk">TK-1030</span>
+                                    <span class="badge done">Entregado</span>
+                                </div>
+                                <div class="tc-title">Banderas institucionales</div>
+                                <div class="tc-meta">Colegio Belgrano</div>
+                                <div class="tc-meta">Entregado el 28/11/2026 15:00</div>
+
+                                <details class="tc-more">
+                                    <summary class="tc-more-sum">Ver detalle</summary>
+                                    <div class="tc-more-body">
+                                        <div class="tc-meta">Tipo: Sublimación por metro · 6 unidad</div>
+                                        <div class="tc-meta">Responsable: NAHUEL</div>
+                                        <div class="tc-meta">1 remito adjunto</div>
+
+                                        <div class="remito-box">
+                                            <div class="remito-title">Remito / comprobante de entrega</div>
+                                            <ul class="remito-list">
+                                                <li>
+                                                    <a href="#" data-demo-block="En la versión DEMO no se abren archivos.">remito-TK-1030.pdf</a>
+                                                    <span class="muted small">· 28/11/2026 15:00</span>
+                                                    <form class="inline-form" method="post">
+                                                        <button class="btn btn-ghost btn-sm" type="button" data-demo-block="En la versión DEMO no se guardan datos.">Quitar</button>
+                                                    </form>
+                                                </li>
+                                            </ul>
+                                            <form class="remito-form" method="post" enctype="multipart/form-data" data-demo-block="En la versión DEMO no se guardan datos.">
+                                                <input type="file" name="archivo" accept=".jpg,.jpeg,.png,.pdf,.webp,.tif,.tiff">
+                                                <button class="btn btn-sm" type="submit" style="display:none" aria-hidden="true" tabindex="-1">Subir remito</button>
+                                            </form>
+                                        </div>
+
+                                        <div class="btn-row">
+                                            <a class="btn btn-ghost btn-sm" href="ticket-view.html">Ver ticket</a>
+                                            <button class="btn btn-bad btn-sm" type="button" data-demo-block="En la versión DEMO no se guardan datos.">Eliminar</button>
+                                        </div>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+
+                        <div class="table-wrap view-table">
+                            <table class="ticket-table">
+                                <thead>
+                                    <tr>
+                                        <th>N°</th><th>Título</th><th>Cliente</th><th>Tipo</th>
+                                        <th>Responsable</th><th>Entregado</th><th>Obs.</th><th></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="nowrap"><span class="num-tk">TK-1030</span></td>
+                                        <td>Banderas institucionales</td>
+                                        <td>Colegio Belgrano</td>
+                                        <td>Sublimación por metro <span class="muted small">· 6 unidad</span></td>
+                                        <td>NAHUEL</td>
+                                        <td class="nowrap">28/11/2026 15:00</td>
+                                        <td class="td-obs"><span class="muted">—</span></td>
+                                        <td class="nowrap"><a class="btn btn-ghost btn-sm" href="ticket-view.html">Ver</a></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </details>
+            </div>
+
+        </main>
+    </div>
+</div>
+<div class="overlay" id="overlay"></div>
+<script src="assets/js/demo.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

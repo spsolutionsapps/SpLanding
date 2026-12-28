@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Sistema de gestión de producción para talleres de sublimación e impresión: tickets con seguimiento, control de calidad, finanzas, stock y página de seguimiento para clientes.">
+<meta name="theme-color" content="#081738">
+<title>TorcuatoSublimación · Sistema de gestión de producción</title>
+<link rel="icon" href="assets/logo-torcuato.png">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<!-- ============================ HEADER ============================ -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a class="logo" href="#inicio" aria-label="SP Solutions">
+      <img src="assets/sp-logo.svg" alt="SP Solutions">
+    </a>
+
+    <nav class="nav-desktop">
+      <a href="#productos">Productos</a>
+      <a href="#funciones">Funciones</a>
+      <a href="#flujo">Flujo</a>
+      <a href="#planes" class="hot">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2s4 4 4 8a4 4 0 0 1-8 0c0-1 .5-2 1-2.5C9 9 12 6 12 2z"/><path d="M7 14a5 5 0 0 0 10 0c0-1-.3-2-.8-3 .5 1 .8 2 .8 3a5 5 0 0 1-10 0z"/></svg>
+        Planes
+      </a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn-wa" href="https://wa.me/5490000000000" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.1s-.7.9-.9 1.1c-.2.2-.3.2-.6.1-1.5-.7-2.5-1.3-3.5-3-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5s-.6-1.5-.9-2.1c-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.7.7-.9 1.6-.9 2.6.1 1.5.9 3 1.6 4 .9 1.3 2 2.3 3.5 3 .8.4 1.6.6 2.4.4.8-.2 1.4-.7 1.7-1.4.1-.3.2-.6.1-.9 0-.1-.1-.2-.2-.2zM12 21.5c-1.7 0-3.3-.4-4.7-1.2l-3.3.9.9-3.2C4.1 16.5 3.5 14.3 3.5 12 3.5 7.3 7.3 3.5 12 3.5S20.5 7.3 20.5 12 16.7 21.5 12 21.5zM12 1.5C6.2 1.5 1.5 6.2 1.5 12c0 1.9.5 3.7 1.4 5.3L1.5 22.5l5.3-1.4c1.6.9 3.4 1.4 5.2 1.4 5.8 0 10.5-4.7 10.5-10.5S17.8 1.5 12 1.5z"/></svg>
+        <span>Hablemos por WhatsApp</span>
+      </a>
+      <button class="hamburger" id="hamburger" type="button" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-top">
+      <img src="assets/sp-logo.svg" alt="SP Solutions">
+      <button class="mobile-close" id="mobileClose" type="button" aria-label="Cerrar">&times;</button>
+    </div>
+    <nav>
+      <a href="#productos">Productos</a>
+      <a href="#funciones">Funciones</a>
+      <a href="#flujo">Flujo</a>
+      <a href="#planes" class="hot">Planes</a>
+      <a href="#contact">Contacto</a>
+      <a class="btn-wa mobile-wa" href="https://wa.me/5490000000000" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.1s-.7.9-.9 1.1c-.2.2-.3.2-.6.1-1.5-.7-2.5-1.3-3.5-3-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5s-.6-1.5-.9-2.1c-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.7.7-.9 1.6-.9 2.6.1 1.5.9 3 1.6 4 .9 1.3 2 2.3 3.5 3 .8.4 1.6.6 2.4.4.8-.2 1.4-.7 1.7-1.4.1-.3.2-.6.1-.9 0-.1-.1-.2-.2-.2zM12 21.5c-1.7 0-3.3-.4-4.7-1.2l-3.3.9.9-3.2C4.1 16.5 3.5 14.3 3.5 12 3.5 7.3 7.3 3.5 12 3.5S20.5 7.3 20.5 12 16.7 21.5 12 21.5zM12 1.5C6.2 1.5 1.5 6.2 1.5 12c0 1.9.5 3.7 1.4 5.3L1.5 22.5l5.3-1.4c1.6.9 3.4 1.4 5.2 1.4 5.8 0 10.5-4.7 10.5-10.5S17.8 1.5 12 1.5z"/></svg>
+        <span>Hablemos por WhatsApp</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ============================ HERO ============================ -->
+<section id="inicio" class="hero">
+  <div class="container hero-inner">
+    <div class="hero-left" data-aos="fade-right">
+      <div class="eyebrow">
+        <span class="dot"></span>
+        <span>Sistema de gestión de producción</span>
+      </div>
+      <h1><span class="shiny">Toda tu producción, bajo control.</span></h1>
+      <p class="hero-sub">El software que ordena un taller de sublimación de punta a punta: tickets con seguimiento, control de calidad obligatorio, finanzas con cuentas corrientes, stock de insumos y una página de seguimiento para tus clientes.</p>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-visual">
+        <div class="hero-float">
+          <span class="hf-ico">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>
+          </span>
+          <div>
+            <strong>Control de calidad</strong>
+            <span>Aprobado · TK-00125</span>
+          </div>
+        </div>
+
+        <div class="hero-app">
+          <div class="app-top">
+            <span class="app-logo">TS</span>
+            <strong>Panel de producción</strong>
+            <span class="app-sub">Hoy · 14:20</span>
+          </div>
+          <div class="app-row">
+            <b>TK-00125</b>
+            <span class="ar-t">Buzos institucionales</span>
+            <span class="pill ok">Listo</span>
+          </div>
+          <div class="app-row">
+            <b>TK-00124</b>
+            <span class="ar-t">Remeras algodón x24</span>
+            <span class="pill work">Sublimación</span>
+          </div>
+          <div class="app-row">
+            <b>TK-00123</b>
+            <span class="ar-t">Tazas personalizadas</span>
+            <span class="pill warn">Demorado</span>
+          </div>
+          <div class="app-row">
+            <b>TK-00122</b>
+            <span class="ar-t">Banderas publicitarias</span>
+            <span class="pill ok">Entregado</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PRODUCTOS (tabs) ============================ -->
+<section id="productos" class="productos">
+  <div class="container">
+    <div class="tabs">
+      <button class="tab active" data-tab="panel" type="button">Panel de producción</button>
+      <button class="tab" data-tab="seguimiento" type="button">Seguimiento para clientes</button>
+    </div>
+
+    <div class="tab-panel active" id="tab-panel">
+      <div class="product-head">
+        <h2><span class="shiny">El corazón digital de tu taller.</span></h2>
+        <p>Gestioná tickets, etapas de producción, control de calidad, finanzas, stock de insumos y clientes de cuenta corriente desde un solo lugar.</p>
+        <div class="product-cta">
+          <a class="btn-primary" href="#planes">Quiero saber más</a>
+        </div>
+      </div>
+      <div class="product-mock">
+        <div class="app-window">
+          <div class="app-top">
+            <span class="app-logo">TS</span>
+            <strong>Tickets de producción</strong>
+            <span class="app-sub">9 etapas</span>
+          </div>
+          <div class="app-row"><b>TK-00125</b><span class="ar-t">Buzos institucionales · María G.</span><span class="pill ok">Listo para entregar</span></div>
+          <div class="app-row"><b>TK-00124</b><span class="ar-t">Remeras algodón x24 · Diego P.</span><span class="pill work">Sublimación</span></div>
+          <div class="app-row"><b>TK-00123</b><span class="ar-t">Tazas personalizadas · Estudio R.</span><span class="pill warn">Demorado</span></div>
+          <div class="app-row"><b>TK-00122</b><span class="ar-t">Banderas publicitarias · Club Norte</span><span class="pill ok">Entregado</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="tab-seguimiento">
+      <div class="product-head">
+        <h2><span class="shiny">Tu cliente sigue el pedido solo.</span></h2>
+        <p>Cada ticket genera un enlace secreto con el estado real, el avance y la fecha estimada. Se comparte por WhatsApp y no muestra información interna del taller.</p>
+        <div class="product-cta">
+          <a class="btn-primary" href="#funciones">Ver funciones</a>
+        </div>
+      </div>
+      <div class="phone-mock">
+        <div class="phone-top">
+          <img src="assets/logo-torcuato.png" alt="TorcuatoSublimación">
+          <span>Seguimiento de tu pedido</span>
+        </div>
+        <div class="seg-card">
+          <div class="seg-head"><b>TK-00125</b><span class="badge ready">Listo para entregar</span></div>
+          <h4>Buzos institucionales</h4>
+          <div class="seg-msg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+            ¡Tu pedido está listo para entregar!
+          </div>
+          <div class="seg-rows">
+            <div class="r"><span>Entrega estimada</span><strong>09/12/2026</strong></div>
+            <div class="r"><span>Plazo</span><span class="badge today">Hoy</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PACK / PLANES ============================ -->
+<section id="planes" class="pack-section">
+  <div class="pack-blob pack-blob--1" aria-hidden="true"></div>
+  <div class="pack-blob pack-blob--2" aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="pack-grid">
+      <!-- Columna 1 -->
+      <div>
+        <div class="pack-badge">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2s4 4 4 8a4 4 0 0 1-8 0c0-1 .5-2 1-2.5C9 9 12 6 12 2z"/><path d="M7 14a5 5 0 0 0 10 0c0-1-.3-2-.8-3 .5 1 .8 2 .8 3a5 5 0 0 1-10 0z"/></svg>
+          Ideal para talleres
+        </div>
+
+        <h2 class="pack-title"><span class="shiny shiny--orange">El sistema completo que tu taller necesita.</span></h2>
+
+        <p class="pack-sub">La solución integral para talleres que buscan ordenar su producción con una <strong>gestión profesional</strong>, completa y lista desde el día uno.</p>
+
+        <div class="trust-badges">
+          <div class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg> Sin mensualidades</div>
+          <div class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Instalación incluida</div>
+          <div class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0118 0v6"/><path d="M21 19a2 2 0 01-2 2h-1a2 2 0 01-2-2v-3a2 2 0 012-2h3zM3 19a2 2 0 002 2h1a2 2 0 002-2v-3a2 2 0 00-2-2H3z"/></svg> Soporte incluido</div>
+        </div>
+      </div>
+
+      <!-- Columna 2: tarjeta premium -->
+      <div>
+        <div class="pack-card">
+          <div class="pack-ribbon-wrap"><div class="pack-ribbon">Más elegido</div></div>
+          <div class="pack-glow"></div>
+          <div class="pack-inner">
+            <div class="pack-head">
+              <div class="pack-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 00-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 012-3.95A12.88 12.88 0 0122 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 01-4 2z"/></svg>
+              </div>
+              <h3 class="pack-name">Pack Taller</h3>
+            </div>
+            <p class="pack-for">Sistema completo para tu taller</p>
+
+            <div>
+              <span class="pack-price">A consultar</span>
+              <div class="pack-price-note">
+                <span class="u">ARS</span>
+                <span class="d"></span>
+                <span class="t">Pago único – Sin mensualidades</span>
+              </div>
+            </div>
+
+            <div class="pack-divider"></div>
+
+            <ul class="pack-features">
+              <li class="pack-feature"><span class="pack-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span>Tickets, flujo de 9 etapas y control de calidad</span></li>
+              <li class="pack-feature"><span class="pack-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span>Finanzas y cuentas corrientes</span></li>
+              <li class="pack-feature"><span class="pack-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span>Stock de insumos con mínimos</span></li>
+              <li class="pack-feature"><span class="pack-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span>2 administradores + producción ilimitada</span></li>
+              <li class="pack-feature"><span class="pack-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span>Seguimiento público para clientes</span></li>
+              <li class="pack-feature"><span class="pack-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span>Instalación y capacitación incluidas</span></li>
+            </ul>
+
+            <!-- EDITAR: reemplazá el número de WhatsApp por el tuyo -->
+            <a class="pack-cta" href="https://wa.me/5490000000000" target="_blank" rel="noopener noreferrer">🚀 Quiero el Pack Taller</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FUNCIONES (acordeón) ============================ -->
+<section id="funciones" class="services">
+  <div class="container">
+    <div class="services-head">
+      <span class="dot" style="width:.75rem;height:.75rem;border-radius:50%;background:var(--success);display:inline-block"></span>
+      <span>Funciones</span>
+    </div>
+
+    <h2 class="services-title"><span class="shiny">Servicios diseñados específicamente para las necesidades de tu taller</span></h2>
+
+    <div class="accordion" id="acc">
+
+      <div class="acc-item open">
+        <button class="acc-head" type="button">
+          <span class="acc-head-left">
+            <span class="acc-ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M4 9h16M8 13h8"/></svg></span>
+            <span class="acc-title">Tickets de producción</span>
+          </span>
+          <span class="acc-toggle"><svg viewBox="0 0 24 24"><path class="v" d="M12 5v14"/><path d="M5 12h14"/></svg></span>
+        </button>
+        <div class="acc-body">
+          <div class="acc-body-inner">
+            <p class="acc-desc">Alta rápida con cliente, tipo de trabajo, cantidad, prioridad y adjuntos. Búsqueda, filtros y ordenamiento por fecha, prioridad o responsable.</p>
+            <div class="acc-list">
+              <div class="acc-list-item"><span class="e">🎯</span><span>Prioridad y responsable</span></div>
+              <div class="acc-list-item"><span class="e">📎</span><span>Adjuntos por ticket</span></div>
+              <div class="acc-list-item"><span class="e">🔎</span><span>Búsqueda y filtros</span></div>
+              <div class="acc-list-item"><span class="e">🧾</span><span>Numeración TK-00001</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-head" type="button">
+          <span class="acc-head-left">
+            <span class="acc-ico"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span>
+            <span class="acc-title">Control de calidad obligatorio</span>
+          </span>
+          <span class="acc-toggle"><svg viewBox="0 0 24 24"><path class="v" d="M12 5v14"/><path d="M5 12h14"/></svg></span>
+        </button>
+        <div class="acc-body">
+          <div class="acc-body-inner">
+            <p class="acc-desc">Ningún pedido se entrega sin pasar por CONTROL. Aprobás o devolvés a producción con motivo. Queda registrado quién y cuándo lo aprobó.</p>
+            <div class="acc-list">
+              <div class="acc-list-item"><span class="e">🗂️</span><span>Bandeja de control</span></div>
+              <div class="acc-list-item"><span class="e">↩️</span><span>Devoluciones con motivo</span></div>
+              <div class="acc-list-item"><span class="e">🧾</span><span>Remito al entregar</span></div>
+              <div class="acc-list-item"><span class="e">🕓</span><span>Registro de quién aprobó</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-head" type="button">
+          <span class="acc-head-left">
+            <span class="acc-ico"><svg viewBox="0 0 24 24"><path d="M3 12h4l2 6 4-14 2 8h6"/></svg></span>
+            <span class="acc-title">Flujo de 9 etapas</span>
+          </span>
+          <span class="acc-toggle"><svg viewBox="0 0 24 24"><path class="v" d="M12 5v14"/><path d="M5 12h14"/></svg></span>
+        </button>
+        <div class="acc-body">
+          <div class="acc-body-inner">
+            <p class="acc-desc">Desde la cola de impresión hasta entregado. Corte y confección son opcionales por ticket. Impresión de papel salta automáticamente las etapas que no aplican.</p>
+            <div class="acc-list">
+              <div class="acc-list-item"><span class="e">🔀</span><span>Flujo adaptativo</span></div>
+              <div class="acc-list-item"><span class="e">🪜</span><span>Stepper visual de avance</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-head" type="button">
+          <span class="acc-head-left">
+            <span class="acc-ico"><svg viewBox="0 0 24 24"><path d="M12 3v18M7 8h7a3 3 0 010 6H7"/></svg></span>
+            <span class="acc-title">Finanzas y cuentas corrientes</span>
+          </span>
+          <span class="acc-toggle"><svg viewBox="0 0 24 24"><path class="v" d="M12 5v14"/><path d="M5 12h14"/></svg></span>
+        </button>
+        <div class="acc-body">
+          <div class="acc-body-inner">
+            <p class="acc-desc">Libro de caja con ingresos y egresos. La seña y el cobro al entregar se registran solos. Cliente fijo = cuenta corriente. Todo a cobrar, en una tabla.</p>
+            <div class="acc-list">
+              <div class="acc-list-item"><span class="e">📈</span><span>Ingresos y egresos</span></div>
+              <div class="acc-list-item"><span class="e">🤝</span><span>Cuentas corrientes por cliente</span></div>
+              <div class="acc-list-item"><span class="e">💳</span><span>Medios de pago</span></div>
+              <div class="acc-list-item"><span class="e">🧮</span><span>Resultado del mes</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-head" type="button">
+          <span class="acc-head-left">
+            <span class="acc-ico"><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4-9-4zM3 7v10l9 4 9-4V7"/></svg></span>
+            <span class="acc-title">Stock de insumos</span>
+          </span>
+          <span class="acc-toggle"><svg viewBox="0 0 24 24"><path class="v" d="M12 5v14"/><path d="M5 12h14"/></svg></span>
+        </button>
+        <div class="acc-body">
+          <div class="acc-body-inner">
+            <p class="acc-desc">El stock se calcula de los movimientos: entradas y salidas. Avisa cuando un insumo está bajo mínimo o en cero. Salida rápida con Enter desde producción.</p>
+            <div class="acc-list">
+              <div class="acc-list-item"><span class="e">📉</span><span>Aviso de mínimos y cero</span></div>
+              <div class="acc-list-item"><span class="e">🏷️</span><span>Categorías e historial</span></div>
+              <div class="acc-list-item"><span class="e">⌨️</span><span>Salida rápida con Enter</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-head" type="button">
+          <span class="acc-head-left">
+            <span class="acc-ico"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 007 0l3-3a5 5 0 00-7-7l-1 1"/><path d="M14 11a5 5 0 00-7 0l-3 3a5 5 0 007 7l1-1"/></svg></span>
+            <span class="acc-title">Seguimiento público</span>
+          </span>
+          <span class="acc-toggle"><svg viewBox="0 0 24 24"><path class="v" d="M12 5v14"/><path d="M5 12h14"/></svg></span>
+        </button>
+        <div class="acc-body">
+          <div class="acc-body-inner">
+            <p class="acc-desc">Cada ticket tiene un link secreto. Tu cliente ve estado, avance y fecha estimada sin llamar. Se comparte por WhatsApp o copiando el enlace.</p>
+            <div class="acc-list">
+              <div class="acc-list-item"><span class="e">🔓</span><span>Sin login para el cliente</span></div>
+              <div class="acc-list-item"><span class="e">🔐</span><span>Token seguro por ticket</span></div>
+              <div class="acc-list-item"><span class="e">🟢</span><span>Compartir por WhatsApp</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-head" type="button">
+          <span class="acc-head-left">
+            <span class="acc-ico"><svg viewBox="0 0 24 24"><path d="M8 2v3M16 2v3M3 8h18M5 6h14a2 2 0 012 2v12a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2z"/></svg></span>
+            <span class="acc-title">Fechas y feriados</span>
+          </span>
+          <span class="acc-toggle"><svg viewBox="0 0 24 24"><path class="v" d="M12 5v14"/><path d="M5 12h14"/></svg></span>
+        </button>
+        <div class="acc-body">
+          <div class="acc-body-inner">
+            <p class="acc-desc">Cálculo automático de fecha estimada por días hábiles. Feriados nacionales de Argentina precargados y personalizables (puentes, vacaciones).</p>
+            <div class="acc-list">
+              <div class="acc-list-item"><span class="e">📅</span><span>Días hábiles reales</span></div>
+              <div class="acc-list-item"><span class="e">🇦🇷</span><span>Feriados de Argentina</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-head" type="button">
+          <span class="acc-head-left">
+            <span class="acc-ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
+            <span class="acc-title">Roles, historial y auditoría</span>
+          </span>
+          <span class="acc-toggle"><svg viewBox="0 0 24 24"><path class="v" d="M12 5v14"/><path d="M5 12h14"/></svg></span>
+        </button>
+        <div class="acc-body">
+          <div class="acc-body-inner">
+            <p class="acc-desc">Administrador y operario de producción con permisos distintos. Cada acción queda en el historial del ticket y en un registro de auditoría inmutable.</p>
+            <div class="acc-list">
+              <div class="acc-list-item"><span class="e">👥</span><span>Roles y permisos</span></div>
+              <div class="acc-list-item"><span class="e">🧷</span><span>Trazabilidad por ticket</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-head" type="button">
+          <span class="acc-head-left">
+            <span class="acc-ico"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg></span>
+            <span class="acc-title">Respaldos y recuperación</span>
+          </span>
+          <span class="acc-toggle"><svg viewBox="0 0 24 24"><path class="v" d="M12 5v14"/><path d="M5 12h14"/></svg></span>
+        </button>
+        <div class="acc-body">
+          <div class="acc-body-inner">
+            <p class="acc-desc">Descargá base de datos, CSV de tickets y ZIP de adjuntos. Restaurá con un clic (hace copia de seguridad automática antes de reemplazar).</p>
+            <div class="acc-list">
+              <div class="acc-list-item"><span class="e">🗜️</span><span>ZIP de adjuntos</span></div>
+              <div class="acc-list-item"><span class="e">📄</span><span>CSV de tickets</span></div>
+              <div class="acc-list-item"><span class="e">♻️</span><span>Restaurar con un clic</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FLUJO (slider) ============================ -->
+<section id="flujo" class="portfolio">
+  <div class="portfolio-head">
+    <div class="eyebrow">
+      <span class="dot"></span>
+      <span>Flujo de trabajo</span>
+    </div>
+    <h2 class="portfolio-title"><span class="shiny">De la orden a la entrega, paso a paso.</span></h2>
+    <p class="portfolio-sub">Seguí cada pedido en sus 9 etapas de producción, con fechas reales y control de calidad incluido.</p>
+  </div>
+
+  <div class="slider-wrap">
+    <div class="slider-arrows">
+      <button class="arrow" id="flowPrev" type="button" aria-label="Anterior">
+        <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <button class="arrow" id="flowNext" type="button" aria-label="Siguiente">
+        <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+    </div>
+
+    <div class="slider-track" id="flowTrack">
+      <article class="slide">
+        <span class="slide-num">01</span>
+        <span class="slide-ico"><svg viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><path d="M6 14h12v7H6z"/></svg></span>
+        <h4>Cola de impresión</h4>
+        <p>El pedido entra a la fila de impresión.</p>
+      </article>
+      <article class="slide">
+        <span class="slide-num">02</span>
+        <span class="slide-ico"><svg viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><path d="M6 14h12v7H6z"/></svg></span>
+        <h4>Impresión</h4>
+        <p>Se imprime el diseño en papel transfer.</p>
+      </article>
+      <article class="slide">
+        <span class="slide-num">03</span>
+        <span class="slide-ico"><svg viewBox="0 0 24 24"><path d="M7 15c-2-1.5-2-3.5 0-5s2-3.5 0-5M12 15c-2-1.5-2-3.5 0-5s2-3.5 0-5M17 15c-2-1.5-2-3.5 0-5s2-3.5 0-5"/></svg></span>
+        <h4>Cola de sublimación</h4>
+        <p>Espera la prensa térmica.</p>
+      </article>
+      <article class="slide">
+        <span class="slide-num">04</span>
+        <span class="slide-ico"><svg viewBox="0 0 24 24"><path d="M12 22a7 7 0 007-7c0-4-3-6-4-9-1 2-2 3-4 3 0-2-1-3-2-4 0 3-4 5-4 10a7 7 0 007 7z"/></svg></span>
+        <h4>Sublimación</h4>
+        <p>Transferencia por calor.</p>
+      </article>
+      <article class="slide">
+        <span class="slide-num">05</span>
+        <span class="slide-ico"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.12 15.88M14.47 14.48L20 20M8.12 8.12L12 12"/></svg></span>
+        <h4>Corte</h4>
+        <p>Se corta el trabajo.</p>
+        <span class="slide-tag">Opcional</span>
+      </article>
+      <article class="slide">
+        <span class="slide-num">06</span>
+        <span class="slide-ico"><svg viewBox="0 0 24 24"><path d="M16 3l4 2-2 4-2-1v13H8V8L6 9 4 5l4-2 4 3 4-3z"/></svg></span>
+        <h4>Confección</h4>
+        <p>Costura o armado final.</p>
+        <span class="slide-tag">Opcional</span>
+      </article>
+      <article class="slide">
+        <span class="slide-num">07</span>
+        <span class="slide-ico"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span>
+        <h4>Control</h4>
+        <p>Revisión obligatoria de calidad.</p>
+        <span class="slide-tag req">Obligatorio</span>
+      </article>
+      <article class="slide">
+        <span class="slide-num">08</span>
+        <span class="slide-ico"><svg viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7l9-5z"/><path d="M12 12l9-5M12 12v10M12 12L3 7"/></svg></span>
+        <h4>Listo para entregar</h4>
+        <p>Aprobado, listo para salir.</p>
+      </article>
+      <article class="slide">
+        <span class="slide-num">09</span>
+        <span class="slide-ico"><svg viewBox="0 0 24 24"><path d="M3 5h11v11H3z"/><path d="M14 8h4l3 3v5h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span>
+        <h4>Entregado</h4>
+        <p>Remito adjunto y pedido cerrado.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CONTACTO ============================ -->
+<section id="contact" class="contact">
+  <div class="contact-inner">
+    <div class="contact-eyebrow">
+      <span class="dot" style="width:.75rem;height:.75rem;border-radius:50%;background:var(--success);display:inline-block"></span>
+      <span>Software para talleres de sublimación</span>
+    </div>
+
+    <h2 class="contact-title"><span class="shiny">Hablemos de tu taller y llevémoslo al siguiente nivel.</span></h2>
+
+    <div class="contact-grid">
+      <div class="contact-item">
+        <span>Teléfono</span>
+        <!-- EDITAR: reemplazá el número de contacto por el tuyo -->
+        <p>11 0000-0000</p>
+      </div>
+      <div class="contact-item">
+        <span>Ubicación</span>
+        <p>Buenos Aires, Argentina</p>
+      </div>
+    </div>
+
+    <div class="contact-badges">
+      <p class="lbl">Simple por fuera, sólido por dentro</p>
+      <div class="contact-badge-row">
+        <span class="contact-badge"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg> Datos bajo tu control</span>
+        <span class="contact-badge"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg> Seguridad de serie</span>
+        <span class="contact-badge"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg> Respaldos con un clic</span>
+        <span class="contact-badge"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M11 18h2"/></svg> Pensado para el celular</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand-inner">
+          <img src="assets/logo-torcuato.png" alt="TorcuatoSublimación">
+          <h2>¿Listo para comenzar?</h2>
+          <!-- EDITAR: reemplazá el número de WhatsApp por el tuyo -->
+          <a class="btn-comenzar" href="https://wa.me/5490000000000" target="_blank" rel="noopener noreferrer">Comenzar</a>
+        </div>
+      </div>
+      <div class="footer-support">
+        <div class="footer-support-inner">
+          <span class="st">Soporte</span>
+          <div class="blk">
+            <p class="lbl">Teléfono</p>
+            <a class="val" href="tel:+541100000000">11 0000-0000</a>
+          </div>
+          <div class="blk">
+            <p class="lbl">Email</p>
+            <a class="val" href="mailto:hola@spsolutions.app">hola@spsolutions.app</a>
+          </div>
+          <ul class="socials">
+            <li><a href="#" aria-label="Facebook"><svg width="25" height="25" viewBox="0 0 25 25" xmlns="http://www.w3.org/2000/svg"><path d="M22.9128.769H2.0617A1.2935 1.2935 0 0 0 .769 2.0628v20.8511a1.2935 1.2935 0 0 0 1.2938 1.2926h11.2261v-9.0637H10.2448v-3.5476h3.0441V8.9843c0-3.0277 1.8483-4.6756 4.5491-4.6756 1.2937 0 2.4053.0964 2.7293.1395v7.1642h-1.8624c-1.4694 0-1.7539.6982-1.7539 1.723v1.2595h3.5133l-.4577 3.5476h-3.0556v9.0637h5.9618a1.2935 1.2935 0 0 0 1.2937-1.2934V2.0617A1.2935 1.2935 0 0 0 22.9128.769z"/></svg></a></li>
+            <li><a href="#" aria-label="Twitter"><svg width="23" height="23" viewBox="0 0 23 23" xmlns="http://www.w3.org/2000/svg"><path d="M21.3412 0H1.6588A1.6588 1.6588 0 0 0 0 1.6588v19.6824A1.6588 1.6588 0 0 0 1.6588 23h19.6824A1.6588 1.6588 0 0 0 23 21.3412V1.6588A1.6588 1.6588 0 0 0 21.3412 0zm-4.5904 8.9665c.0051.1132.0075.2269.0075.3411 0 3.4879-2.6549 7.51-7.5102 7.5102h-.0002c-1.4907 0-2.8778-.4369-4.046-1.1857.2066.0244.4168.0365.6296.0365 1.2368 0 2.3749-.4218 3.2784-1.1299-1.1555-.0214-2.1298-.7845-2.466-1.8334.1609.0309.3264.0478.4961.0478.2409 0 .4743-.0325.6961-.093-1.2078-.2418-2.1176-1.3093-2.1176-2.5874v-.0337c.3557.1977.7624.3167 1.1955.3301-.7087-.4729-1.1746-1.2813-1.1746-2.1971 0-.4836.1307-.9367.3574-1.3268 1.3017 1.5972 3.247 2.6476 5.4409 2.758-.)"/></svg></a></li>
+            <li><a href="#" aria-label="LinkedIn"><svg width="22" height="23" viewBox="0 0 22 23" xmlns="http://www.w3.org/2000/svg"><path d="M20.4133 0H1.5867C.7103 0 0 .7426 0 1.6588v19.6824C0 22.2574.7103 23 1.5867 23h18.8266c.8764 0 1.5867-.7426 1.5867-1.6588V1.6588C22 .7426 21.2897 0 20.4133 0zM7.8035 17.3848H5.1245V8.9586h2.679V17.3848zM6.4641 7.808h-.0174c-.899 0-1.4804-.647-1.4804-1.4556 0-.8268.5992-1.4559 1.5156-1.4559.9165 0 1.4804.629 1.4979 1.4559 0 .8086-.5814 1.4556-1.5157 1.4556zm10.9993 9.5768h-2.6786v-4.5078c0-1.1329-.3879-1.9055-1.3572-1.9055-.74 0-1.1808.5211-1.3745 1.0242-.0709.1801-.0881.4317-.0881.6835v4.7056H8.2861s.0351-7.6357 0-8.4262h2.6789v1.193c.356-.5761.993-1.3928 2.4144-1.3928 1.7625 0 3.0841 1.2043 3.0841 3.7924v4.8337z"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <ul class="footer-links">
+      <li><a href="#funciones">Funciones</a></li>
+      <li><a href="#flujo">Flujo de trabajo</a></li>
+      <li><a href="#planes">Planes</a></li>
+      <li><a href="#contact">Contacto</a></li>
+    </ul>
+    <p>© 2026 TorcuatoSublimación · Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<!-- WhatsApp flotante -->
+<a class="wa-float" href="https://wa.me/5490000000000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.1s-.7.9-.9 1.1c-.2.2-.3.2-.6.1-1.5-.7-2.5-1.3-3.5-3-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5s-.6-1.5-.9-2.1c-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.7.7-.9 1.6-.9 2.6.1 1.5.9 3 1.6 4 .9 1.3 2 2.3 3.5 3 .8.4 1.6.6 2.4.4.8-.2 1.4-.7 1.7-1.4.1-.3.2-.6.1-.9 0-.1-.1-.2-.2-.2zM12 21.5c-1.7 0-3.3-.4-4.7-1.2l-3.3.9.9-3.2C4.1 16.5 3.5 14.3 3.5 12 3.5 7.3 7.3 3.5 12 3.5S20.5 7.3 20.5 12 16.7 21.5 12 21.5zM12 1.5C6.2 1.5 1.5 6.2 1.5 12c0 1.9.5 3.7 1.4 5.3L1.5 22.5l5.3-1.4c1.6.9 3.4 1.4 5.2 1.4 5.8 0 10.5-4.7 10.5-10.5S17.8 1.5 12 1.5z"/></svg>
+</a>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

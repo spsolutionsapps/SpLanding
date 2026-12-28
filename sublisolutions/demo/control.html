@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es" data-user="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2747">
+<title>Control · TorcuatoSublimacion (DEMO)</title>
+<script src="assets/js/theme.js"></script>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-nav="control" data-title="Control">
+<div class="app-shell" id="appShell">
+    <div class="main">
+        <main class="content">
+
+            <div class="card card-alert-warn">
+                <h2 style="margin:0;">Revisión de control</h2>
+                <p class="muted small" style="margin:6px 0 0">
+                    Estos pedidos están listos para ser revisados. Abrí cada uno, verificá el trabajo completo y confirmá el control.
+                    Ningún ticket pasa a ENTREGADO sin aprobar esta etapa.
+                </p>
+            </div>
+
+            <div class="ticket-cards">
+                <div class="ticket-card s-warning">
+                    <div class="tc-top">
+                        <span class="num-tk">TK-1036</span>
+                        <span class="badge warning">En control</span>
+                    </div>
+                    <div class="tc-title">Flyers A5 full color</div>
+                    <div class="tc-meta">
+                        Imprenta San Martín · Impresión de papel · 500 hoja
+                    </div>
+                    <div class="tc-foot">
+                        <span class="badge muted">Resp: NAHUEL</span>
+                    </div>
+                    <div class="btn-row mt-1">
+                        <a class="btn btn-warn btn-block" href="ticket-view.html#control" data-demo-block="En la versión DEMO no se guardan datos.">Revisar y confirmar</a>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+<div class="overlay" id="overlay"></div>
+<script src="assets/js/demo.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

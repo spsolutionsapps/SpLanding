@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es" data-user="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2747">
+<title>Nuevo ticket · TorcuatoSublimacion (DEMO)</title>
+<script src="assets/js/theme.js"></script>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-nav="nuevo" data-title="Nuevo ticket">
+<div class="app-shell" id="appShell">
+    <div class="main">
+        <main class="content">
+
+            <form class="card ticket-form" method="post" action="actions.php" enctype="multipart/form-data"
+                  data-ticket-form data-draft="1"
+                  data-holidays='["2026-12-08","2026-12-25","2027-01-01"]' novalidate>
+                <input type="hidden" name="action" value="create">
+                <input type="hidden" name="redirect" value="ticket-new.php">
+
+                <div class="draft-banner" id="draftBanner" hidden>
+                    <span>Tenés un ticket sin terminar guardado en este dispositivo.</span>
+                    <div class="draft-actions">
+                        <button type="button" class="btn btn-sm" data-draft-restore>Restaurar</button>
+                        <button type="button" class="btn btn-sm btn-ghost" data-draft-discard>Descartar</button>
+                    </div>
+                </div>
+
+                <div class="ticket-layout">
+                    <div class="ticket-main">
+                        <h2 style="margin-top:0">Crear nuevo ticket</h2>
+                        <p class="card-sub">Completá los datos del trabajo. El número de ticket se asigna automáticamente.</p>
+
+                        <details class="form-section" open>
+                            <summary>Datos del trabajo</summary>
+                            <div class="form-grid">
+                                <div class="full">
+                                    <label for="f-titulo">Título del trabajo <span class="req">*</span></label>
+                                    <input type="text" id="f-titulo" name="titulo" required maxlength="150"
+                                           autocapitalize="sentences" enterkeyhint="next"
+                                           data-error="Poné un nombre al trabajo."
+                                           value=""
+                                           placeholder="Ej.: Buzos de egresados Colegio San Esteban">
+                                    <div class="hint">Es el nombre que identifica el trabajo. No lo confundas con el nombre del cliente.</div>
+                                </div>
+
+                                <div>
+                                    <label for="f-cliente">Cliente o empresa</label>
+                                    <div class="cli-combo">
+                                        <input type="text" id="f-cliente" name="cliente" maxlength="120"
+                                               autocomplete="off" autocapitalize="words" enterkeyhint="next"
+                                               role="combobox" aria-expanded="false" aria-autocomplete="list"
+                                               aria-controls="cliComboList"
+                                               placeholder="Buscar cliente o escribir un nombre"
+                                               value="">
+                                        <input type="hidden" id="f-cliente-id" name="cliente_id" value="">
+                                        <div class="cli-combo-list" id="cliComboList" role="listbox" hidden></div>
+                                    </div>
+                                    <div class="hint">Buscá por nombre, apellido, WhatsApp o mail. O escribí un nombre suelto si no querés registrarlo.</div>
+                                </div>
+                                <div>
+                                    <label for="f-telefono">Teléfono / WhatsApp</label>
+                                    <input type="tel" id="f-telefono" name="telefono" maxlength="40"
+                                           inputmode="tel" autocomplete="tel"
+                                           value="">
+                                </div>
+
+                                <div>
+                                    <label for="f-tipo">Tipo de trabajo <span class="req">*</span></label>
+                                    <select id="f-tipo" name="tipo_trabajo" required data-error="Elegí el tipo de trabajo.">
+                                        <option value="sublimacion_metro" selected>Sublimación por metro</option>
+                                        <option value="impresion_papel">Impresión de papel</option>
+                                        <option value="otro">Otro</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="f-responsable">Responsable <span class="req">*</span></label>
+                                    <select id="f-responsable" name="responsable" required data-error="Elegí el responsable.">
+                                        <option value="">Seleccionar…</option>
+                                        <option value="NAHUEL">NAHUEL</option>
+                                        <option value="SEBASTIAN">SEBASTIAN</option>
+                                    </select>
+                                    <div class="hint">Solo NAHUEL o SEBASTIAN.</div>
+                                </div>
+                            </div>
+                        </details>
+
+                        <details class="form-section">
+                            <summary>Detalles del trabajo</summary>
+                            <div class="form-grid">
+                                <div>
+                                    <label for="f-cantidad">Cantidad</label>
+                                    <input type="number" id="f-cantidad" name="cantidad" step="0.01" min="0" inputmode="decimal"
+                                           value="">
+                                </div>
+                                <div>
+                                    <label for="f-unidad">Unidad de medida</label>
+                                    <select id="f-unidad" name="unidad">
+                                        <option value="">—</option>
+                                        <option value="metro">metro</option>
+                                        <option value="unidad">unidad</option>
+                                        <option value="par">par</option>
+                                        <option value="docena">docena</option>
+                                        <option value="rollo">rollo</option>
+                                        <option value="hoja">hoja</option>
+                                        <option value="kg">kg</option>
+                                        <option value="otro">otro</option>
+                                    </select>
+                                </div>
+
+                                <div class="full">
+                                    <label for="f-descripcion">Descripción / observación</label>
+                                    <textarea id="f-descripcion" name="descripcion" autocapitalize="sentences"
+                                              placeholder="Detalles del pedido, medidas, colores, materiales…"></textarea>
+                                    <div class="hint">Se muestra al cliente en el link de seguimiento.</div>
+                                </div>
+                            </div>
+                        </details>
+
+                        <details class="form-section">
+                            <summary>Fechas y prioridad</summary>
+                            <div class="form-grid">
+                                <div>
+                                    <label for="f-prioridad">Prioridad</label>
+                                    <select id="f-prioridad" name="prioridad">
+                                        <option value="1">Alta</option>
+                                        <option value="2" selected>Normal</option>
+                                        <option value="3">Baja</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="f-ingreso">Fecha de ingreso</label>
+                                    <input type="date" id="f-ingreso" name="fecha_ingreso" value="2026-12-19">
+                                </div>
+
+                                <div>
+                                    <label for="f-dias">Días hábiles estimados</label>
+                                    <input type="number" id="f-dias" name="dias_habiles" min="0" step="1" inputmode="numeric"
+                                           value="1">
+                                    <div class="hint">Se calculan de lunes a viernes, sin feriados.</div>
+                                </div>
+                                <div>
+                                    <label for="f-estimada">Fecha estimada de entrega</label>
+                                    <input type="date" id="f-estimada" name="fecha_estimada" value="">
+                                    <div class="hint">Se calcula sola según los días hábiles. Cambiala solo si querés fijar una fecha manual.</div>
+                                </div>
+                            </div>
+                        </details>
+
+                        <details class="form-section">
+                            <summary>Finanzas del trabajo</summary>
+                            <div class="form-grid">
+                                <div>
+                                    <label for="f-precio">Precio total</label>
+                                    <input type="number" id="f-precio" name="precio_total" step="0.01" min="0" inputmode="decimal"
+                                           data-fin-precio value="" placeholder="0,00">
+                                    <div class="hint">Valor total acordado del trabajo. Dejalo vacío si todavía no definiste el precio.</div>
+                                </div>
+                                <div>
+                                    <label for="f-sena">Seña / adelanto</label>
+                                    <input type="number" id="f-sena" name="sena" step="0.01" min="0" inputmode="decimal"
+                                           data-fin-sena value="" placeholder="0,00">
+                                    <div class="hint">Monto que dejó el cliente como anticipo. Se registra como ingreso en Finanzas.</div>
+                                </div>
+
+                                <div>
+                                    <label for="f-medio-sena">Medio de pago de la seña</label>
+                                    <select id="f-medio-sena" name="medio_pago_sena">
+                                        <option value="efectivo" selected>Efectivo</option>
+                                        <option value="transferencia">Transferencia</option>
+                                        <option value="mercadopago">MercadoPago</option>
+                                        <option value="tarjeta">Tarjeta</option>
+                                        <option value="otro">Otro</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="f-saldo-calc">Saldo pendiente (calculado)</label>
+                                    <input type="text" id="f-saldo-calc" data-fin-saldo readonly value="—"
+                                           style="font-weight:700;background:var(--line-2,#eef2f7)">
+                                    <div class="hint">Precio total − seña. Se recalcula solo.</div>
+                                </div>
+
+                                <div class="full">
+                                    <div class="check-row">
+                                        <input type="checkbox" id="f-fijo" name="cliente_fijo" value="1">
+                                        <label for="f-fijo">Cliente fijo · cobra a fin de mes (cuenta corriente)</label>
+                                    </div>
+                                    <div class="hint">No se le exige saldo para entregar. Su deuda queda en “Cuentas por cobrar” de Finanzas.</div>
+                                </div>
+                            </div>
+                        </details>
+
+                        <details class="form-section">
+                            <summary>Administración</summary>
+                            <div class="form-grid">
+                                <div class="full">
+                                    <label for="f-observaciones">Notas internas</label>
+                                    <textarea id="f-observaciones" name="observaciones"
+                                              placeholder="Notas solo para administradores (no se muestran al cliente)."></textarea>
+                                </div>
+
+                                <div class="full">
+                                    <label>Etapas del flujo</label>
+                                    <div class="check-row">
+                                        <input type="checkbox" id="rc" name="requiere_corte" value="1">
+                                        <label for="rc">Requiere corte</label>
+                                    </div>
+                                    <div class="check-row">
+                                        <input type="checkbox" id="rf" name="requiere_confeccion" value="1">
+                                        <label for="rf">Requiere confección</label>
+                                    </div>
+                                    <div class="hint">CONTROL siempre está presente y no puede desactivarse.</div>
+                                </div>
+
+                                <div class="full">
+                                    <div class="check-row">
+                                        <input type="checkbox" id="cv" name="cliente_visible" value="1" checked>
+                                        <label for="cv">Mostrar el nombre del cliente en el seguimiento público</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+
+                    <aside class="ticket-aside">
+                        <!-- Resumen del ticket (se actualiza en vivo) -->
+                        <section class="side-card summary-card" aria-live="polite">
+                            <h3 class="side-card-title">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg>
+                                Resumen del ticket
+                            </h3>
+                            <dl class="summary-list">
+                                <div class="summary-row">
+                                    <dt>N° de ticket</dt>
+                                    <dd id="sumNumero" class="summary-num">Se asigna al crear</dd>
+                                </div>
+                                <div class="summary-row">
+                                    <dt>Trabajo</dt>
+                                    <dd id="sumTitulo">—</dd>
+                                </div>
+                                <div class="summary-row">
+                                    <dt>Cliente</dt>
+                                    <dd id="sumCliente">—</dd>
+                                </div>
+                                <div class="summary-row">
+                                    <dt>Entrega estimada</dt>
+                                    <dd id="sumFecha">—</dd>
+                                </div>
+                            </dl>
+                            <dl class="summary-list summary-money">
+                                <div class="summary-row">
+                                    <dt>Total</dt>
+                                    <dd id="sumTotal">—</dd>
+                                </div>
+                                <div class="summary-row">
+                                    <dt>Seña</dt>
+                                    <dd id="sumSena">—</dd>
+                                </div>
+                                <div class="summary-row summary-saldo">
+                                    <dt>Saldo</dt>
+                                    <dd id="sumSaldo">—</dd>
+                                </div>
+                            </dl>
+                        </section>
+
+                        <!-- Comprobantes -->
+                        <section class="side-card">
+                            <h3 class="side-card-title">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg>
+                                Comprobantes
+                            </h3>
+                            <label class="dropzone" for="f-comprobantes" data-dropzone data-target="f-comprobantes">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4"/><path d="m7.5 8.5 4.5-4.5 4.5 4.5"/><path d="M5 15v3.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V15"/></svg>
+                                <span>Arrastrá los comprobantes acá<br>o <strong>elegí desde el dispositivo</strong></span>
+                            </label>
+                            <input type="file" id="f-comprobantes" name="comprobantes[]" multiple
+                                   accept=".jpg,.jpeg,.png,.pdf,.webp,.tif,.tiff,.zip,.rar,.xls,.xlsx" class="sr-file">
+
+                            <ul class="file-chips" id="comprobanteChips" hidden></ul>
+                            <div class="hint">Facturas, recibos, remitos, fotos de entrega o cualquier comprobante del pedido. Se agruparán por ticket en la sección <strong>Comprobantes</strong>.</div>
+                        </section>
+
+                        <!-- Archivos adjuntos -->
+                        <section class="side-card">
+                            <h3 class="side-card-title">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.5 12.6 21a5 5 0 0 1-7-7l8.4-8.4a3.4 3.4 0 0 1 4.8 4.8l-8.5 8.5a1.8 1.8 0 0 1-2.6-2.6l7.9-7.9"/></svg>
+                                Archivos adjuntos
+                            </h3>
+                            <label class="btn btn-muted btn-lg attach-btn attach-btn-block" for="f-camara">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg>
+                                Sacar foto
+                            </label>
+                            <input type="file" id="f-camara" name="archivos[]" accept="image/*" capture="environment" class="sr-file">
+
+                            <label class="dropzone" for="f-archivos" data-dropzone data-target="f-archivos">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4"/><path d="m7.5 8.5 4.5-4.5 4.5 4.5"/><path d="M5 15v3.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V15"/></svg>
+                                <span>Arrastrá los archivos acá<br>o <strong>elegí desde el dispositivo</strong></span>
+                            </label>
+                            <input type="file" id="f-archivos" name="archivos[]" multiple
+                                   accept=".jpg,.jpeg,.png,.pdf,.webp,.tif,.tiff,.ai,.eps,.psd,.cdr,.svg,.zip,.rar,.xls,.xlsx,.xlsm" class="sr-file">
+
+                            <ul class="file-chips" id="fileChips" hidden></ul>
+                            <div class="hint">JPG, PNG, PDF, WEBP, TIFF, AI, EPS, PSD, CDR, SVG, ZIP, RAR, XLS, XLSX, XLSM. Máximo 25 MB por archivo. Los archivos son privados y solo los ven los administradores.</div>
+                        </section>
+                    </aside>
+                </div>
+
+                <div class="form-actions">
+                    <button class="btn btn-lg" type="submit" data-demo-block="En la versión DEMO no se guardan datos." data-loading-text="Creando ticket…">
+                        <span class="btn-label">Crear ticket</span>
+                        <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    </button>
+                    <a class="btn btn-ghost btn-lg" href="tickets.html">Cancelar</a>
+                </div>
+            </form>
+
+        </main>
+    </div>
+</div>
+<div class="overlay" id="overlay"></div>
+<script type="application/json" id="clientesData">[{"id":1,"nom":"Imprenta San Martín","wa":"11 5555-1234"},{"id":2,"nom":"Colegio Belgrano","wa":"11 5555-2211"},{"id":3,"nom":"Gimnasio FitZone","wa":"11 5555-7788"},{"id":4,"nom":"Estudio Contable Pérez","wa":"11 5555-9090"},{"id":5,"nom":"Club Atlético Tigre","wa":"11 5555-4433"}]</script>
+<script src="assets/js/demo.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

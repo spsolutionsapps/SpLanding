@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es" data-user="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2747">
+<title>Tickets · TorcuatoSublimacion (DEMO)</title>
+<script src="assets/js/theme.js"></script>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-nav="tickets" data-title="Tickets">
+<div class="app-shell" id="appShell">
+    <div class="main">
+        <main class="content">
+
+            <div class="card ticket-filter-card">
+                <details class="ticket-filter">
+                    <summary class="ticket-filter-summary">
+                        <span class="ticket-filter-title">
+                            <span class="ticket-filter-icon" aria-hidden="true"></span>
+                            <span>
+                                <strong>Filtrar por</strong>
+                                <small>Buscar, elegir criterios y ordenar tickets</small>
+                            </span>
+                        </span>
+                        <span class="ticket-filter-state">
+                            <span class="ticket-filter-hint">Mostrar opciones</span>
+                            <span class="ticket-filter-chevron" aria-hidden="true"></span>
+                        </span>
+                    </summary>
+                    <div class="ticket-filter-content">
+                        <form method="get" class="filters ticket-filter-grid">
+                            <div class="ticket-filter-search">
+                                <label for="ticket-search">Buscar</label>
+                                <input id="ticket-search" type="text" name="q" value="" placeholder="N°, título, cliente o teléfono">
+                            </div>
+                            <div>
+                                <label for="filter-status">Estado</label>
+                                <select id="filter-status" name="estado">
+                                    <option value="">Todos</option>
+                                    <option value="cola_impresion">En cola de impresión</option>
+                                    <option value="impresion">En impresión</option>
+                                    <option value="cola_sublimacion">En cola de sublimación</option>
+                                    <option value="sublimacion">En sublimación</option>
+                                    <option value="corte">En corte</option>
+                                    <option value="confeccion">En confección</option>
+                                    <option value="control">En control</option>
+                                    <option value="listo_entrega">Listo para entregar</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="filter-responsible">Responsable</label>
+                                <select id="filter-responsible" name="responsable">
+                                    <option value="">Todos</option>
+                                    <option value="NAHUEL">NAHUEL</option>
+                                    <option value="SEBASTIAN">SEBASTIAN</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="filter-type">Tipo de trabajo</label>
+                                <select id="filter-type" name="tipo">
+                                    <option value="">Todos</option>
+                                    <option value="sublimacion_metro">Sublimación por metro</option>
+                                    <option value="impresion_papel">Impresión de papel</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="filter-client">Cliente</label>
+                                <input id="filter-client" type="text" name="cliente" value="" placeholder="Nombre del cliente">
+                            </div>
+                            <div>
+                                <label for="filter-quick">Filtro rápido</label>
+                                <select id="filter-quick" name="filtro">
+                                    <option value="">Ninguno</option>
+                                    <option value="demorados">Demorados</option>
+                                    <option value="control">Pendientes de control</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="filter-entry-date">Ingreso desde</label>
+                                <input id="filter-entry-date" type="date" name="fi" value="">
+                            </div>
+                            <div>
+                                <label for="filter-due-date">Entrega hasta</label>
+                                <input id="filter-due-date" type="date" name="fe" value="">
+                            </div>
+                            <div>
+                                <label for="filter-order">Ordenar por</label>
+                                <select id="filter-order" name="orden">
+                                    <option value="recientes" selected>Más recientes</option>
+                                    <option value="ingreso_asc">Ingreso (antiguos)</option>
+                                    <option value="ingreso_desc">Ingreso (nuevos)</option>
+                                    <option value="entrega_asc">Entrega próxima</option>
+                                    <option value="entrega_desc">Entrega lejana</option>
+                                    <option value="prioridad">Prioridad</option>
+                                </select>
+                            </div>
+                            <div class="btn-row ticket-filter-actions">
+                                <button class="btn" type="submit">Aplicar filtros</button>
+                                <a class="btn btn-ghost" href="tickets.html">Limpiar</a>
+                            </div>
+                        </form>
+                    </div>
+                </details>
+            </div>
+
+            <div class="row row-between mb-1">
+                <strong>10 tickets</strong>
+                <a class="btn btn-sm" href="ticket-new.html">＋ Nuevo ticket</a>
+            </div>
+
+            <div class="ticket-cards">
+                <a class="ticket-card s-pending" href="ticket-view.html">
+                    <div class="tc-top">
+                        <span class="num-tk">TK-1042</span>
+                        <span class="badge pending">En cola de impresión</span>
+                    </div>
+                    <div class="tc-title">Banners de lona 3×1 m</div>
+                    <div class="tc-meta">Imprenta San Martín · Sublimación por metro · 12 metro</div>
+                    <div class="tc-obs"><span class="tc-obs-t">Obs.</span> Lona con ojetes en las cuatro puntas.</div>
+                    <div class="tc-foot">
+                        <span class="badge muted">Resp: NAHUEL</span>
+                    </div>
+                    <div class="tc-foot">
+                        <span class="tc-meta">Entrega: 22/12/2026</span>
+                        <span class="badge warning">Saldo: $180.000</span>
+                    </div>
+                </a>
+
+                <a class="ticket-card s-pending" href="ticket-view.html">
+                    <div class="tc-top">
+                        <span class="num-tk">TK-1041</span>
+                        <span class="badge pending">En impresión</span>
+                    </div>
+                    <div class="tc-title">Remeras sublimadas para evento</div>
+                    <div class="tc-meta">Gimnasio FitZone · Sublimación por metro · 40 unidad</div>
+                    <div class="tc-foot">
+                        <span class="badge muted">Resp: SEBASTIAN</span>
+                    </div>
+                    <div class="tc-foot">
+                        <span class="tc-meta">Entrega: 21/12/2026</span>
+                        <span class="badge warning">Saldo: $180.000</span>
+                    </div>
+                </a>
+
+                <a class="ticket-card s-pending" href="ticket-view.html">
+                    <div class="tc-top">
+                        <span class="num-tk">TK-1040</span>
+                        <span class="badge pending">En cola de sublimación</span>
+                    </div>
+                    <div class="tc-title">Banderines de tela institucionales</div>
+                    <div class="tc-meta">Colegio Belgrano · Sublimación por metro · 30 unidad</div>
+                    <div class="tc-foot">
+                        <span class="badge muted">Resp: NAHUEL</span>
+                    </div>
+                    <div class="tc-foot">
+                        <span class="tc-meta">Entrega: 20/12/2026</span>
+                        <span class="badge done">Cobrado</span>
+                    </div>
+                </a>
+
+                <a class="ticket-card s-production" href="ticket-view.html">
+                    <div class="tc-top">
+                        <span class="num-tk">TK-1039</span>
+                        <span class="badge production">En sublimación</span>
+                    </div>
+                    <div class="tc-title">Almohadones personalizados</div>
+                    <div class="tc-meta">Club Atlético Tigre · Sublimación por metro · 25 par</div>
+                    <div class="tc-foot">
+                        <span class="badge muted">Resp: SEBASTIAN</span>
+                    </div>
+                    <div class="tc-foot">
+                        <span class="tc-meta">Entrega: 20/12/2026</span>
+                        <span class="badge done">Cobrado</span>
+                    </div>
+                </a>
+
+                <a class="ticket-card s-production s-late" href="ticket-view.html">
+                    <div class="tc-top">
+                        <span class="num-tk">TK-1038</span>
+                        <span class="badge production">En corte</span>
+                    </div>
+                    <div class="tc-title">Cortinas blackout medidas</div>
+                    <div class="tc-meta">Textil Norte SRL · Sublimación por metro · 8 rollo</div>
+                    <div class="tc-obs"><span class="tc-obs-t">Obs.</span> Cliente pidió el dobladillo reforzado.</div>
+                    <div class="tc-foot">
+                        <span class="badge muted">Resp: NAHUEL</span>
+                        <span class="badge late">Demorado</span>
+                    </div>
+                    <div class="tc-foot">
+                        <span class="tc-meta">Entrega: 17/12/2026</span>
+                        <span class="badge warning">Saldo: $180.000</span>
+                    </div>
+                </a>
+
+                <a class="ticket-card s-production s-late" href="ticket-view.html">
+                    <div class="tc-top">
+                        <span class="num-tk">TK-1037</span>
+                        <span class="badge production">En confección</span>
+                    </div>
+                    <div class="tc-title">Uniformes de trabajo bordados</div>
+                    <div class="tc-meta">Estudio Contable Pérez · Otro · 15 unidad</div>
+                    <div class="tc-foot">
+                        <span class="badge muted">Resp: SEBASTIAN</span>
+                        <span class="badge late">Demorado</span>
+                    </div>
+                    <div class="tc-foot">
+                        <span class="tc-meta">Entrega: 18/12/2026</span>
+                        <span class="badge warning">Saldo: $180.000</span>
+                    </div>
+                </a>
+
+                <a class="ticket-card s-warning" href="ticket-view.html">
+                    <div class="tc-top">
+                        <span class="num-tk">TK-1036</span>
+                        <span class="badge warning">En control</span>
+                    </div>
+                    <div class="tc-title">Flyers A5 full color</div>
+                    <div class="tc-meta">Imprenta San Martín · Impresión de papel · 500 hoja</div>
+                    <div class="tc-foot">
+                        <span class="badge muted">Resp: NAHUEL</span>
+                    </div>
+                    <div class="tc-foot">
+                        <span class="tc-meta">Entrega: 19/12/2026</span>
+                        <span class="badge done">Cobrado</span>
+                    </div>
+                </a>
+
+                <a class="ticket-card s-ready" href="ticket-view.html">
+                    <div class="tc-top">
+                        <span class="num-tk">TK-1035</span>
+                        <span class="badge ready">Listo para entregar</span>
+                    </div>
+                    <div class="tc-title">Tazas sublimadas con logo</div>
+                    <div class="tc-meta">Gimnasio FitZone · Sublimación por metro · 60 unidad</div>
+                    <div class="tc-foot">
+                        <span class="badge muted">Resp: SEBASTIAN</span>
+                    </div>
+                    <div class="tc-foot">
+                        <span class="tc-meta">Entrega: 19/12/2026</span>
+                        <span class="badge done">Cobrado</span>
+                    </div>
+                </a>
+
+                <a class="ticket-card s-done" href="ticket-view.html">
+                    <div class="tc-top">
+                        <span class="num-tk">TK-1034</span>
+                        <span class="badge done">Entregado</span>
+                    </div>
+                    <div class="tc-title">Lona publicitaria 4×2 m</div>
+                    <div class="tc-meta">Colegio Belgrano · Sublimación por metro · 4 unidad</div>
+                    <div class="tc-foot">
+                        <span class="badge muted">Resp: NAHUEL</span>
+                    </div>
+                    <div class="tc-foot">
+                        <span class="tc-meta">Entrega: 12/12/2026</span>
+                        <span class="badge done">Cobrado</span>
+                    </div>
+                </a>
+
+                <a class="ticket-card s-done" href="ticket-view.html">
+                    <div class="tc-top">
+                        <span class="num-tk">TK-1033</span>
+                        <span class="badge done">Entregado</span>
+                    </div>
+                    <div class="tc-title">Etiquetas textiles</div>
+                    <div class="tc-meta">Textil Norte SRL · Otro · 1000 unidad</div>
+                    <div class="tc-foot">
+                        <span class="badge muted">Resp: SEBASTIAN</span>
+                    </div>
+                    <div class="tc-foot">
+                        <span class="tc-meta">Entrega: 10/12/2026</span>
+                        <span class="badge done">Cobrado</span>
+                    </div>
+                </a>
+            </div>
+
+        </main>
+    </div>
+</div>
+<div class="overlay" id="overlay"></div>
+<a href="ticket-new.html" class="fab" id="fabNuevo" aria-label="Nuevo ticket">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+</a>
+<script src="assets/js/demo.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

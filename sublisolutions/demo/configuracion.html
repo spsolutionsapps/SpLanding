@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es" data-user="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2747">
+<title>Configuración · TorcuatoSublimacion (DEMO)</title>
+<script src="assets/js/theme.js"></script>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-nav="configuracion" data-title="Configuración">
+<div class="app-shell" id="appShell">
+    <div class="main">
+        <main class="content">
+
+            <div class="card">
+                <h2 style="margin:0">Configuración general</h2>
+                <p class="card-sub">Estos datos se muestran en el título del navegador, en el encabezado del panel y en la pantalla de inicio de sesión.</p>
+            </div>
+
+            <div class="card">
+                <form method="post" action="actions.php">
+                    <input type="hidden" name="action" value="settings_save">
+                    <input type="hidden" name="redirect" value="configuracion.php">
+                    <div class="form-grid">
+                        <div>
+                            <label>Nombre del sistema</label>
+                            <input type="text" name="app_name" maxlength="80" value="TorcuatoSublimacion" required>
+                            <p class="hint">Aparece en la barra del navegador y en los encabezados.</p>
+                        </div>
+                        <div>
+                            <label>Descripción</label>
+                            <input type="text" name="app_subtitle" maxlength="160" value="Sistema de gestión de producción">
+                            <p class="hint">Texto que se muestra debajo del logo en el inicio de sesión.</p>
+                        </div>
+                    </div>
+                    <button class="btn mt-2" type="submit" data-demo-block="En la versión DEMO no se guardan datos.">Guardar cambios</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <h2>Información del sistema</h2>
+                <div class="work-data">
+                    <div class="work-data-item"><span>Versión de la aplicación</span><strong>1.1.0</strong></div>
+                    <div class="work-data-item"><span>Versión de la base de datos</span><strong>12</strong></div>
+                    <div class="work-data-item"><span>Instalado</span><strong>14/12/2026 09:00</strong></div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+<div class="overlay" id="overlay"></div>
+<script src="assets/js/demo.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

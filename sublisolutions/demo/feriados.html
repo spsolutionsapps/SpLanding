@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es" data-user="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2747">
+<title>Feriados · TorcuatoSublimacion (DEMO)</title>
+<script src="assets/js/theme.js"></script>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-nav="feriados" data-title="Feriados">
+<div class="app-shell" id="appShell">
+    <div class="main">
+        <main class="content">
+
+            <div class="card">
+                <h2 style="margin:0">Feriados</h2>
+                <p class="card-sub">Los feriados se excluyen del cálculo de días hábiles. Se cargaron automáticamente los feriados
+                    nacionales del año actual y el siguiente; podés agregar o quitar los que necesites.</p>
+            </div>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h2>Agregar feriado</h2>
+                    <form method="post" action="actions.php">
+                        <input type="hidden" name="action" value="holiday_add">
+                        <input type="hidden" name="redirect" value="feriados.php">
+                        <label>Fecha</label>
+                        <input type="date" name="fecha" required>
+                        <label>Descripción</label>
+                        <input type="text" name="descripcion" maxlength="120" placeholder="Ej.: Feriado puente">
+                        <button class="btn mt-1" type="submit" data-demo-block="En la versión DEMO no se guardan datos.">Agregar</button>
+                    </form>
+                </div>
+
+                <div class="card">
+                    <h2>Listado (10)</h2>
+                    <div class="table-wrap" style="max-height:420px; overflow-y:auto">
+                        <table class="data">
+                            <thead><tr><th>Fecha</th><th>Descripción</th><th></th></tr></thead>
+                            <tbody>
+                                <tr>
+                                    <td>01/01/2026</td>
+                                    <td>Año Nuevo</td>
+                                    <td>
+                                        <form class="inline-form" method="post" action="actions.php">
+                                            <input type="hidden" name="action" value="holiday_delete">
+                                            <input type="hidden" name="id" value="1">
+                                            <input type="hidden" name="redirect" value="feriados.php">
+                                            <button class="btn btn-ghost btn-sm" type="submit"
+                                                    data-demo-block="En la versión DEMO no se guardan datos."
+                                                    data-confirm="¿Eliminar este feriado?">Quitar</button>
+                                        </form>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>16/02/2026</td>
+                                    <td>Carnaval</td>
+                                    <td>
+                                        <form class="inline-form" method="post" action="actions.php">
+                                            <input type="hidden" name="action" value="holiday_delete">
+                                            <input type="hidden" name="id" value="2">
+                                            <input type="hidden" name="redirect" value="feriados.php">
+                                            <button class="btn btn-ghost btn-sm" type="submit"
+                                                    data-demo-block="En la versión DEMO no se guardan datos."
+                                                    data-confirm="¿Eliminar este feriado?">Quitar</button>
+                                        </form>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>17/02/2026</td>
+                                    <td>Carnaval</td>
+                                    <td>
+                                        <form class="inline-form" method="post" action="actions.php">
+                                            <input type="hidden" name="action" value="holiday_delete">
+                                            <input type="hidden" name="id" value="3">
+                                            <input type="hidden" name="redirect" value="feriados.php">
+                                            <button class="btn btn-ghost btn-sm" type="submit"
+                                                    data-demo-block="En la versión DEMO no se guardan datos."
+                                                    data-confirm="¿Eliminar este feriado?">Quitar</button>
+                                        </form>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>24/03/2026</td>
+                                    <td>Día de la Memoria</td>
+                                    <td>
+                                        <form class="inline-form" method="post" action="actions.php">
+                                            <input type="hidden" name="action" value="holiday_delete">
+                                            <input type="hidden" name="id" value="4">
+                                            <input type="hidden" name="redirect" value="feriados.php">
+                                            <button class="btn btn-ghost btn-sm" type="submit"
+                                                    data-demo-block="En la versión DEMO no se guardan datos."
+                                                    data-confirm="¿Eliminar este feriado?">Quitar</button>
+                                        </form>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>02/04/2026</td>
+                                    <td>Malvinas Argentinas</td>
+                                    <td>
+                                        <form class="inline-form" method="post" action="actions.php">
+                                            <input type="hidden" name="action" value="holiday_delete">
+                                            <input type="hidden" name="id" value="5">
+                                            <input type="hidden" name="redirect" value="feriados.php">
+                                            <button class="btn btn-ghost btn-sm" type="submit"
+                                                    data-demo-block="En la versión DEMO no se guardan datos."
+                                                    data-confirm="¿Eliminar este feriado?">Quitar</button>
+                                        </form>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>01/05/2026</td>
+                                    <td>Día del Trabajador</td>
+                                    <td>
+                                        <form class="inline-form" method="post" action="actions.php">
+                                            <input type="hidden" name="action" value="holiday_delete">
+                                            <input type="hidden" name="id" value="6">
+                                            <input type="hidden" name="redirect" value="feriados.php">
+                                            <button class="btn btn-ghost btn-sm" type="submit"
+                                                    data-demo-block="En la versión DEMO no se guardan datos."
+                                                    data-confirm="¿Eliminar este feriado?">Quitar</button>
+                                        </form>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>25/05/2026</td>
+                                    <td>Revolución de Mayo</td>
+                                    <td>
+                                        <form class="inline-form" method="post" action="actions.php">
+                                            <input type="hidden" name="action" value="holiday_delete">
+                                            <input type="hidden" name="id" value="7">
+                                            <input type="hidden" name="redirect" value="feriados.php">
+                                            <button class="btn btn-ghost btn-sm" type="submit"
+                                                    data-demo-block="En la versión DEMO no se guardan datos."
+                                                    data-confirm="¿Eliminar este feriado?">Quitar</button>
+                                        </form>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>09/07/2026</td>
+                                    <td>Día de la Independencia</td>
+                                    <td>
+                                        <form class="inline-form" method="post" action="actions.php">
+                                            <input type="hidden" name="action" value="holiday_delete">
+                                            <input type="hidden" name="id" value="8">
+                                            <input type="hidden" name="redirect" value="feriados.php">
+                                            <button class="btn btn-ghost btn-sm" type="submit"
+                                                    data-demo-block="En la versión DEMO no se guardan datos."
+                                                    data-confirm="¿Eliminar este feriado?">Quitar</button>
+                                        </form>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>08/12/2026</td>
+                                    <td>Inmaculada Concepción</td>
+                                    <td>
+                                        <form class="inline-form" method="post" action="actions.php">
+                                            <input type="hidden" name="action" value="holiday_delete">
+                                            <input type="hidden" name="id" value="9">
+                                            <input type="hidden" name="redirect" value="feriados.php">
+                                            <button class="btn btn-ghost btn-sm" type="submit"
+                                                    data-demo-block="En la versión DEMO no se guardan datos."
+                                                    data-confirm="¿Eliminar este feriado?">Quitar</button>
+                                        </form>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>25/12/2026</td>
+                                    <td>Navidad</td>
+                                    <td>
+                                        <form class="inline-form" method="post" action="actions.php">
+                                            <input type="hidden" name="action" value="holiday_delete">
+                                            <input type="hidden" name="id" value="10">
+                                            <input type="hidden" name="redirect" value="feriados.php">
+                                            <button class="btn btn-ghost btn-sm" type="submit"
+                                                    data-demo-block="En la versión DEMO no se guardan datos."
+                                                    data-confirm="¿Eliminar este feriado?">Quitar</button>
+                                        </form>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+<div class="overlay" id="overlay"></div>
+<script src="assets/js/demo.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

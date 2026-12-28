@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es" data-user="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2747">
+<title>Respaldos · TorcuatoSublimacion (DEMO)</title>
+<script src="assets/js/theme.js"></script>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-nav="respaldos" data-title="Respaldos">
+<div class="app-shell" id="appShell">
+    <div class="main">
+        <main class="content">
+
+            <div class="card">
+                <h2 style="margin:0">Respaldos</h2>
+                <p class="card-sub">Descargá copias de seguridad de la base de datos, de los archivos adjuntos o un export de tickets.
+                    Las descargas requieren sesión de administrador; no se exponen por URL pública.</p>
+                <div class="modal-list">
+                    <div><span>Último respaldo registrado</span><strong>19/12/2026 09:00</strong></div>
+                    <div><span>Tamaño de la base de datos</span><strong>248,0 KB</strong></div>
+                    <div><span>Archivos adjuntos</span><strong>12</strong></div>
+                    <div><span>Soporte ZIP</span><strong>Disponible</strong></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Descargar</h2>
+                <div class="btn-row">
+                    <a class="btn" href="backup.php?tipo=full" data-demo-block="En la versión DEMO no se descargan archivos.">Descargar respaldo completo (base + adjuntos, .zip)</a>
+                    <a class="btn btn-muted" href="backup.php?tipo=db" data-demo-block="En la versión DEMO no se descargan archivos.">Descargar solo la base de datos (.sqlite)</a>
+                    <a class="btn btn-muted" href="backup.php?tipo=csv" data-demo-block="En la versión DEMO no se descargan archivos.">Exportar tickets (.csv)</a>
+                    <a class="btn btn-muted" href="backup.php?tipo=files" data-demo-block="En la versión DEMO no se descargan archivos.">Descargar solo los adjuntos (.zip)</a>
+                </div>
+                <p class="hint mt-1">Recomendado: el <strong>respaldo completo</strong> incluye la base y los adjuntos, y se restaura de una sola vez. Cada descarga queda registrada en la auditoría.</p>
+            </div>
+
+            <div class="card">
+                <h2>Restaurar</h2>
+                <p class="card-sub">Si algún día se pierde la información, subí acá un <strong>respaldo completo (.zip)</strong> o una base <code>.sqlite</code> que hayas descargado antes.
+                    Se reemplaza la base actual y se recuperan los adjuntos. <strong>Antes de reemplazar, el sistema guarda automáticamente una copia de la base vigente</strong>, por si te equivocaste de archivo.</p>
+                <form method="post" action="actions.php" enctype="multipart/form-data" autocomplete="off" data-demo-block="En la versión DEMO no se guardan datos.">
+                    <input type="hidden" name="action" value="backup_restore">
+                    <input type="hidden" name="redirect" value="respaldos.php">
+                    <label for="restore-file">Archivo de respaldo (.zip o .sqlite)</label>
+                    <input id="restore-file" type="file" name="backup" accept=".zip,.sqlite,.sqlite3,.db" required>
+                    <label class="mt-1" style="display:flex;gap:8px;align-items:center;font-weight:400">
+                        <input type="checkbox" name="confirmar" value="1" required style="width:auto">
+                        Entiendo que se reemplazará la base de datos actual.
+                    </label>
+                    <div class="btn-row mt-2">
+                        <button class="btn btn-bad" type="submit" data-demo-block="En la versión DEMO no se guardan datos.">Restaurar</button>
+                    </div>
+                </form>
+                <p class="hint">Tras restaurar, el sistema te pedirá iniciar sesión de nuevo. Tamaño máximo de subida del servidor: 64M.</p>
+            </div>
+
+            <div class="card">
+                <h2>Respaldo manual desde cPanel</h2>
+                <ol class="small">
+                    <li>Ingresá a cPanel → <strong>Administrador de archivos</strong>.</li>
+                    <li>Ubicá la carpeta privada de datos (se muestra abajo).</li>
+                    <li>Descargá <code>torcuatosub.sqlite</code> (base de datos) y la carpeta <code>files/</code> (adjuntos).</li>
+                    <li>Guardá ambos en un lugar seguro. Para recuperar, subilos de nuevo a esa carpeta.</li>
+                </ol>
+                <div class="modal-list">
+                    <div><span>Carpeta privada</span><strong style="word-break:break-all">/home/torcuato/private_data/files</strong></div>
+                    <div><span>Base de datos</span><strong style="word-break:break-all">/home/torcuato/private_data/torcuatosub.sqlite</strong></div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+<div class="overlay" id="overlay"></div>
+<script src="assets/js/demo.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

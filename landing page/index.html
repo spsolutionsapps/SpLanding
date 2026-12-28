@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Sistema de gestión de producción para talleres de sublimación e impresión: tickets con seguimiento, control de calidad, finanzas, stock y página de seguimiento para clientes.">
+<meta name="theme-color" content="#0A1533">
+<title>TorcuatoSublimación · Sistema de gestión de producción</title>
+<link rel="icon" href="assets/logo-torcuato.png">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="atmos"></div>
+
+<!-- ============================ NAV ============================ -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top">
+      <img class="brand-logo" src="assets/logo-torcuato.png" alt="TorcuatoSublimación">
+      <span class="brand-txt">
+        <strong>TorcuatoSublimación</strong>
+        <span>Sistema de tickets</span>
+      </span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#funciones">Funciones</a>
+      <a href="#flujo">Flujo</a>
+      <a href="#seguimiento">Seguimiento</a>
+      <a href="#celular">Celular</a>
+      <a href="#planes">Planes</a>
+      <a href="#faq">Preguntas</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-sm" href="#planes">Ver planes</a>
+      <!-- EDITAR: reemplazá el número de WhatsApp por el tuyo -->
+      <a class="btn btn-wa btn-sm" href="https://wa.me/5490000000000" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 01-11.9 7L4 20l1-4.1A8 8 0 1120 12z"/></svg>
+        Hablemos por WhatsApp
+      </a>
+      <button class="burger" id="burger" type="button" aria-label="Menú">
+        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="2.4"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============================ HERO ============================ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow reveal"><i class="dot"></i> Sistema de gestión de producción</span>
+      <h1 class="reveal d1">Toda tu producción, <span class="g">bajo control</span>.</h1>
+      <p class="hero-sub reveal d2">El software que ordena un taller de sublimación de punta a punta: tickets con seguimiento, control de calidad obligatorio, finanzas con cuentas corrientes, stock de insumos y una página de seguimiento para tus clientes.</p>
+      <div class="btn-row reveal d3">
+        <a class="btn btn-lg" href="#planes">Ver planes</a>
+        <a class="btn btn-wa btn-lg" href="https://wa.me/5490000000000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 01-11.9 7L4 20l1-4.1A8 8 0 1120 12z"/></svg>
+          Escribir por WhatsApp
+        </a>
+      </div>
+      <ul class="hero-trust reveal d4">
+        <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Corre en tu propio hosting PHP</li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Sin servicios pagos</li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> PC y celular</li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Respaldos con un clic</li>
+      </ul>
+    </div>
+
+    <!-- Gráficos decorativos (sin mostrar la app) -->
+    <div class="hero-visual reveal d2">
+      <span class="hv-blob"></span>
+      <div class="hv-card hv-a">
+        <span class="hv-ico" style="--c:#22c55e"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span>
+        <div><strong>Control de calidad</strong><span>Ningún pedido sale sin revisarse</span></div>
+      </div>
+      <div class="hv-card hv-b">
+        <span class="hv-ico" style="--c:#2F73F2"><svg viewBox="0 0 24 24"><path d="M3 5h11v11H3z"/><path d="M14 8h4l3 3v5h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span>
+        <div><strong>Pedido entregado</strong><span>TK-00124 · hace 5 min</span></div>
+      </div>
+      <div class="hv-card hv-c">
+        <span class="hv-ico" style="--c:#f59e0b"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 6H9.5a2.5 2.5 0 000 5H14a2.5 2.5 0 010 5H6"/></svg></span>
+        <div><strong>Cuentas por cobrar</strong><span>Todo a cobrar, en una tabla</span></div>
+      </div>
+      <div class="hv-card hv-d">
+        <span class="hv-ico" style="--c:#8b5cf6"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 007 0l3-3a5 5 0 00-7-7l-1 1"/><path d="M14 11a5 5 0 00-7 0l-3 3a5 5 0 007 7l1-1"/></svg></span>
+        <div><strong>Seguimiento para el cliente</strong><span>Un link, sin llamadas</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-fade"></div>
+</section>
+
+<!-- ============================ DOLOR / SOLUCIÓN ============================ -->
+<section class="section-sm">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow center"><i class="dot"></i> El día a día del taller</span>
+      <h2>Los problemas de siempre, <span class="g">resueltos</span>.</h2>
+      <p>Si gestionás pedidos por WhatsApp, papelitos o planillas, estos son los dolores que este sistema elimina.</p>
+    </div>
+    <div class="pains">
+      <div class="pain reveal">
+        <div class="q">¿En qué etapa está este pedido? ¿Quién lo tiene?</div>
+        <div class="a"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg><span>Tablero con las 9 etapas, responsable asignado y fecha estimada de cada trabajo. Todo el taller ve lo mismo.</span></div>
+      </div>
+      <div class="pain reveal d1">
+        <div class="q">Se me pasó la fecha de entrega.</div>
+        <div class="a"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg><span>La fecha se calcula con días hábiles (sin fines de semana ni feriados). El panel marca en rojo los <strong>demorados</strong>.</span></div>
+      </div>
+      <div class="pain reveal d2">
+        <div class="q">¿Cuánto me deben y cuánto gané este mes?</div>
+        <div class="a"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg><span>Libro de caja con ingresos, egresos, resultado del mes y <strong>cuentas por cobrar</strong> por cliente.</span></div>
+      </div>
+      <div class="pain reveal d3">
+        <div class="q">El cliente llama tres veces por día.</div>
+        <div class="a"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg><span>Le mandás un link de seguimiento por WhatsApp y ve el avance él mismo, sin llamar.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FUNCIONES ============================ -->
+<section class="section" id="funciones">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <div class="pills">
+        <span class="pill on">Tickets</span>
+        <span class="pill">Control</span>
+        <span class="pill">Finanzas</span>
+        <span class="pill">Stock</span>
+        <span class="pill">Seguimiento</span>
+      </div>
+      <h2>Un sistema completo, <span class="g">no un parche</span>.</h2>
+      <p>Cada módulo está pensado para el trabajo real del taller y se conecta con los demás.</p>
+    </div>
+    <div class="mods">
+      <article class="mod reveal">
+        <span class="m-ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M4 9h16M8 13h8"/></svg></span>
+        <h3>Tickets de producción</h3>
+        <p>Alta rápida con cliente, tipo de trabajo, cantidad, prioridad y adjuntos. Búsqueda, filtros y ordenamiento por fecha, prioridad o responsable.</p>
+        <div class="m-tags"><i>TK-00001</i><i>Filtros</i><i>Adjuntos</i><i>Prioridad</i></div>
+      </article>
+      <article class="mod reveal d1">
+        <span class="m-ico"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span>
+        <h3>Control de calidad obligatorio</h3>
+        <p>Ningún pedido se entrega sin pasar por CONTROL. Aprobás o devolvés a producción con motivo. Queda registrado quién y cuándo lo aprobó.</p>
+        <div class="m-tags"><i>Bandeja de control</i><i>Devoluciones</i><i>Remito</i></div>
+      </article>
+      <article class="mod reveal d2">
+        <span class="m-ico"><svg viewBox="0 0 24 24"><path d="M3 12h4l2 6 4-14 2 8h6"/></svg></span>
+        <h3>Flujo de 9 etapas</h3>
+        <p>Desde cola de impresión hasta entregado. Corte y confección son opcionales por ticket. Impresión de papel salta automáticamente las etapas que no aplican.</p>
+        <div class="m-tags"><i>Flujo adaptativo</i><i>Stepper visual</i></div>
+      </article>
+      <article class="mod reveal">
+        <span class="m-ico"><svg viewBox="0 0 24 24"><path d="M12 3v18M7 8h7a3 3 0 010 6H7"/></svg></span>
+        <h3>Finanzas y cuentas corrientes</h3>
+        <p>Libro de caja con ingresos y egresos. La seña y el cobro al entregar se registran solos. Cliente fijo = cuenta corriente. Todo a cobrar, en una tabla.</p>
+        <div class="m-tags"><i>Ingresos/Egresos</i><i>Saldos</i><i>Medios de pago</i></div>
+      </article>
+      <article class="mod reveal d1">
+        <span class="m-ico"><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4-9-4zM3 7v10l9 4 9-4V7"/></svg></span>
+        <h3>Stock de insumos</h3>
+        <p>El stock se calcula de los movimientos: entradas y salidas. Avisa cuando un insumo está bajo mínimo o en cero. Salida rápida con Enter desde producción.</p>
+        <div class="m-tags"><i>Mínimos</i><i>Categorías</i><i>Historial</i></div>
+      </article>
+      <article class="mod reveal d2">
+        <span class="m-ico"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 007 0l3-3a5 5 0 00-7-7l-1 1"/><path d="M14 11a5 5 0 00-7 0l-3 3a5 5 0 007 7l1-1"/></svg></span>
+        <h3>Seguimiento público</h3>
+        <p>Cada ticket tiene un link secreto. Tu cliente ve estado, avance y fecha estimada sin llamar. Se comparte por WhatsApp o copiando el enlace.</p>
+        <div class="m-tags"><i>Sin login</i><i>Token seguro</i><i>WhatsApp</i></div>
+      </article>
+      <article class="mod reveal">
+        <span class="m-ico"><svg viewBox="0 0 24 24"><path d="M8 2v3M16 2v3M3 8h18M5 6h14a2 2 0 012 2v12a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2z"/></svg></span>
+        <h3>Fechas y feriados</h3>
+        <p>Cálculo automático de fecha estimada por días hábiles. Feriados nacionales de Argentina precargados y personalizables (puentes, vacaciones).</p>
+        <div class="m-tags"><i>Días hábiles</i><i>Feriados AR</i></div>
+      </article>
+      <article class="mod reveal d1">
+        <span class="m-ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
+        <h3>Roles, historial y auditoría</h3>
+        <p>Administrador y operario de producción con permisos distintos. Cada acción queda en el historial del ticket y en un registro de auditoría inmutable.</p>
+        <div class="m-tags"><i>Roles</i><i>Trazabilidad</i></div>
+      </article>
+      <article class="mod reveal d2">
+        <span class="m-ico"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg></span>
+        <h3>Respaldos y recuperación</h3>
+        <p>Descargá base de datos, CSV de tickets y ZIP de adjuntos. Restaurá con un clic (hace copia de seguridad automática antes de reemplazar).</p>
+        <div class="m-tags"><i>ZIP</i><i>CSV</i><i>Restaurar</i></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FLUJO ============================ -->
+<section class="section" id="flujo">
+  <div class="wrap">
+    <div class="flow-head reveal">
+      <div class="flow-head-left">
+        <span class="eyebrow"><i class="dot"></i> El flujo de trabajo</span>
+        <h2>De la orden a la entrega,<br><span class="g">paso a paso.</span></h2>
+      </div>
+      <div class="flow-head-right">
+        <p>Seguí cada pedido en sus <b>9 etapas</b> de producción, con fechas reales y control de calidad incluido.</p>
+        <div class="fnav">
+          <button class="farrow" id="flowPrev" type="button" aria-label="Anterior">
+            <svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>
+          </button>
+          <button class="farrow" id="flowNext" type="button" aria-label="Siguiente">
+            <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow-track" id="flowTrack">
+      <article class="fc g-prep">
+        <span class="fc-num">01</span>
+        <span class="fc-ico"><svg viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><path d="M6 14h12v7H6z"/></svg></span>
+        <div class="fc-t">Cola de impresión</div>
+        <p class="fc-d">El pedido entra a la fila de impresión.</p>
+      </article>
+      <article class="fc g-prep">
+        <span class="fc-num">02</span>
+        <span class="fc-ico"><svg viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><path d="M6 14h12v7H6z"/></svg></span>
+        <div class="fc-t">Impresión</div>
+        <p class="fc-d">Se imprime el diseño en papel transfer.</p>
+      </article>
+      <article class="fc g-prep">
+        <span class="fc-num">03</span>
+        <span class="fc-ico"><svg viewBox="0 0 24 24"><path d="M7 15c-2-1.5-2-3.5 0-5s2-3.5 0-5M12 15c-2-1.5-2-3.5 0-5s2-3.5 0-5M17 15c-2-1.5-2-3.5 0-5s2-3.5 0-5"/></svg></span>
+        <div class="fc-t">Cola de sublimación</div>
+        <p class="fc-d">Espera la prensa térmica.</p>
+      </article>
+      <article class="fc g-prod">
+        <span class="fc-num">04</span>
+        <span class="fc-ico"><svg viewBox="0 0 24 24"><path d="M12 22a7 7 0 007-7c0-4-3-6-4-9-1 2-2 3-4 3 0-2-1-3-2-4 0 3-4 5-4 10a7 7 0 007 7z"/></svg></span>
+        <div class="fc-t">Sublimación</div>
+        <p class="fc-d">Transferencia por calor.</p>
+      </article>
+      <article class="fc g-prod">
+        <span class="fc-num">05</span>
+        <span class="fc-ico"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.12 15.88M14.47 14.48L20 20M8.12 8.12L12 12"/></svg></span>
+        <div class="fc-t">Corte</div>
+        <p class="fc-d">Se corta el trabajo.</p>
+        <span class="fc-opt">Opcional</span>
+      </article>
+      <article class="fc g-prod">
+        <span class="fc-num">06</span>
+        <span class="fc-ico"><svg viewBox="0 0 24 24"><path d="M16 3l4 2-2 4-2-1v13H8V8L6 9 4 5l4-2 4 3 4-3z"/></svg></span>
+        <div class="fc-t">Confección</div>
+        <p class="fc-d">Costura o armado final.</p>
+        <span class="fc-opt">Opcional</span>
+      </article>
+      <article class="fc g-ctrl">
+        <span class="fc-num">07</span>
+        <span class="fc-ico"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span>
+        <div class="fc-t">Control</div>
+        <p class="fc-d">Revisión obligatoria de calidad.</p>
+        <span class="fc-opt req">Obligatorio</span>
+      </article>
+      <article class="fc g-done">
+        <span class="fc-num">08</span>
+        <span class="fc-ico"><svg viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7l9-5z"/><path d="M12 12l9-5M12 12v10M12 12L3 7"/></svg></span>
+        <div class="fc-t">Listo para entregar</div>
+        <p class="fc-d">Aprobado, listo para salir.</p>
+      </article>
+      <article class="fc g-done">
+        <span class="fc-num">09</span>
+        <span class="fc-ico"><svg viewBox="0 0 24 24"><path d="M3 5h11v11H3z"/><path d="M14 8h4l3 3v5h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span>
+        <div class="fc-t">Entregado</div>
+        <p class="fc-d">Remito adjunto y pedido cerrado.</p>
+      </article>
+    </div>
+
+    <div class="flow-easy reveal d1">
+      <div class="fe fe-blue">
+        <span class="fe-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+        <div><strong>Fechas en días hábiles</strong><span>Calculamos la fecha estimada de entrega teniendo en cuenta los feriados argentinos.</span></div>
+      </div>
+      <div class="fe fe-green">
+        <span class="fe-ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
+        <div><strong>Control de calidad</strong><span>Evitá errores y asegurá la calidad de cada trabajo.</span></div>
+      </div>
+      <div class="fe fe-violet">
+        <span class="fe-ico"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></span>
+        <div><strong>Seguimiento en tiempo real</strong><span>Tu cliente ve el avance de su pedido con un simple link.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ SEGUIMIENTO ============================ -->
+<section class="section" id="seguimiento">
+  <div class="wrap seg-grid">
+    <div class="reveal">
+      <span class="eyebrow"><i class="dot"></i> Para tus clientes</span>
+      <h2>Tu cliente sigue el pedido <span class="g">solo</span>. Vos dejás de responder mensajes.</h2>
+      <p class="seg-lead">Cada ticket genera un enlace secreto con el estado real, el avance y la fecha estimada. Se comparte por WhatsApp con un botón y no muestra información interna ni los datos del taller.</p>
+      <ul class="seg-list">
+        <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Sin login.</strong> El cliente abre el link y listo, desde el celular.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Token seguro.</strong> Sin el enlace exacto no se accede. Los tickets de la papelera dejan de mostrarse.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Mensajes claros:</strong> "Tu pedido está en revisión final de calidad", "¡Ya podés retirarlo!".</span></li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn btn-wa" href="https://wa.me/5490000000000" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 01-11.9 7L4 20l1-4.1A8 8 0 1120 12z"/></svg> Compartir por WhatsApp</a>
+      </div>
+    </div>
+    <div class="seg-visual reveal d1">
+      <div class="seg-phone">
+        <div class="seg-phone-top">
+          <img src="assets/logo-torcuato.png" alt="TorcuatoSublimación">
+          <span>Seguimiento de tu pedido</span>
+        </div>
+        <div class="seg-card">
+          <div class="seg-top"><b>TK-00125</b><span class="badge ready">Listo para entregar</span></div>
+          <h4>Buzos institucionales</h4>
+          <div class="seg-msg ok"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> ¡Tu pedido está listo para entregar!</div>
+          <div class="seg-rows">
+            <div class="r"><span>Entrega estimada</span><strong>09/12/2026</strong></div>
+            <div class="r"><span>Plazo</span><span class="badge today">Hoy</span></div>
+          </div>
+        </div>
+        <div class="seg-notice">
+          <div class="h">Entregas de 14hs a 18hs</div>
+          <div class="s">Consultar por WhatsApp antes de venir</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CELULAR ============================ -->
+<section class="section" id="celular">
+  <div class="wrap cel-grid">
+    <div class="reveal">
+      <span class="eyebrow"><i class="dot"></i> Funciona en el celular</span>
+      <h2>Tu taller entero, <span class="g">en el bolsillo</span>.</h2>
+      <p class="cel-lead">Lo mismo que usás en la computadora está adaptado al teléfono. Cargá un pedido desde el mostrador, marcá una etapa al lado de la prensa o revisá el saldo desde donde estés, sin depender de la PC del taller.</p>
+      <div class="btn-row">
+        <a class="btn" href="#planes">Conocer los planes <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+    <div class="cel-cards reveal d1">
+      <div class="cel-card"><span class="cel-ico"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span><strong>Alta en el momento</strong><span>Creá un ticket desde el mostrador, con una sola mano.</span></div>
+      <div class="cel-card"><span class="cel-ico"><svg viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg></span><strong>Cámara del teléfono</strong><span>Sacale foto al diseño o al remito y adjuntala al pedido.</span></div>
+      <div class="cel-card"><span class="cel-ico"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M11 18h2"/></svg></span><strong>Se instala como app</strong><span>Desde el navegador queda un ícono en la pantalla de inicio.</span></div>
+      <div class="cel-card"><span class="cel-ico"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 007 0l3-3a5 5 0 00-7-7l-1 1"/><path d="M14 11a5 5 0 00-7 0l-3 3a5 5 0 007 7l1-1"/></svg></span><strong>Tu cliente también</strong><span>Abre el seguimiento desde su celular, sin descargar nada.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ ROLES ============================ -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow center"><i class="dot"></i> Usuarios y permisos</span>
+      <h2>Cada uno ve <span class="g">lo suyo</span>.</h2>
+      <p>Los dueños manejan todo; el taller opera sin tocar la parte sensible.</p>
+    </div>
+    <div class="roles">
+      <div class="role reveal">
+        <h3><span class="r-badge rb-blue">ADMIN · máx. 2</span> Administrador</h3>
+        <p>Control total del negocio y la configuración.</p>
+        <ul>
+          <li class="yes"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Crear, editar y eliminar tickets</li>
+          <li class="yes"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Finanzas: cobros, gastos y cuentas corrientes</li>
+          <li class="yes"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Stock, feriados y usuarios</li>
+          <li class="yes"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Papelera, respaldos y auditoría</li>
+        </ul>
+      </div>
+      <div class="role reveal d1">
+        <h3><span class="r-badge rb-amber">PRODUCCIÓN · sin límite</span> Operario</h3>
+        <p>Solo lo necesario para producir, sin riesgos.</p>
+        <ul>
+          <li class="yes"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Ver tickets y avanzar etapas</li>
+          <li class="yes"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Control de calidad y entregas</li>
+          <li class="yes"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Cargar archivos, remitos y movimientos de stock</li>
+          <li class="no"><svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg> No accede a finanzas, papelera, respaldos ni config</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ SEGURIDAD / STACK ============================ -->
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow center"><i class="dot"></i> Tecnología y seguridad</span>
+      <h2>Simple por fuera, <span class="g">sólido por dentro</span>.</h2>
+      <p>Sin servicios externos ni costos mensuales de terceros. Los datos quedan en tu propio hosting.</p>
+    </div>
+    <div class="stack-grid">
+      <div class="stack-item reveal"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg><div><strong>Datos bajo tu control</strong><span>Base SQLite y archivos en una carpeta privada fuera del alcance público.</span></div></div>
+      <div class="stack-item reveal d1"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg><div><strong>Seguridad de serie</strong><span>CSRF, escape de salida, consultas preparadas y bloqueo por intentos fallidos.</span></div></div>
+      <div class="stack-item reveal d2"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg><div><strong>Respaldos con un clic</strong><span>Base, CSV de tickets y ZIP de adjuntos. Restauración con copia de seguridad previa.</span></div></div>
+      <div class="stack-item reveal"><svg viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/><circle cx="12" cy="12" r="4"/></svg><div><strong>Modo claro y oscuro</strong><span>Interfaz clara y oscura, con preferencia que se recuerda por usuario.</span></div></div>
+      <div class="stack-item reveal d1"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M11 18h2"/></svg><div><strong>Pensado para el celular</strong><span>Botón flotante, cámara integrada y borrador autoguardado en el alta.</span></div></div>
+      <div class="stack-item reveal d2"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg><div><strong>Auditoría completa</strong><span>Quién hizo qué y cuándo: historial por ticket y registro inmutable del sistema.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PLANES ============================ -->
+<section class="section" id="planes">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow center"><i class="dot"></i> Planes</span>
+      <h2>Elegí cómo <span class="g">arrancar</span>.</h2>
+      <p>Instalación, puesta a punto y capacitación incluidas. Los precios se definen según tu taller.</p>
+    </div>
+    <div class="plans">
+      <div class="plan reveal">
+        <h3>Emprendedor</h3>
+        <p class="p-sub">Para arrancar a ordenar la producción de un solo responsable.</p>
+        <div class="p-price">A consultar<small> / licencia</small></div>
+        <ul class="p-list">
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Tickets, flujo de 9 etapas y control de calidad</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Seguimiento público para clientes</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> 1 administrador + producción</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Respaldos manuales</li>
+        </ul>
+        <a class="btn btn-ghost" href="#contacto">Consultar</a>
+      </div>
+
+      <div class="plan plan-pack featured reveal d1">
+        <span class="p-flag">Más elegido</span>
+        <h3>Pack Taller</h3>
+        <p class="p-sub">Sistema completo para talleres con varios responsables y clientes de cuenta corriente.</p>
+        <div class="p-price">A consultar<small> / licencia</small></div>
+        <ul class="p-list">
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Todo lo de Emprendedor</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Finanzas y cuentas corrientes</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Stock de insumos con mínimos</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> 2 administradores + producción ilimitada</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Instalación y capacitación</li>
+        </ul>
+        <a class="btn btn-pack" href="#contacto">Quiero este pack</a>
+      </div>
+
+      <div class="plan reveal d2">
+        <h3>A medida</h3>
+        <p class="p-sub">Para talleres que necesitan ajustes, migración de datos o desarrollos propios.</p>
+        <div class="p-price">A consultar<small> / proyecto</small></div>
+        <ul class="p-list">
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Todo lo de Pack Taller</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Migración de datos existentes</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Personalización de marca y reportes</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Soporte prioritario</li>
+        </ul>
+        <a class="btn btn-ghost" href="#contacto">Hablar con ventas</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FAQ ============================ -->
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow center"><i class="dot"></i> Preguntas frecuentes</span>
+      <h2>Lo que suelen <span class="g">preguntar</span>.</h2>
+    </div>
+    <div class="faq">
+      <details class="faq-item reveal" open>
+        <summary>¿Necesito pagar un servidor o mensualidad extra?</summary>
+        <div class="faq-body">No hay costos de terceros. El sistema corre con PHP y SQLite en un hosting común (o el que ya uses). Los datos quedan guardados en tu propio espacio, sin servicios pagos ni dependencias externas.</div>
+      </details>
+      <details class="faq-item reveal">
+        <summary>¿Se puede usar desde el celular en el taller?</summary>
+        <div class="faq-body">Sí. La interfaz está pensada para el celular: alta rápida de tickets, carga de archivos con la cámara y formularios cómodos. También podés "instalarlo" como app desde el navegador.</div>
+      </details>
+      <details class="faq-item reveal">
+        <summary>¿Mis clientes pueden ver el estado de su pedido?</summary>
+        <div class="faq-body">Sí. Cada ticket genera un link de seguimiento único que le mandás por WhatsApp. El cliente ve el avance y la fecha estimada, sin ver información interna del taller.</div>
+      </details>
+      <details class="faq-item reveal">
+        <summary>¿Puedo manejar clientes que pagan a fin de mes?</summary>
+        <div class="faq-body">Sí. Marcás al cliente como "cliente fijo" (cuenta corriente) y el sistema le permite entregar sin exigir el saldo, acumulando la deuda en la pantalla de Cuentas por cobrar.</div>
+      </details>
+      <details class="faq-item reveal">
+        <summary>¿Y si me equivoco o quiero volver atrás?</summary>
+        <div class="faq-body">Los tickets eliminados van a la Papelera y se pueden restaurar. Todo movimiento queda en el historial y en la auditoría. Además, podés descargar respaldos de la base y los archivos cuando quieras.</div>
+      </details>
+      <details class="faq-item reveal">
+        <summary>¿Cuánto tarda la puesta en marcha?</summary>
+        <div class="faq-body">La instalación es guiada y se hace en pocos minutos. Después de configurar tus responsables, tipos de trabajo y feriados, ya podés cargar el primer ticket. Si necesitás migrar datos, lo vemos en el plan a medida.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CTA ============================ -->
+<section class="section-sm" id="contacto">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <span class="eyebrow center"><i class="dot"></i> Empezá hoy</span>
+      <h2>Hablemos de tu taller y ordenalo de una vez.</h2>
+      <p>Te mostramos el sistema en vivo y respondemos tus dudas. Sin compromiso, sin vueltas.</p>
+      <div class="btn-row center">
+        <!-- EDITAR: reemplazá el número de WhatsApp y el correo por los tuyos -->
+        <a class="btn btn-wa btn-lg" href="https://wa.me/5490000000000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 01-11.9 7L4 20l1-4.1A8 8 0 1120 12z"/></svg>
+          Escribir por WhatsApp
+        </a>
+        <a class="btn btn-ghost btn-lg" href="mailto:hola@spsolutions.app">Pedir una demo</a>
+      </div>
+      <div class="cta-contacts">
+        <div class="cc"><span>WhatsApp</span><strong>11 0000-0000</strong></div>
+        <div class="cc"><span>Email</span><strong>hola@spsolutions.app</strong></div>
+        <div class="cc"><span>Ubicación</span><strong>Buenos Aires, Argentina</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <img src="assets/logo-torcuato.png" alt="TorcuatoSublimación">
+          <div>
+            <strong>TorcuatoSublimación</strong>
+            <div class="foot-sub">Sistema de gestión de producción</div>
+          </div>
+        </div>
+        <p>Software de tickets, control de calidad, finanzas, stock y seguimiento para talleres de sublimación e impresión.</p>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col">
+          <h5>Producto</h5>
+          <a href="#funciones">Funciones</a>
+          <a href="#flujo">Flujo de trabajo</a>
+          <a href="#seguimiento">Seguimiento</a>
+          <a href="#celular">Celular</a>
+        </div>
+        <div class="foot-col">
+          <h5>Comercial</h5>
+          <a href="#planes">Planes</a>
+          <a href="#faq">Preguntas frecuentes</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 TorcuatoSublimación · Todos los derechos reservados.</span>
+      <span>Desarrollado por <a href="https://www.spsolutions.app/" target="_blank" rel="noopener">SpSolutions</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
