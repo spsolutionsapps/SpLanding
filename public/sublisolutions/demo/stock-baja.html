@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="es" data-user="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2747">
+<title>Stock · TorcuatoSublimacion (DEMO)</title>
+<script src="assets/js/theme.js?v=2"></script>
+<link rel="stylesheet" href="assets/css/app.css?v=75">
+</head>
+<body>
+<div class="app-shell" id="appShell">
+    <aside class="sidebar" id="sidebar">
+        <div class="brand">
+                            <img class="brand-logo" src="logo-torcuato.png" alt="TorcuatoSublimacion">
+                        <button class="sidebar-close" id="btnMenuClose" type="button" aria-label="Cerrar menú">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+            </button>
+        </div>
+        <nav class="nav">
+                                            <div class="nav-group">
+                                            <a class="nav-item " href="dashboard.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></svg>
+                            </span>
+                            <span class="nav-label">Panel</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="tickets.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v1.5a2.5 2.5 0 0 0 0 5V17a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3.5a2.5 2.5 0 0 0 0-5V7Z"/><path d="M14 7v10"/></svg>
+                            </span>
+                            <span class="nav-label">Tickets</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="ticket-new.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                            </span>
+                            <span class="nav-label">Nuevo ticket</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="clientes.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.6a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20"/><circle cx="9.5" cy="7.5" r="3.2"/><path d="M18 8.5a3 3 0 0 1 0 6"/></svg>
+                            </span>
+                            <span class="nav-label">Clientes</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="entregados.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg>
+                            </span>
+                            <span class="nav-label">Entregados</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="control.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.2-2.9 7.4-7 9-4.1-1.6-7-4.8-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+                            </span>
+                            <span class="nav-label">Control</span>
+                                                            <span class="nav-badge hot">15</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                    </div>
+                                            <div class="nav-group">
+                                            <a class="nav-item " href="finanzas.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-9M12 20V4M19 20v-6"/><path d="M3 20h18"/></svg>
+                            </span>
+                            <span class="nav-label">Finanzas</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item active" href="stock.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.5 12 3 3 8.5v7L12 21l9-5.5v-7Z"/><path d="m3 8.5 9 5.5 9-5.5"/><path d="M12 21v-7"/></svg>
+                            </span>
+                            <span class="nav-label">Stock</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="papelera.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18"/><path d="M8 6V4.5A1.5 1.5 0 0 1 9.5 3h5A1.5 1.5 0 0 1 16 4.5V6"/><path d="M6 6v13a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V6"/><path d="M10 11v6M14 11v6"/></svg>
+                            </span>
+                            <span class="nav-label">Papelera</span>
+                                                            <span class="nav-badge ">1</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                    </div>
+                                            <div class="nav-group">
+                                            <a class="nav-item " href="feriados.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="17" rx="2.5"/><path d="M8 2.5v4M16 2.5v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01"/></svg>
+                            </span>
+                            <span class="nav-label">Feriados</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="admins.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9 2 2 0 1 1-2.8 2.8 1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6 2 2 0 1 1-4 0 1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3 2 2 0 1 1-2.8-2.8 1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.6-1 2 2 0 1 1 0-4 1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9 2 2 0 1 1 2.8-2.8 1.7 1.7 0 0 0 1.9.3 1.7 1.7 0 0 0 1-1.6 2 2 0 1 1 4 0 1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.9-.3 2 2 0 1 1 2.8 2.8 1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.6 1 2 2 0 1 1 0 4 1.7 1.7 0 0 0-1.6 1Z"/></svg>
+                            </span>
+                            <span class="nav-label">Administradores</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="respaldos.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+                            </span>
+                            <span class="nav-label">Backup</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                    </div>
+                    </nav>
+    </aside>
+
+    <div class="main">
+        <header class="topbar">
+        <div class="topbar-inner">
+            <button class="hamburger" id="btnMenu" type="button" aria-label="Menú">☰</button>
+            <h1 class="page-title">Stock</h1>
+            <div class="topbar-right">
+                                    <a class="control-pill" href="control.html" title="15 en control"
+                       aria-label="15 pedidos en control">
+                        <span class="control-pill-text">15 en control</span>
+                        <span class="control-pill-ico" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5.5c0 4.2-2.9 7.4-7 9-4.1-1.6-7-4.8-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+                        </span>
+                        <span class="control-pill-badge" aria-hidden="true">15</span>
+                    </a>
+                
+                <div class="menu" data-menu>
+                    <button class="icon-btn" id="notifToggle" type="button" data-menu-toggle
+                            aria-haspopup="true" aria-expanded="false" aria-label="Notificaciones" title="Notificaciones">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                        </svg>
+                        <span class="notif-badge" aria-hidden="true">30</span>                    </button>
+                    <div class="menu-pop notif-pop" data-menu-panel hidden>
+                        <div class="menu-pop-head notif-head">
+                            <div class="notif-head-row">
+                                <span>Notificaciones</span>
+                                                                    <form method="post" action="#" class="notif-clear-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_clear">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-clear">Vaciar</button>
+                                    </form>
+                                                            </div>
+                            <span class="notif-head-sub">Todo lo que hacen los usuarios</span>
+                        </div>
+                                                    <div class="notif-list">
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-info" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Comprobante adjuntado: 2e6b0a8c-905e-4e83-8766-df283c8515bd.jpg</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00101</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 14 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h106">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Comprobante eliminado: 10339cf2-5b13-4e71-abdf-06d59d03df7d.jpg</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00101</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 14 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h105">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-info" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Comprobante adjuntado: 2e6b0a8c-905e-4e83-8766-df283c8515bd.jpg</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00100</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 14 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h104">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-info" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Comprobante adjuntado: 10339cf2-5b13-4e71-abdf-06d59d03df7d.jpg</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00101</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 14 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h103">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="stock.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.5 12 3 3 8.5v7L12 21l9-5.5v-7Z"/><path d="m3 8.5 9 5.5 9-5.5"/><path d="M12 21v-7"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Categoría reactivada: Vinilo</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a9">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="admins.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8-8M17 4l3 3M15 6l3 3"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Inicio de sesión de admin</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a8">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="admins.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8-8M17 4l3 3M15 6l3 3"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Inicio de sesión de admin</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a7">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="admins.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8-8M17 4l3 3M15 6l3 3"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Inicio de sesión de admin</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a6">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="admins.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8-8M17 4l3 3M15 6l3 3"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Inicio de sesión de admin</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a5">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="admins.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8-8M17 4l3 3M15 6l3 3"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Inicio de sesión de admin</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a4">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="admins.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8-8M17 4l3 3M15 6l3 3"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Inicio de sesión de admin</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a3">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00101 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00101</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 18 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h101">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <span class="notif-body">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00091 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00091</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 18 días                                            </span>
+                                        </span>
+                                    </span>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h91">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00087 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00087</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 18 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h87">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00055 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00055</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 20 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h55">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00050 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00050</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 20 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h50">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00043 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00043</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 21 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h43">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00068 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00068</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 22 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h68">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00001 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00001</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 23 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h1">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00085 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00085</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 26 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h85">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00032 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00032</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 26 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h32">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00005 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00005</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 26 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h5">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00074 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00074</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h74">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00030 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00030</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h30">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00014 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00014</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h14">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00006 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00006</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h6">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00035 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00035</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h35">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00029 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00029</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h29">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00017 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00017</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h17">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00067 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00067</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h67">
+                                        <input type="hidden" name="redirect" value="stock.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                            </div>
+                                            </div>
+                </div>
+
+                <button class="theme-toggle" id="themeToggle" type="button" role="switch"
+                        aria-checked="false" aria-label="Modo oscuro" title="Cambiar a modo oscuro">
+                    <span class="tt-thumb">
+                        <svg class="tt-ico tt-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                             stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4.2"/>
+                            <path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/>
+                        </svg>
+                        <svg class="tt-ico tt-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                             stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+                        </svg>
+                    </span>
+                </button>
+
+                <div class="menu user-menu" data-menu>
+                    <button class="user-menu-btn" type="button" data-menu-toggle
+                            aria-haspopup="true" aria-expanded="false">
+                        <span class="avatar avatar-sm" aria-hidden="true">S</span>
+                        <span class="user-menu-name">SEBASTIAN</span>
+                        <svg class="user-menu-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                    <div class="menu-pop user-pop" data-menu-panel hidden>
+                        <div class="user-pop-head">
+                            <span class="avatar" aria-hidden="true">S</span>
+                            <div class="user-pop-info">
+                                <strong>SEBASTIAN</strong>
+                                <span>@sebastian</span>
+                            </div>
+                        </div>
+                                                    <a class="menu-item" href="configuracion.html">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.1"/><path d="M19.4 13a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-2.87 1.2V21a2 2 0 1 1-4 0v-.11a1.7 1.7 0 0 0-2.87-1.2l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 3.6 13H3.5a2 2 0 1 1 0-4h.11a1.7 1.7 0 0 0 1.2-2.87l-.06-.06A2 2 0 1 1 7.58 3.24l.06.06A1.7 1.7 0 0 0 10.5 2.1V2a2 2 0 1 1 4 0v.11a1.7 1.7 0 0 0 2.87 1.2l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 21.4 9h.1a2 2 0 1 1 0 4h-.1Z"/></svg>
+                                Configuración
+                            </a>
+                                                <a class="menu-item menu-item-danger" href="index.html">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>
+                            Cerrar sesión
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </header>
+        <main class="content">
+            
+    <p class="stock-note">Insumos dados de baja. <a href="stock.html">Volver al stock activo</a></p>
+
+<div class="card">
+    <div class="stock-toolbar">
+        <input id="st-items-q" type="search" class="stock-search" placeholder="Buscar insumo…" aria-label="Buscar insumo" autocomplete="off">
+                    <button class="btn" type="button" data-modal-open="modalStockMov" data-stock-mov data-tipo="ingreso">＋ Entrada</button>
+            </div>
+
+    
+    
+            <div id="st-items">
+                    </div>
+        <p id="st-items-empty" class="muted" hidden aria-live="polite">Ningún insumo coincide con la búsqueda.</p>
+    </div>
+
+<details class="form-section stock-fold">
+    <summary>Movimientos de los últimos 7 días</summary>
+    <div class="stock-fold-body">
+                    <p class="muted mb-0">No hubo movimientos en los últimos 7 días.</p>
+            </div>
+</details>
+
+<details class="form-section stock-fold" open>
+    <summary>Configurar insumos y categorías</summary>
+    <div class="stock-fold-body">
+        <div class="btn-row mb-1">
+            <button class="btn btn-ghost" type="button" data-modal-open="modalStockItem">＋ Insumo</button>
+            <button class="btn btn-ghost" type="button" data-modal-open="modalStockCat">＋ Categoría</button>
+                            <a class="btn btn-ghost" href="stock.html">Volver al stock activo</a>
+                    </div>
+
+                    <div class="stock-cats">
+                                    <span class="stock-chip ">
+                        Vinilo                        <form class="inline-form" method="post" action="#">
+                            <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                            <input type="hidden" name="action" value="stock_categoria_toggle">
+                            <input type="hidden" name="id" value="1">
+                            <input type="hidden" name="redirect" value="stock-baja.html">
+                            <button type="submit" title="Dar de baja la categoría"
+                                    aria-label="Dar de baja Vinilo">×</button>
+                        </form>
+                    </span>
+                                    <span class="stock-chip ">
+                        Papel                        <form class="inline-form" method="post" action="#">
+                            <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                            <input type="hidden" name="action" value="stock_categoria_toggle">
+                            <input type="hidden" name="id" value="2">
+                            <input type="hidden" name="redirect" value="stock-baja.html">
+                            <button type="submit" title="Dar de baja la categoría"
+                                    aria-label="Dar de baja Papel">×</button>
+                        </form>
+                    </span>
+                                    <span class="stock-chip ">
+                        Tinta                        <form class="inline-form" method="post" action="#">
+                            <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                            <input type="hidden" name="action" value="stock_categoria_toggle">
+                            <input type="hidden" name="id" value="3">
+                            <input type="hidden" name="redirect" value="stock-baja.html">
+                            <button type="submit" title="Dar de baja la categoría"
+                                    aria-label="Dar de baja Tinta">×</button>
+                        </form>
+                    </span>
+                                    <span class="stock-chip ">
+                        Indumentaria                        <form class="inline-form" method="post" action="#">
+                            <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                            <input type="hidden" name="action" value="stock_categoria_toggle">
+                            <input type="hidden" name="id" value="4">
+                            <input type="hidden" name="redirect" value="stock-baja.html">
+                            <button type="submit" title="Dar de baja la categoría"
+                                    aria-label="Dar de baja Indumentaria">×</button>
+                        </form>
+                    </span>
+                                    <span class="stock-chip ">
+                        Otro                        <form class="inline-form" method="post" action="#">
+                            <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                            <input type="hidden" name="action" value="stock_categoria_toggle">
+                            <input type="hidden" name="id" value="5">
+                            <input type="hidden" name="redirect" value="stock-baja.html">
+                            <button type="submit" title="Dar de baja la categoría"
+                                    aria-label="Dar de baja Otro">×</button>
+                        </form>
+                    </span>
+                                    <span class="stock-chip ">
+                        Tela                        <form class="inline-form" method="post" action="#">
+                            <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                            <input type="hidden" name="action" value="stock_categoria_toggle">
+                            <input type="hidden" name="id" value="6">
+                            <input type="hidden" name="redirect" value="stock-baja.html">
+                            <button type="submit" title="Dar de baja la categoría"
+                                    aria-label="Dar de baja Tela">×</button>
+                        </form>
+                    </span>
+                            </div>
+            <p class="muted small mb-0">Las categorías dadas de baja no aparecen al crear un insumo.</p>
+            </div>
+</details>
+
+<script type="application/json" id="stock-ficha-data">{"1":[{"id":1,"fecha":"06\/12\/2026","tipo":"Entrada","signo":"+","qty":"100 metro","motivo":"","in":true}]}</script>
+
+<!-- ================== MODAL: NUEVO INSUMO ================== -->
+<div class="modal-backdrop" id="modalStockItem">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="stItemTitle">
+        <h3 id="stItemTitle">Nuevo insumo</h3>
+        <p class="modal-sub">Cargá un insumo o material para controlar su stock.</p>
+        <form method="post" action="#">
+            <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">            <input type="hidden" name="action" value="stock_item_add">
+            <input type="hidden" name="redirect" value="stock.html">
+
+            <label for="st-nombre">Nombre</label>
+            <input id="st-nombre" type="text" name="nombre" required maxlength="120" autocomplete="off" placeholder="Ej.: Vinilo blanco 61cm">
+
+            <label for="st-categoria">Categoría</label>
+            <select id="st-categoria" name="categoria">
+                                    <option value="Vinilo">Vinilo</option>
+                                    <option value="Papel">Papel</option>
+                                    <option value="Tinta">Tinta</option>
+                                    <option value="Indumentaria">Indumentaria</option>
+                                    <option value="Otro">Otro</option>
+                                    <option value="Tela">Tela</option>
+                                <option value="__new__">＋ Nueva categoría…</option>
+            </select>
+            <input id="st-categoria-nueva" type="text" name="categoria_nueva" maxlength="40" autocomplete="off"
+                   placeholder="Nombre de la nueva categoría" hidden>
+
+            <label for="st-unidad">Unidad</label>
+            <select id="st-unidad" name="unidad">
+                                    <option value="metro" >Metro</option>
+                                    <option value="unidad" selected>Unidad</option>
+                                    <option value="par" >Par</option>
+                                    <option value="docena" >Docena</option>
+                                    <option value="rollo" >Rollo</option>
+                                    <option value="hoja" >Hoja</option>
+                                    <option value="kg" >Kg</option>
+                                    <option value="otro" >Otro</option>
+                            </select>
+
+            <div class="grid-2">
+                <div>
+                    <label for="st-inicial">Stock inicial (opcional)</label>
+                    <input id="st-inicial" type="number" name="cantidad_inicial" step="0.001" min="0" inputmode="decimal" autocomplete="off" placeholder="0">
+                </div>
+                <div>
+                    <label for="st-minimo">Mínimo (opcional)</label>
+                    <input id="st-minimo" type="number" name="minimo" step="0.001" min="0" inputmode="decimal" autocomplete="off" placeholder="0">
+                </div>
+            </div>
+            <p class="muted small mb-1">El stock inicial se registra como una entrada. El mínimo solo avisa (en ámbar) cuando el stock baja de ese valor.</p>
+
+            <div class="modal-actions">
+                <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
+                <button class="btn btn-ok" type="submit">Guardar insumo</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- ================== MODAL: NUEVA CATEGORÍA ================== -->
+<div class="modal-backdrop" id="modalStockCat">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="stCatTitle">
+        <h3 id="stCatTitle">Nueva categoría</h3>
+        <p class="modal-sub">Agrupá tus insumos. Por ejemplo: Vinilo, Papel, Tinta.</p>
+        <form method="post" action="#">
+            <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">            <input type="hidden" name="action" value="stock_categoria_add">
+            <input type="hidden" name="redirect" value="stock-baja.html">
+
+            <label for="stc-nombre">Nombre</label>
+            <input id="stc-nombre" type="text" name="nombre" required maxlength="40" autocomplete="off" placeholder="Ej.: Remeras">
+
+            <div class="modal-actions">
+                <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
+                <button class="btn btn-ok" type="submit">Guardar categoría</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- ================== MODAL: MOVIMIENTO CORTO ================== -->
+<div class="modal-backdrop" id="modalStockMov">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="stm-title">
+        <h3 id="stm-title">Registrar una entrada</h3>
+        <p class="modal-sub" id="stm-sub">Elegí el insumo y cuánto entró.</p>
+        <form method="post" action="#">
+            <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">            <input type="hidden" name="action" value="stock_mov_add">
+            <input type="hidden" name="redirect" value="stock.html">
+            <input type="hidden" name="tipo" id="stm-tipo" value="ingreso">
+
+            <div id="stm-item-wrap">
+                <label for="stm-item">Insumo</label>
+                <select id="stm-item" name="item_id" required>
+                                                                        <option value="1">Set (100 metro)</option>
+                                                            </select>
+            </div>
+
+            <label for="stm-cantidad">Cantidad</label>
+            <input id="stm-cantidad" type="number" name="cantidad" step="0.001" min="0.001" required inputmode="decimal" autocomplete="off" placeholder="0">
+
+            <details id="stm-more" class="stock-more">
+                <summary>Más opciones</summary>
+                <label for="stm-fecha">Fecha</label>
+                <input id="stm-fecha" type="date" name="fecha" value="2026-12-28" data-hoy="2026-12-28" autocomplete="off">
+                <label for="stm-motivo">Motivo (opcional)</label>
+                <input id="stm-motivo" type="text" name="motivo" maxlength="150" autocomplete="off" placeholder="Ej.: compra, consumo…">
+            </details>
+
+            <div class="modal-actions">
+                <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
+                <button class="btn btn-ok" type="submit" id="stm-submit">Registrar entrada</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- ================== MODAL: FICHA DEL INSUMO ================== -->
+<div class="modal-backdrop" id="modalStockFicha">
+    <div class="modal stock-ficha" role="dialog" aria-modal="true" aria-labelledby="ficha-title">
+        <h3 id="ficha-title">Insumo</h3>
+        <p class="stock-ficha-qty" id="ficha-stock"></p>
+
+        <h4>Últimos movimientos</h4>
+        <ul class="stock-ficha-list" id="ficha-movs"></ul>
+        <p class="muted small" id="ficha-movs-empty" hidden>Todavía no hay movimientos de este insumo.</p>
+
+        <details id="ficha-edit" class="stock-more">
+            <summary>Editar insumo</summary>
+            <form method="post" action="#">
+                <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                <input type="hidden" name="action" value="stock_item_update">
+                <input type="hidden" name="id" id="ficha-id" value="">
+                <input type="hidden" name="redirect" value="stock-baja.html">
+
+                <label for="ficha-nombre">Nombre</label>
+                <input id="ficha-nombre" type="text" name="nombre" required maxlength="120" autocomplete="off">
+
+                <label for="ficha-categoria">Categoría</label>
+                <select id="ficha-categoria" name="categoria">
+                                            <option value="Vinilo">Vinilo</option>
+                                            <option value="Papel">Papel</option>
+                                            <option value="Tinta">Tinta</option>
+                                            <option value="Indumentaria">Indumentaria</option>
+                                            <option value="Otro">Otro</option>
+                                            <option value="Tela">Tela</option>
+                                        <option value="__new__">＋ Nueva categoría…</option>
+                </select>
+                <input id="ficha-categoria-nueva" type="text" name="categoria_nueva" maxlength="40" autocomplete="off"
+                       placeholder="Nombre de la nueva categoría" hidden>
+
+                <label for="ficha-unidad">Unidad</label>
+                <select id="ficha-unidad" name="unidad">
+                                            <option value="metro">Metro</option>
+                                            <option value="unidad">Unidad</option>
+                                            <option value="par">Par</option>
+                                            <option value="docena">Docena</option>
+                                            <option value="rollo">Rollo</option>
+                                            <option value="hoja">Hoja</option>
+                                            <option value="kg">Kg</option>
+                                            <option value="otro">Otro</option>
+                                    </select>
+
+                <label for="ficha-minimo">Mínimo (opcional)</label>
+                <input id="ficha-minimo" type="number" name="minimo" step="0.001" min="0" inputmode="decimal" autocomplete="off" placeholder="0">
+                <p class="muted small mb-1">Marcá en ámbar este insumo cuando el stock baje de este valor. Cero = sin aviso.</p>
+
+                <div class="modal-actions">
+                    <button class="btn btn-ok" type="submit">Guardar cambios</button>
+                </div>
+            </form>
+        </details>
+
+        <button class="btn btn-ghost stock-baja-link" type="button" id="ficha-baja"
+                data-modal-open="modalStockItemBaja" data-stock-item-baja data-id="">Dar de baja</button>
+        <form id="ficha-reactivar" method="post" action="#" hidden>
+            <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">            <input type="hidden" name="action" value="stock_item_toggle">
+            <input type="hidden" name="id" id="ficha-reactivar-id" value="">
+            <input type="hidden" name="redirect" value="stock-baja.html">
+            <button class="btn btn-ghost" type="submit">Reactivar</button>
+        </form>
+    </div>
+</div>
+
+<!-- ================== MODAL: CONFIRMAR BAJA DE INSUMO ================== -->
+<div class="modal-backdrop" id="modalStockItemBaja">
+    <div class="modal fin-delete-modal" role="alertdialog" aria-modal="true" aria-labelledby="stItemBajaTitle">
+        <div class="fin-warning-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3 2.8 19h18.4L12 3Z"/><path d="M12 9v4m0 3h.01"/></svg>
+        </div>
+        <h3 id="stItemBajaTitle">¿Dar de baja este insumo?</h3>
+        <p class="modal-sub">Deja de aparecer en la lista. Podés volver a activarlo desde Configurar insumos y categorías.</p>
+        <form method="post" action="#">
+            <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">            <input type="hidden" name="action" value="stock_item_toggle">
+            <input type="hidden" name="id" value="">
+            <input type="hidden" name="redirect" value="stock.html">
+            <div class="modal-actions">
+                <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
+                <button class="btn btn-bad" type="submit">Sí, dar de baja</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- ================== MODAL: CONFIRMAR ANULACIÓN ================== -->
+<div class="modal-backdrop" id="modalStockVoid">
+    <div class="modal fin-delete-modal" role="alertdialog" aria-modal="true" aria-labelledby="stVoidTitle">
+        <div class="fin-warning-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3 2.8 19h18.4L12 3Z"/><path d="M12 9v4m0 3h.01"/></svg>
+        </div>
+        <h3 id="stVoidTitle">¿Anular este movimiento?</h3>
+        <p class="modal-sub">Deja de contar para el stock y queda registrado en el historial.</p>
+        <form method="post" action="#">
+            <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">            <input type="hidden" name="action" value="stock_mov_void">
+            <input type="hidden" name="mov_id" value="">
+            <input type="hidden" name="redirect" value="stock-baja.html">
+            <div class="modal-actions">
+                <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
+                <button class="btn btn-bad" type="submit">Sí, anular</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+        </main>
+    </div>
+</div>
+<div class="overlay" id="overlay"></div>
+<script src="assets/js/demo.js"></script>
+<script src="assets/js/app.js?v=32"></script>
+</body>
+</html>

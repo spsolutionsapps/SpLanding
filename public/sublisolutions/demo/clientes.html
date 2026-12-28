@@ -5,381 +5,1853 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0f2747">
 <title>Clientes · TorcuatoSublimacion (DEMO)</title>
-<script src="assets/js/theme.js"></script>
-<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/js/theme.js?v=2"></script>
+<link rel="stylesheet" href="assets/css/app.css?v=75">
 </head>
-<body data-nav="clientes" data-title="Clientes">
+<body>
 <div class="app-shell" id="appShell">
+    <aside class="sidebar" id="sidebar">
+        <div class="brand">
+                            <img class="brand-logo" src="logo-torcuato.png" alt="TorcuatoSublimacion">
+                        <button class="sidebar-close" id="btnMenuClose" type="button" aria-label="Cerrar menú">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+            </button>
+        </div>
+        <nav class="nav">
+                                            <div class="nav-group">
+                                            <a class="nav-item " href="dashboard.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></svg>
+                            </span>
+                            <span class="nav-label">Panel</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="tickets.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v1.5a2.5 2.5 0 0 0 0 5V17a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3.5a2.5 2.5 0 0 0 0-5V7Z"/><path d="M14 7v10"/></svg>
+                            </span>
+                            <span class="nav-label">Tickets</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="ticket-new.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                            </span>
+                            <span class="nav-label">Nuevo ticket</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item active" href="clientes.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.6a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20"/><circle cx="9.5" cy="7.5" r="3.2"/><path d="M18 8.5a3 3 0 0 1 0 6"/></svg>
+                            </span>
+                            <span class="nav-label">Clientes</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="entregados.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg>
+                            </span>
+                            <span class="nav-label">Entregados</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="control.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.2-2.9 7.4-7 9-4.1-1.6-7-4.8-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+                            </span>
+                            <span class="nav-label">Control</span>
+                                                            <span class="nav-badge hot">15</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                    </div>
+                                            <div class="nav-group">
+                                            <a class="nav-item " href="finanzas.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-9M12 20V4M19 20v-6"/><path d="M3 20h18"/></svg>
+                            </span>
+                            <span class="nav-label">Finanzas</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="stock.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.5 12 3 3 8.5v7L12 21l9-5.5v-7Z"/><path d="m3 8.5 9 5.5 9-5.5"/><path d="M12 21v-7"/></svg>
+                            </span>
+                            <span class="nav-label">Stock</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="papelera.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18"/><path d="M8 6V4.5A1.5 1.5 0 0 1 9.5 3h5A1.5 1.5 0 0 1 16 4.5V6"/><path d="M6 6v13a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V6"/><path d="M10 11v6M14 11v6"/></svg>
+                            </span>
+                            <span class="nav-label">Papelera</span>
+                                                            <span class="nav-badge ">1</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                    </div>
+                                            <div class="nav-group">
+                                            <a class="nav-item " href="feriados.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="17" rx="2.5"/><path d="M8 2.5v4M16 2.5v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01"/></svg>
+                            </span>
+                            <span class="nav-label">Feriados</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="admins.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9 2 2 0 1 1-2.8 2.8 1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6 2 2 0 1 1-4 0 1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3 2 2 0 1 1-2.8-2.8 1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.6-1 2 2 0 1 1 0-4 1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9 2 2 0 1 1 2.8-2.8 1.7 1.7 0 0 0 1.9.3 1.7 1.7 0 0 0 1-1.6 2 2 0 1 1 4 0 1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.9-.3 2 2 0 1 1 2.8 2.8 1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.6 1 2 2 0 1 1 0 4 1.7 1.7 0 0 0-1.6 1Z"/></svg>
+                            </span>
+                            <span class="nav-label">Administradores</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="respaldos.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+                            </span>
+                            <span class="nav-label">Backup</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                    </div>
+                    </nav>
+    </aside>
+
     <div class="main">
-        <main class="content">
-
-            <div class="kpi-grid clientes-kpi-grid mb-1">
-                <div class="kpi k-cli-on">
-                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.6a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20"/><circle cx="9.5" cy="7.5" r="3.2"/><path d="M18 8.5a3 3 0 0 1 0 6"/></svg></span>
-                    <div class="kpi-num">5</div>
-                    <div class="kpi-lbl">Clientes activos</div>
+        <header class="topbar">
+        <div class="topbar-inner">
+            <button class="hamburger" id="btnMenu" type="button" aria-label="Menú">☰</button>
+            <h1 class="page-title">Clientes</h1>
+            <div class="topbar-right">
+                                    <a class="control-pill" href="control.html" title="15 en control"
+                       aria-label="15 pedidos en control">
+                        <span class="control-pill-text">15 en control</span>
+                        <span class="control-pill-ico" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5.5c0 4.2-2.9 7.4-7 9-4.1-1.6-7-4.8-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+                        </span>
+                        <span class="control-pill-badge" aria-hidden="true">15</span>
+                    </a>
+                
+                <div class="menu" data-menu>
+                    <button class="icon-btn" id="notifToggle" type="button" data-menu-toggle
+                            aria-haspopup="true" aria-expanded="false" aria-label="Notificaciones" title="Notificaciones">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                        </svg>
+                        <span class="notif-badge" aria-hidden="true">30</span>                    </button>
+                    <div class="menu-pop notif-pop" data-menu-panel hidden>
+                        <div class="menu-pop-head notif-head">
+                            <div class="notif-head-row">
+                                <span>Notificaciones</span>
+                                                                    <form method="post" action="#" class="notif-clear-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_clear">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-clear">Vaciar</button>
+                                    </form>
+                                                            </div>
+                            <span class="notif-head-sub">Todo lo que hacen los usuarios</span>
+                        </div>
+                                                    <div class="notif-list">
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-info" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Comprobante adjuntado: 2e6b0a8c-905e-4e83-8766-df283c8515bd.jpg</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00101</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 14 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h106">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Comprobante eliminado: 10339cf2-5b13-4e71-abdf-06d59d03df7d.jpg</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00101</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 14 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h105">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-info" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Comprobante adjuntado: 2e6b0a8c-905e-4e83-8766-df283c8515bd.jpg</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00100</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 14 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h104">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-info" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Comprobante adjuntado: 10339cf2-5b13-4e71-abdf-06d59d03df7d.jpg</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00101</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 14 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h103">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="stock.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.5 12 3 3 8.5v7L12 21l9-5.5v-7Z"/><path d="m3 8.5 9 5.5 9-5.5"/><path d="M12 21v-7"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Categoría reactivada: Vinilo</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a9">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="admins.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8-8M17 4l3 3M15 6l3 3"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Inicio de sesión de admin</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a8">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="admins.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8-8M17 4l3 3M15 6l3 3"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Inicio de sesión de admin</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a7">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="admins.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8-8M17 4l3 3M15 6l3 3"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Inicio de sesión de admin</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a6">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="admins.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8-8M17 4l3 3M15 6l3 3"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Inicio de sesión de admin</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a5">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="admins.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8-8M17 4l3 3M15 6l3 3"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Inicio de sesión de admin</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a4">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="admins.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8-8M17 4l3 3M15 6l3 3"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Inicio de sesión de admin</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a3">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00101 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00101</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 18 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h101">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <span class="notif-body">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00091 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00091</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 18 días                                            </span>
+                                        </span>
+                                    </span>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h91">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00087 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00087</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 18 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h87">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00055 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00055</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 20 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h55">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00050 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00050</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 20 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h50">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00043 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00043</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 21 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h43">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00068 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00068</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 22 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h68">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00001 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00001</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 23 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h1">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00085 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00085</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 26 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h85">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00032 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00032</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 26 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h32">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00005 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00005</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 26 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h5">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00074 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00074</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h74">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00030 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00030</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h30">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00014 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00014</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h14">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00006 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00006</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h6">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00035 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00035</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h35">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00029 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00029</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h29">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00017 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00017</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h17">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00067 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00067</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h67">
+                                        <input type="hidden" name="redirect" value="clientes.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                            </div>
+                                            </div>
                 </div>
-                <div class="kpi k-cli-wa">
-                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.9 7L4 20l1-4.1A8 8 0 1 1 20 12Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></svg></span>
-                    <div class="kpi-num">5</div>
-                    <div class="kpi-lbl">Con WhatsApp</div>
-                </div>
-                <div class="kpi k-cli-mail">
-                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>
-                    <div class="kpi-num">4</div>
-                    <div class="kpi-lbl">Con mail</div>
-                </div>
-                <div class="kpi k-cli-off">
-                    <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M6 6l12 12"/></svg></span>
-                    <div class="kpi-num">1</div>
-                    <div class="kpi-lbl">Dados de baja</div>
-                </div>
-            </div>
 
-            <div class="card" data-modal-auto="">
-                <div class="clientes-toolbar">
-                    <form method="get" class="clientes-search" role="search">
-                        <input type="search" name="q" value="" placeholder="Buscar por nombre, WhatsApp o mail…" aria-label="Buscar cliente" autocomplete="off">
-                        <button class="btn btn-ghost" type="submit">Buscar</button>
-                    </form>
-                    <button class="btn" type="button" data-modal-open="modalCliente">＋ Cliente</button>
-                </div>
+                <button class="theme-toggle" id="themeToggle" type="button" role="switch"
+                        aria-checked="false" aria-label="Modo oscuro" title="Cambiar a modo oscuro">
+                    <span class="tt-thumb">
+                        <svg class="tt-ico tt-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                             stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4.2"/>
+                            <path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/>
+                        </svg>
+                        <svg class="tt-ico tt-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                             stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+                        </svg>
+                    </span>
+                </button>
 
-                <div class="table-wrap">
-                    <table class="data">
-                        <thead>
-                            <tr>
-                                <th>Cliente</th><th>WhatsApp</th><th>Mail</th>
-                                <th class="num">Tickets</th><th></th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>
-                                    <a class="clientes-name" href="cliente-view.html">Imprenta San Martín</a>
-                                </td>
-                                <td>
-                                    <a class="clientes-wa" href="https://wa.me/1155551234" target="_blank" rel="noopener">11 5555-1234</a>
-                                </td>
-                                <td>
-                                    <a href="mailto:ventas@impsanmartin.com.ar">ventas@impsanmartin.com.ar</a>
-                                </td>
-                                <td class="num">2</td>
-                                <td class="clientes-actions-cell">
-                                    <div class="clientes-actions">
-                                        <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-                                            <span>Nuevo ticket</span>
-                                        </a>
-                                        <button class="btn btn-ghost btn-sm" type="button"
-                                                data-modal-open="modalClienteEdit" data-cliente-edit
-                                                data-id="1"
-                                                data-nombre="Imprenta San Martín"
-                                                data-apellido=""
-                                                data-whatsapp="11 5555-1234"
-                                                data-email="ventas@impsanmartin.com.ar">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
-                                            <span>Editar</span>
-                                        </button>
-                                        <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
-                                                aria-label="Dar de baja Imprenta San Martín"
-                                                title="Dar de baja"
-                                                data-cliente-toggle data-id="1"
-                                                data-nombre="Imprenta San Martín" data-activo="1">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
-                                        </button>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>
-                                    <a class="clientes-name" href="cliente-view.html">Colegio Belgrano</a>
-                                </td>
-                                <td>
-                                    <a class="clientes-wa" href="https://wa.me/1155552211" target="_blank" rel="noopener">11 5555-2211</a>
-                                </td>
-                                <td>
-                                    <a href="mailto:admin@colegiobelgrano.edu.ar">admin@colegiobelgrano.edu.ar</a>
-                                </td>
-                                <td class="num">2</td>
-                                <td class="clientes-actions-cell">
-                                    <div class="clientes-actions">
-                                        <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-                                            <span>Nuevo ticket</span>
-                                        </a>
-                                        <button class="btn btn-ghost btn-sm" type="button"
-                                                data-modal-open="modalClienteEdit" data-cliente-edit
-                                                data-id="2"
-                                                data-nombre="Colegio Belgrano"
-                                                data-apellido=""
-                                                data-whatsapp="11 5555-2211"
-                                                data-email="admin@colegiobelgrano.edu.ar">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
-                                            <span>Editar</span>
-                                        </button>
-                                        <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
-                                                aria-label="Dar de baja Colegio Belgrano"
-                                                title="Dar de baja"
-                                                data-cliente-toggle data-id="2"
-                                                data-nombre="Colegio Belgrano" data-activo="1">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
-                                        </button>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>
-                                    <a class="clientes-name" href="cliente-view.html">Gimnasio FitZone</a>
-                                </td>
-                                <td>
-                                    <a class="clientes-wa" href="https://wa.me/1155557788" target="_blank" rel="noopener">11 5555-7788</a>
-                                </td>
-                                <td>
-                                    <a href="mailto:contacto@fitzone.com.ar">contacto@fitzone.com.ar</a>
-                                </td>
-                                <td class="num">2</td>
-                                <td class="clientes-actions-cell">
-                                    <div class="clientes-actions">
-                                        <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-                                            <span>Nuevo ticket</span>
-                                        </a>
-                                        <button class="btn btn-ghost btn-sm" type="button"
-                                                data-modal-open="modalClienteEdit" data-cliente-edit
-                                                data-id="3"
-                                                data-nombre="Gimnasio FitZone"
-                                                data-apellido=""
-                                                data-whatsapp="11 5555-7788"
-                                                data-email="contacto@fitzone.com.ar">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
-                                            <span>Editar</span>
-                                        </button>
-                                        <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
-                                                aria-label="Dar de baja Gimnasio FitZone"
-                                                title="Dar de baja"
-                                                data-cliente-toggle data-id="3"
-                                                data-nombre="Gimnasio FitZone" data-activo="1">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
-                                        </button>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>
-                                    <a class="clientes-name" href="cliente-view.html">Estudio Contable Pérez</a>
-                                </td>
-                                <td>
-                                    <a class="clientes-wa" href="https://wa.me/1155559090" target="_blank" rel="noopener">11 5555-9090</a>
-                                </td>
-                                <td>
-                                    <a href="mailto:hola@estudioperez.com.ar">hola@estudioperez.com.ar</a>
-                                </td>
-                                <td class="num">1</td>
-                                <td class="clientes-actions-cell">
-                                    <div class="clientes-actions">
-                                        <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-                                            <span>Nuevo ticket</span>
-                                        </a>
-                                        <button class="btn btn-ghost btn-sm" type="button"
-                                                data-modal-open="modalClienteEdit" data-cliente-edit
-                                                data-id="4"
-                                                data-nombre="Estudio Contable Pérez"
-                                                data-apellido=""
-                                                data-whatsapp="11 5555-9090"
-                                                data-email="hola@estudioperez.com.ar">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
-                                            <span>Editar</span>
-                                        </button>
-                                        <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
-                                                aria-label="Dar de baja Estudio Contable Pérez"
-                                                title="Dar de baja"
-                                                data-cliente-toggle data-id="4"
-                                                data-nombre="Estudio Contable Pérez" data-activo="1">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
-                                        </button>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>
-                                    <a class="clientes-name" href="cliente-view.html">Club Atlético Tigre</a>
-                                </td>
-                                <td>
-                                    <a class="clientes-wa" href="https://wa.me/1155554433" target="_blank" rel="noopener">11 5555-4433</a>
-                                </td>
-                                <td>
-                                    <a href="mailto:indumentaria@catigre.com.ar">indumentaria@catigre.com.ar</a>
-                                </td>
-                                <td class="num">1</td>
-                                <td class="clientes-actions-cell">
-                                    <div class="clientes-actions">
-                                        <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-                                            <span>Nuevo ticket</span>
-                                        </a>
-                                        <button class="btn btn-ghost btn-sm" type="button"
-                                                data-modal-open="modalClienteEdit" data-cliente-edit
-                                                data-id="5"
-                                                data-nombre="Club Atlético Tigre"
-                                                data-apellido=""
-                                                data-whatsapp="11 5555-4433"
-                                                data-email="indumentaria@catigre.com.ar">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
-                                            <span>Editar</span>
-                                        </button>
-                                        <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
-                                                aria-label="Dar de baja Club Atlético Tigre"
-                                                title="Dar de baja"
-                                                data-cliente-toggle data-id="5"
-                                                data-nombre="Club Atlético Tigre" data-activo="1">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
-                                        </button>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>
-                                    <a class="clientes-name" href="cliente-view.html">Textil Norte SRL</a>
-                                    <span class="badge muted">Dado de baja</span>
-                                </td>
-                                <td>
-                                    <a class="clientes-wa" href="https://wa.me/1155556677" target="_blank" rel="noopener">11 5555-6677</a>
-                                </td>
-                                <td>
-                                    <a href="mailto:compras@textilnorte.com.ar">compras@textilnorte.com.ar</a>
-                                </td>
-                                <td class="num">2</td>
-                                <td class="clientes-actions-cell">
-                                    <div class="clientes-actions">
-                                        <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-                                            <span>Nuevo ticket</span>
-                                        </a>
-                                        <button class="btn btn-ghost btn-sm" type="button"
-                                                data-modal-open="modalClienteEdit" data-cliente-edit
-                                                data-id="6"
-                                                data-nombre="Textil Norte SRL"
-                                                data-apellido=""
-                                                data-whatsapp="11 5555-6677"
-                                                data-email="compras@textilnorte.com.ar">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
-                                            <span>Editar</span>
-                                        </button>
-                                        <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
-                                                aria-label="Reactivar Textil Norte SRL"
-                                                title="Reactivar"
-                                                data-cliente-toggle data-id="6"
-                                                data-nombre="Textil Norte SRL" data-activo="0">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 4v4h4"/></svg>
-                                        </button>
-                                    </div>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <p class="muted small mt-1">Mostrando 6 de 6 clientes.</p>
-
-                <p class="muted small mb-0"><a href="clientes.html">Ver clientes dados de baja (1)</a></p>
-            </div>
-
-            <!-- ================== MODAL: NUEVO CLIENTE ================== -->
-            <div class="modal-backdrop" id="modalCliente">
-                <div class="modal" role="dialog" aria-modal="true" aria-labelledby="cliTitle">
-                    <h3 id="cliTitle">Nuevo cliente</h3>
-                    <p class="modal-sub">Cargá los datos de contacto para asociarlo a sus tickets.</p>
-                    <form method="post" action="actions.php">
-                        <input type="hidden" name="action" value="cliente_add">
-                        <input type="hidden" name="redirect" value="clientes.html">
-
-                        <div class="grid-2">
-                            <div>
-                                <label for="cli-nombre">Nombre <span class="req">*</span></label>
-                                <input id="cli-nombre" type="text" name="nombre" required maxlength="80" autocomplete="off" placeholder="Ej.: Juan">
-                            </div>
-                            <div>
-                                <label for="cli-apellido">Apellido</label>
-                                <input id="cli-apellido" type="text" name="apellido" maxlength="80" autocomplete="off" placeholder="Ej.: Pérez">
+                <div class="menu user-menu" data-menu>
+                    <button class="user-menu-btn" type="button" data-menu-toggle
+                            aria-haspopup="true" aria-expanded="false">
+                        <span class="avatar avatar-sm" aria-hidden="true">S</span>
+                        <span class="user-menu-name">SEBASTIAN</span>
+                        <svg class="user-menu-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                    <div class="menu-pop user-pop" data-menu-panel hidden>
+                        <div class="user-pop-head">
+                            <span class="avatar" aria-hidden="true">S</span>
+                            <div class="user-pop-info">
+                                <strong>SEBASTIAN</strong>
+                                <span>@sebastian</span>
                             </div>
                         </div>
-
-                        <label for="cli-whatsapp">WhatsApp</label>
-                        <input id="cli-whatsapp" type="tel" name="whatsapp" maxlength="40" inputmode="tel" autocomplete="off" placeholder="Ej.: 5491123456789">
-                        <div class="hint">Con código de país para que el enlace de WhatsApp funcione (ej. 5491123456789).</div>
-
-                        <label for="cli-email">Mail</label>
-                        <input id="cli-email" type="email" name="email" maxlength="120" inputmode="email" autocomplete="off" placeholder="cliente@mail.com">
-
-                        <div class="modal-actions">
-                            <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
-                            <button class="btn btn-ok" type="submit" data-demo-block="En la versión DEMO no se guardan datos.">Guardar cliente</button>
-                        </div>
-                    </form>
-                </div>
-            </div>
-
-            <!-- ================== MODAL: EDITAR CLIENTE ================== -->
-            <div class="modal-backdrop" id="modalClienteEdit">
-                <div class="modal" role="dialog" aria-modal="true" aria-labelledby="cliEditTitle">
-                    <h3 id="cliEditTitle">Editar cliente</h3>
-                    <p class="modal-sub">Modificá los datos de contacto del cliente.</p>
-                    <form method="post" action="actions.php">
-                        <input type="hidden" name="action" value="cliente_update">
-                        <input type="hidden" name="id">
-                        <input type="hidden" name="redirect" value="clientes.html">
-
-                        <div class="grid-2">
-                            <div>
-                                <label for="cli-edit-nombre">Nombre <span class="req">*</span></label>
-                                <input id="cli-edit-nombre" type="text" name="nombre" required maxlength="80" autocomplete="off">
-                            </div>
-                            <div>
-                                <label for="cli-edit-apellido">Apellido</label>
-                                <input id="cli-edit-apellido" type="text" name="apellido" maxlength="80" autocomplete="off">
-                            </div>
-                        </div>
-
-                        <label for="cli-edit-whatsapp">WhatsApp</label>
-                        <input id="cli-edit-whatsapp" type="tel" name="whatsapp" maxlength="40" inputmode="tel" autocomplete="off">
-
-                        <label for="cli-edit-email">Mail</label>
-                        <input id="cli-edit-email" type="email" name="email" maxlength="120" inputmode="email" autocomplete="off">
-
-                        <div class="modal-actions">
-                            <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
-                            <button class="btn btn-ok" type="submit" data-demo-block="En la versión DEMO no se guardan datos.">Guardar cambios</button>
-                        </div>
-                    </form>
-                </div>
-            </div>
-
-            <!-- ================== MODAL: BAJA / REACTIVAR CLIENTE ================== -->
-            <div class="modal-backdrop" id="modalClienteBaja">
-                <div class="modal fin-delete-modal" role="alertdialog" aria-modal="true" aria-labelledby="cliBajaTitle">
-                    <div class="fin-warning-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24"><path d="M12 3 2.8 19h18.4L12 3Z"/><path d="M12 9v4m0 3h.01"/></svg>
+                                                    <a class="menu-item" href="configuracion.html">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.1"/><path d="M19.4 13a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-2.87 1.2V21a2 2 0 1 1-4 0v-.11a1.7 1.7 0 0 0-2.87-1.2l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 3.6 13H3.5a2 2 0 1 1 0-4h.11a1.7 1.7 0 0 0 1.2-2.87l-.06-.06A2 2 0 1 1 7.58 3.24l.06.06A1.7 1.7 0 0 0 10.5 2.1V2a2 2 0 1 1 4 0v.11a1.7 1.7 0 0 0 2.87 1.2l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 21.4 9h.1a2 2 0 1 1 0 4h-.1Z"/></svg>
+                                Configuración
+                            </a>
+                                                <a class="menu-item menu-item-danger" href="index.html">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>
+                            Cerrar sesión
+                        </a>
                     </div>
-                    <h3 id="cliBajaTitle">¿Dar de baja este cliente?</h3>
-                    <p class="modal-sub" id="cliBajaSub">Deja de aparecer en la agenda. Sus tickets no se modifican.</p>
-                    <form method="post" action="actions.php">
-                        <input type="hidden" name="action" value="cliente_toggle">
-                        <input type="hidden" name="id" value="">
-                        <input type="hidden" name="redirect" value="clientes.html">
-                        <div class="modal-actions">
-                            <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
-                            <button class="btn btn-bad" type="submit" id="cliBajaConfirm" data-demo-block="En la versión DEMO no se guardan datos.">Sí, dar de baja</button>
-                        </div>
-                    </form>
                 </div>
             </div>
+        </div>
+        </header>
+        <main class="content">
+            
+<div class="kpi-grid clientes-kpi-grid mb-1">
+    <a class="kpi k-cli-on is-active" href="clientes.html" title="Ver clientes activos">
+        <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.6a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20"/><circle cx="9.5" cy="7.5" r="3.2"/><path d="M18 8.5a3 3 0 0 1 0 6"/></svg></span>
+        <div class="kpi-num">94</div>
+        <div class="kpi-lbl"><span class="lbl-lg">Clientes activos</span><span class="lbl-sm">Clientes</span></div>
+    </a>
+    <a class="kpi k-cli-wa" href="clientes.html" title="Ver clientes con WhatsApp">
+        <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.9 7L4 20l1-4.1A8 8 0 1 1 20 12Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></svg></span>
+        <div class="kpi-num">84</div>
+        <div class="kpi-lbl"><span class="lbl-lg">Con WhatsApp</span><span class="lbl-sm">WhatsApp</span></div>
+    </a>
+    <a class="kpi k-cli-mail" href="clientes.html" title="Ver clientes con mail">
+        <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>
+        <div class="kpi-num">86</div>
+        <div class="kpi-lbl"><span class="lbl-lg">Con mail</span><span class="lbl-sm">Mail</span></div>
+    </a>
+    <a class="kpi k-cli-off" href="clientes.html" title="Ver clientes dados de baja">
+        <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M6 6l12 12"/></svg></span>
+        <div class="kpi-num">6</div>
+        <div class="kpi-lbl"><span class="lbl-lg">Dados de baja</span><span class="lbl-sm">Baja</span></div>
+    </a>
+</div>
+
+<div class="card" data-modal-auto="">
+    <div class="clientes-toolbar">
+        <form method="get" class="clientes-search" role="search">
+                                    <input type="search" name="q" value="" placeholder="Buscar por nombre, WhatsApp o mail…" aria-label="Buscar cliente" autocomplete="off">
+            <button class="btn btn-ghost" type="submit">Buscar</button>
+                    </form>
+        <button class="btn clientes-new-btn" type="button" data-modal-open="modalCliente">＋ Cliente</button>
+    </div>
+
+    
+            <div class="table-wrap">
+            <table class="data">
+                <thead>
+                    <tr>
+                        <th>Cliente</th><th>WhatsApp</th><th>Mail</th>
+                        <th class="num">Tickets</th><th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Bodega Los Andes</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1149783777?text=Hola%20Bodega%20Los%20Andes%21" target="_blank" rel="noopener">11 4978-3777</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente29.bodegalosandes@mail.com">cliente29.bodegalosandes@mail.com</a>
+                                                    </td>
+                        <td class="num">0</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="29"
+                                        data-nombre="Bodega Los Andes"
+                                        data-apellido=""
+                                        data-whatsapp="11 4978-3777"
+                                        data-email="cliente29.bodegalosandes@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Bodega Los Andes"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="29"
+                                        data-nombre="Bodega Los Andes" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Bodega Los Andes</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1156879309?text=Hola%20Bodega%20Los%20Andes%21" target="_blank" rel="noopener">11 5687-9309</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente99.bodegalosandes@mail.com">cliente99.bodegalosandes@mail.com</a>
+                                                    </td>
+                        <td class="num">1</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="99"
+                                        data-nombre="Bodega Los Andes"
+                                        data-apellido=""
+                                        data-whatsapp="11 5687-9309"
+                                        data-email="cliente99.bodegalosandes@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Bodega Los Andes"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="99"
+                                        data-nombre="Bodega Los Andes" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Club Atlético Torcuato</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1138087757?text=Hola%20Club%20Atl%C3%A9tico%20Torcuato%21" target="_blank" rel="noopener">11 3808-7757</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente22.clubatlticotor@mail.com">cliente22.clubatlticotor@mail.com</a>
+                                                    </td>
+                        <td class="num">1</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="22"
+                                        data-nombre="Club Atlético Torcuato"
+                                        data-apellido=""
+                                        data-whatsapp="11 3808-7757"
+                                        data-email="cliente22.clubatlticotor@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Club Atlético Torcuato"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="22"
+                                        data-nombre="Club Atlético Torcuato" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Club Atlético Torcuato</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1157141815?text=Hola%20Club%20Atl%C3%A9tico%20Torcuato%21" target="_blank" rel="noopener">11 5714-1815</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente92.clubatlticotor@mail.com">cliente92.clubatlticotor@mail.com</a>
+                                                    </td>
+                        <td class="num">0</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="92"
+                                        data-nombre="Club Atlético Torcuato"
+                                        data-apellido=""
+                                        data-whatsapp="11 5714-1815"
+                                        data-email="cliente92.clubatlticotor@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Club Atlético Torcuato"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="92"
+                                        data-nombre="Club Atlético Torcuato" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Colegio San Esteban</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1152229781?text=Hola%20Colegio%20San%20Esteban%21" target="_blank" rel="noopener">11 5222-9781</a>
+                                                                                    </td>
+                        <td>
+                                                            <span class="muted">—</span>
+                                                    </td>
+                        <td class="num">0</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="1"
+                                        data-nombre="Colegio San Esteban"
+                                        data-apellido=""
+                                        data-whatsapp="11 5222-9781"
+                                        data-email="">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Colegio San Esteban"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="1"
+                                        data-nombre="Colegio San Esteban" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Colegio San Esteban</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1161218662?text=Hola%20Colegio%20San%20Esteban%21" target="_blank" rel="noopener">11 6121-8662</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente71.colegiosaneste@mail.com">cliente71.colegiosaneste@mail.com</a>
+                                                    </td>
+                        <td class="num">2</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="71"
+                                        data-nombre="Colegio San Esteban"
+                                        data-apellido=""
+                                        data-whatsapp="11 6121-8662"
+                                        data-email="cliente71.colegiosaneste@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Colegio San Esteban"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="71"
+                                        data-nombre="Colegio San Esteban" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Estudio Contable Rivas</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1163925964?text=Hola%20Estudio%20Contable%20Rivas%21" target="_blank" rel="noopener">11 6392-5964</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente43.estudiocontabl@mail.com">cliente43.estudiocontabl@mail.com</a>
+                                                    </td>
+                        <td class="num">3</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="43"
+                                        data-nombre="Estudio Contable Rivas"
+                                        data-apellido=""
+                                        data-whatsapp="11 6392-5964"
+                                        data-email="cliente43.estudiocontabl@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Estudio Contable Rivas"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="43"
+                                        data-nombre="Estudio Contable Rivas" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Farmacia Del Pueblo</a>
+                                                    </td>
+                        <td>
+                                                            <span class="muted">—</span>
+                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente50.farmaciadelpue@mail.com">cliente50.farmaciadelpue@mail.com</a>
+                                                    </td>
+                        <td class="num">0</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="50"
+                                        data-nombre="Farmacia Del Pueblo"
+                                        data-apellido=""
+                                        data-whatsapp=""
+                                        data-email="cliente50.farmaciadelpue@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Farmacia Del Pueblo"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="50"
+                                        data-nombre="Farmacia Del Pueblo" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Fundación Crecer</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1166195480?text=Hola%20Fundaci%C3%B3n%20Crecer%21" target="_blank" rel="noopener">11 6619-5480</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente8.fundacincrecer@mail.com">cliente8.fundacincrecer@mail.com</a>
+                                                    </td>
+                        <td class="num">1</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="8"
+                                        data-nombre="Fundación Crecer"
+                                        data-apellido=""
+                                        data-whatsapp="11 6619-5480"
+                                        data-email="cliente8.fundacincrecer@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Fundación Crecer"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="8"
+                                        data-nombre="Fundación Crecer" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Fundación Crecer</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1146033479?text=Hola%20Fundaci%C3%B3n%20Crecer%21" target="_blank" rel="noopener">11 4603-3479</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente78.fundacincrecer@mail.com">cliente78.fundacincrecer@mail.com</a>
+                                                    </td>
+                        <td class="num">0</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="78"
+                                        data-nombre="Fundación Crecer"
+                                        data-apellido=""
+                                        data-whatsapp="11 4603-3479"
+                                        data-email="cliente78.fundacincrecer@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Fundación Crecer"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="78"
+                                        data-nombre="Fundación Crecer" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Gimnasio PowerFit</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1144773627?text=Hola%20Gimnasio%20PowerFit%21" target="_blank" rel="noopener">11 4477-3627</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente64.gimnasiopowerf@mail.com">cliente64.gimnasiopowerf@mail.com</a>
+                                                    </td>
+                        <td class="num">2</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="64"
+                                        data-nombre="Gimnasio PowerFit"
+                                        data-apellido=""
+                                        data-whatsapp="11 4477-3627"
+                                        data-email="cliente64.gimnasiopowerf@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Gimnasio PowerFit"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="64"
+                                        data-nombre="Gimnasio PowerFit" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Panadería La Espiga</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1144734411?text=Hola%20Panader%C3%ADa%20La%20Espiga%21" target="_blank" rel="noopener">11 4473-4411</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente15.panaderalaespi@mail.com">cliente15.panaderalaespi@mail.com</a>
+                                                    </td>
+                        <td class="num">1</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="15"
+                                        data-nombre="Panadería La Espiga"
+                                        data-apellido=""
+                                        data-whatsapp="11 4473-4411"
+                                        data-email="cliente15.panaderalaespi@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Panadería La Espiga"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="15"
+                                        data-nombre="Panadería La Espiga" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Panadería La Espiga</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1160714374?text=Hola%20Panader%C3%ADa%20La%20Espiga%21" target="_blank" rel="noopener">11 6071-4374</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente85.panaderalaespi@mail.com">cliente85.panaderalaespi@mail.com</a>
+                                                    </td>
+                        <td class="num">1</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="85"
+                                        data-nombre="Panadería La Espiga"
+                                        data-apellido=""
+                                        data-whatsapp="11 6071-4374"
+                                        data-email="cliente85.panaderalaespi@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Panadería La Espiga"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="85"
+                                        data-nombre="Panadería La Espiga" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Radio del Norte</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1158952372?text=Hola%20Radio%20del%20Norte%21" target="_blank" rel="noopener">11 5895-2372</a>
+                                                                                    </td>
+                        <td>
+                                                            <span class="muted">—</span>
+                                                    </td>
+                        <td class="num">1</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="36"
+                                        data-nombre="Radio del Norte"
+                                        data-apellido=""
+                                        data-whatsapp="11 5895-2372"
+                                        data-email="">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Radio del Norte"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="36"
+                                        data-nombre="Radio del Norte" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Taller Mecánico Duarte</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1168916274?text=Hola%20Taller%20Mec%C3%A1nico%20Duarte%21" target="_blank" rel="noopener">11 6891-6274</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente57.tallermecnicod@mail.com">cliente57.tallermecnicod@mail.com</a>
+                                                    </td>
+                        <td class="num">0</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="57"
+                                        data-nombre="Taller Mecánico Duarte"
+                                        data-apellido=""
+                                        data-whatsapp="11 6891-6274"
+                                        data-email="cliente57.tallermecnicod@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Taller Mecánico Duarte"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="57"
+                                        data-nombre="Taller Mecánico Duarte" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Agustina Acosta</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1139247420?text=Hola%20Agustina%21" target="_blank" rel="noopener">11 3924-7420</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente75.agustinaacosta@mail.com">cliente75.agustinaacosta@mail.com</a>
+                                                    </td>
+                        <td class="num">1</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="75"
+                                        data-nombre="Agustina"
+                                        data-apellido="Acosta"
+                                        data-whatsapp="11 3924-7420"
+                                        data-email="cliente75.agustinaacosta@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Agustina Acosta"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="75"
+                                        data-nombre="Agustina Acosta" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Sebastián Acosta</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1162604296?text=Hola%20Sebasti%C3%A1n%21" target="_blank" rel="noopener">11 6260-4296</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente30.sebastinacosta@mail.com">cliente30.sebastinacosta@mail.com</a>
+                                                    </td>
+                        <td class="num">1</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="30"
+                                        data-nombre="Sebastián"
+                                        data-apellido="Acosta"
+                                        data-whatsapp="11 6260-4296"
+                                        data-email="cliente30.sebastinacosta@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Sebastián Acosta"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="30"
+                                        data-nombre="Sebastián Acosta" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Federico Benítez</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1161082101?text=Hola%20Federico%21" target="_blank" rel="noopener">11 6108-2101</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente11.federicobentez@mail.com">cliente11.federicobentez@mail.com</a>
+                                                    </td>
+                        <td class="num">0</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="11"
+                                        data-nombre="Federico"
+                                        data-apellido="Benítez"
+                                        data-whatsapp="11 6108-2101"
+                                        data-email="cliente11.federicobentez@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Federico Benítez"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="11"
+                                        data-nombre="Federico Benítez" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Federico Benítez</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1162933395?text=Hola%20Federico%21" target="_blank" rel="noopener">11 6293-3395</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente55.federicobentez@mail.com">cliente55.federicobentez@mail.com</a>
+                                                    </td>
+                        <td class="num">0</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="55"
+                                        data-nombre="Federico"
+                                        data-apellido="Benítez"
+                                        data-whatsapp="11 6293-3395"
+                                        data-email="cliente55.federicobentez@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Federico Benítez"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="55"
+                                        data-nombre="Federico Benítez" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Julieta Benítez</a>
+                                                    </td>
+                        <td>
+                                                            <span class="muted">—</span>
+                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente6.julietabentez@mail.com">cliente6.julietabentez@mail.com</a>
+                                                    </td>
+                        <td class="num">2</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="6"
+                                        data-nombre="Julieta"
+                                        data-apellido="Benítez"
+                                        data-whatsapp=""
+                                        data-email="cliente6.julietabentez@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Julieta Benítez"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="6"
+                                        data-nombre="Julieta Benítez" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">María Benítez</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1138023828?text=Hola%20Mar%C3%ADa%21" target="_blank" rel="noopener">11 3802-3828</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente44.marabentez@mail.com">cliente44.marabentez@mail.com</a>
+                                                    </td>
+                        <td class="num">1</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="44"
+                                        data-nombre="María"
+                                        data-apellido="Benítez"
+                                        data-whatsapp="11 3802-3828"
+                                        data-email="cliente44.marabentez@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja María Benítez"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="44"
+                                        data-nombre="María Benítez" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Tamara Benítez</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1159349297?text=Hola%20Tamara%21" target="_blank" rel="noopener">11 5934-9297</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente3.tamarabentez@mail.com">cliente3.tamarabentez@mail.com</a>
+                                                    </td>
+                        <td class="num">1</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="3"
+                                        data-nombre="Tamara"
+                                        data-apellido="Benítez"
+                                        data-whatsapp="11 5934-9297"
+                                        data-email="cliente3.tamarabentez@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Tamara Benítez"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="3"
+                                        data-nombre="Tamara Benítez" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Tamara Benítez</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1162028037?text=Hola%20Tamara%21" target="_blank" rel="noopener">11 6202-8037</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente17.tamarabentez@mail.com">cliente17.tamarabentez@mail.com</a>
+                                                    </td>
+                        <td class="num">0</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="17"
+                                        data-nombre="Tamara"
+                                        data-apellido="Benítez"
+                                        data-whatsapp="11 6202-8037"
+                                        data-email="cliente17.tamarabentez@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Tamara Benítez"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="17"
+                                        data-nombre="Tamara Benítez" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Tamara Benítez</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1156717982?text=Hola%20Tamara%21" target="_blank" rel="noopener">11 5671-7982</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente69.tamarabentez@mail.com">cliente69.tamarabentez@mail.com</a>
+                                                    </td>
+                        <td class="num">0</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="69"
+                                        data-nombre="Tamara"
+                                        data-apellido="Benítez"
+                                        data-whatsapp="11 5671-7982"
+                                        data-email="cliente69.tamarabentez@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Tamara Benítez"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="69"
+                                        data-nombre="Tamara Benítez" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>
+                            <a class="clientes-name" href="cliente-view.html">Emiliano Cabrera</a>
+                                                    </td>
+                        <td>
+                                                                                                <a class="clientes-wa" href="https://wa.me/1134321930?text=Hola%20Emiliano%21" target="_blank" rel="noopener">11 3432-1930</a>
+                                                                                    </td>
+                        <td>
+                                                            <a href="mailto:cliente63.emilianocabrer@mail.com">cliente63.emilianocabrer@mail.com</a>
+                                                    </td>
+                        <td class="num">1</td>
+                        <td class="clientes-actions-cell">
+                            <div class="clientes-actions">
+                                <a class="btn btn-ghost btn-sm" href="ticket-new.html" title="Crear un ticket para este cliente">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    <span>Nuevo ticket</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm" type="button"
+                                        data-modal-open="modalClienteEdit" data-cliente-edit
+                                        data-id="63"
+                                        data-nombre="Emiliano"
+                                        data-apellido="Cabrera"
+                                        data-whatsapp="11 3432-1930"
+                                        data-email="cliente63.emilianocabrer@mail.com">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm clientes-baja-btn" type="button"
+                                        aria-label="Dar de baja Emiliano Cabrera"
+                                        title="Dar de baja"
+                                        data-modal-open="modalClienteBaja"
+                                        data-cliente-toggle data-id="63"
+                                        data-nombre="Emiliano Cabrera" data-activo="1">
+                                                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                                                    </button>
+                                                            </div>
+                        </td>
+                    </tr>
+                                </tbody>
+            </table>
+        </div>
+                    <div class="pager">
+                                    <span class="pager-btn is-disabled">‹ Anterior</span>
+                                <span class="pager-info">Página 1 de 4 · 94 clientes</span>
+                                    <a class="pager-btn" href="clientes.html">Siguiente ›</a>
+                            </div>
+                <p class="muted small mt-1">Mostrando 25 de 94 clientes.</p>
+    
+            <p class="muted small mb-0"><a href="clientes.html">Ver clientes dados de baja (6)</a></p>
+    </div>
+
+<!-- ================== MODAL: NUEVO CLIENTE ================== -->
+<div class="modal-backdrop" id="modalCliente">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="cliTitle">
+        <h3 id="cliTitle">Nuevo cliente</h3>
+        <p class="modal-sub">Cargá los datos de contacto para asociarlo a sus tickets.</p>
+        <form method="post" action="#">
+            <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">            <input type="hidden" name="action" value="cliente_add">
+            <input type="hidden" name="redirect" value="clientes.html">
+
+            <div class="grid-2">
+                <div>
+                    <label for="cli-nombre">Nombre <span class="req">*</span></label>
+                    <input id="cli-nombre" type="text" name="nombre" required maxlength="80" autocomplete="off" placeholder="Ej.: Juan">
+                </div>
+                <div>
+                    <label for="cli-apellido">Apellido</label>
+                    <input id="cli-apellido" type="text" name="apellido" maxlength="80" autocomplete="off" placeholder="Ej.: Pérez">
+                </div>
+            </div>
+
+            <label for="cli-whatsapp">WhatsApp</label>
+            <input id="cli-whatsapp" type="tel" name="whatsapp" maxlength="40" inputmode="tel" autocomplete="off" placeholder="Ej.: 5491123456789">
+            <div class="hint">Con código de país para que el enlace de WhatsApp funcione (ej. 5491123456789).</div>
+
+            <label for="cli-email">Mail</label>
+            <input id="cli-email" type="email" name="email" maxlength="120" inputmode="email" autocomplete="off" placeholder="cliente@mail.com">
+
+            <div class="modal-actions">
+                <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
+                <button class="btn btn-ok" type="submit">Guardar cliente</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- ================== MODAL: EDITAR CLIENTE ================== -->
+<div class="modal-backdrop" id="modalClienteEdit">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="cliEditTitle">
+        <h3 id="cliEditTitle">Editar cliente</h3>
+        <p class="modal-sub">Modificá los datos de contacto del cliente.</p>
+        <form method="post" action="#">
+            <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">            <input type="hidden" name="action" value="cliente_update">
+            <input type="hidden" name="id">
+            <input type="hidden" name="redirect" value="clientes.html">
+
+            <div class="grid-2">
+                <div>
+                    <label for="cli-edit-nombre">Nombre <span class="req">*</span></label>
+                    <input id="cli-edit-nombre" type="text" name="nombre" required maxlength="80" autocomplete="off">
+                </div>
+                <div>
+                    <label for="cli-edit-apellido">Apellido</label>
+                    <input id="cli-edit-apellido" type="text" name="apellido" maxlength="80" autocomplete="off">
+                </div>
+            </div>
+
+            <label for="cli-edit-whatsapp">WhatsApp</label>
+            <input id="cli-edit-whatsapp" type="tel" name="whatsapp" maxlength="40" inputmode="tel" autocomplete="off">
+
+            <label for="cli-edit-email">Mail</label>
+            <input id="cli-edit-email" type="email" name="email" maxlength="120" inputmode="email" autocomplete="off">
+
+            <div class="modal-actions">
+                <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
+                <button class="btn btn-ok" type="submit">Guardar cambios</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- ================== MODAL: BAJA / REACTIVAR CLIENTE ================== -->
+<div class="modal-backdrop" id="modalClienteBaja">
+    <div class="modal fin-delete-modal" role="alertdialog" aria-modal="true" aria-labelledby="cliBajaTitle">
+        <div class="fin-warning-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3 2.8 19h18.4L12 3Z"/><path d="M12 9v4m0 3h.01"/></svg>
+        </div>
+        <h3 id="cliBajaTitle">¿Dar de baja este cliente?</h3>
+        <p class="modal-sub" id="cliBajaSub">Deja de aparecer en la agenda. Sus tickets no se modifican.</p>
+        <form method="post" action="#">
+            <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">            <input type="hidden" name="action" value="cliente_toggle">
+            <input type="hidden" name="id" value="">
+            <input type="hidden" name="redirect" value="clientes.html">
+            <div class="modal-actions">
+                <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
+                <button class="btn btn-bad" type="submit" id="cliBajaConfirm">Sí, dar de baja</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- ================== MODAL: ELIMINAR DEFINITIVAMENTE ================== -->
+<div class="modal-backdrop" id="modalClienteDelete">
+    <div class="modal fin-delete-modal" role="alertdialog" aria-modal="true" aria-labelledby="cliDeleteTitle">
+        <div class="fin-warning-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3 2.8 19h18.4L12 3Z"/><path d="M12 9v4m0 3h.01"/></svg>
+        </div>
+        <h3 id="cliDeleteTitle">¿Eliminar definitivamente?</h3>
+        <p class="modal-sub">Se borrará <strong id="cliDeleteName">este cliente</strong> del sistema de forma permanente y no aparecerá más. Sus tickets no se eliminan, pero quedan sin cliente vinculado. Esta acción no se puede deshacer.</p>
+        <form method="post" action="#">
+            <input type="hidden" name="csrf_token" value="498b9dcd942bbb42f23dda3479c7d618854a6164b1b1a63857ecde722eb04804">            <input type="hidden" name="action" value="cliente_delete">
+            <input type="hidden" name="id" value="">
+            <input type="hidden" name="redirect" value="clientes.html">
+            <div class="modal-actions">
+                <button class="btn btn-ghost" type="button" data-modal-close>Cancelar</button>
+                <button class="btn btn-bad" type="submit">Sí, eliminar definitivamente</button>
+            </div>
+        </form>
+    </div>
+</div>
 
         </main>
     </div>
 </div>
 <div class="overlay" id="overlay"></div>
 <script src="assets/js/demo.js"></script>
-<script src="assets/js/app.js"></script>
+<script src="assets/js/app.js?v=32"></script>
 </body>
 </html>

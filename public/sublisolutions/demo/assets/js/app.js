@@ -250,6 +250,16 @@
             }
         }
 
+        // Clientes: precargar el modal de eliminación definitiva
+        const cliDeleteBtn = ev.target.closest('[data-cliente-delete]');
+        if (cliDeleteBtn) {
+            const modal = document.getElementById('modalClienteDelete');
+            const form = modal && modal.querySelector('form');
+            if (form) form.elements.namedItem('id').value = cliDeleteBtn.dataset.id || '';
+            const nameEl = document.getElementById('cliDeleteName');
+            if (nameEl) nameEl.textContent = cliDeleteBtn.dataset.nombre || 'este cliente';
+        }
+
         // Visor de archivos: [data-file-preview] abre #modalFilePreview con la imagen o el PDF
         const prevBtn = ev.target.closest('[data-file-preview]');
         if (prevBtn) {
@@ -500,6 +510,31 @@
         btn.disabled = !listo;
         btn.classList.toggle('is-locked', !listo);
     });
+
+    // --- Restaurar respaldo: habilita "Restaurar" solo con archivo elegido y confirmación marcada ---
+    (function () {
+        const form = document.querySelector('form[data-restore-gate]');
+        if (!form) return;
+        const file   = form.querySelector('[data-bk-file]');
+        const check  = form.querySelector('[data-bk-confirm]');
+        const btn    = form.querySelector('button[type="submit"]');
+        const nameEl = document.getElementById('restoreFileName');
+        if (!file || !btn) return;
+        function sync() {
+            const hasFile = !!(file.files && file.files.length);
+            const listo = hasFile && !!(check && check.checked);
+            btn.disabled = !listo;
+            btn.classList.toggle('is-locked', !listo);
+            if (nameEl) {
+                nameEl.textContent = hasFile
+                    ? 'Archivo seleccionado: ' + file.files[0].name
+                    : 'Formatos admitidos: .zip (backup completo) o .sqlite (solo base de datos).';
+            }
+        }
+        file.addEventListener('change', sync);
+        if (check) check.addEventListener('change', sync);
+        sync();
+    })();
 
     // --- Seleccionar el texto del campo al hacer click: [data-select] ---
     document.addEventListener('click', function (ev) {

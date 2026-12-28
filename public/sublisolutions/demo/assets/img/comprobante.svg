@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="560" viewBox="0 0 420 560" role="img" aria-label="Comprobante de ejemplo">
+  <rect width="420" height="560" fill="#eef2f7"/>
+  <rect x="46" y="26" width="328" height="508" rx="10" fill="#ffffff" stroke="#d7dee8"/>
+  <rect x="72" y="60" width="120" height="26" rx="6" fill="#0f2747"/>
+  <rect x="72" y="104" width="276" height="12" rx="6" fill="#c8d3e2"/>
+  <rect x="72" y="128" width="230" height="12" rx="6" fill="#dbe3ee"/>
+  <line x1="72" y1="164" x2="348" y2="164" stroke="#e3e9f2" stroke-width="2"/>
+  <rect x="72" y="184" width="150" height="10" rx="5" fill="#dbe3ee"/>
+  <rect x="300" y="184" width="48" height="10" rx="5" fill="#dbe3ee"/>
+  <rect x="72" y="208" width="170" height="10" rx="5" fill="#dbe3ee"/>
+  <rect x="300" y="208" width="48" height="10" rx="5" fill="#dbe3ee"/>
+  <rect x="72" y="232" width="130" height="10" rx="5" fill="#dbe3ee"/>
+  <rect x="300" y="232" width="48" height="10" rx="5" fill="#dbe3ee"/>
+  <line x1="72" y1="268" x2="348" y2="268" stroke="#e3e9f2" stroke-width="2"/>
+  <rect x="72" y="288" width="90" height="12" rx="6" fill="#0f2747"/>
+  <rect x="300" y="288" width="48" height="12" rx="6" fill="#1e6feb"/>
+  <g fill="#a9b6c8">
+    <circle cx="150" cy="392" r="34" fill="none" stroke="#c8d3e2" stroke-width="6"/>
+    <path d="M150 358v68M116 392h68" stroke="#c8d3e2" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <rect x="72" y="452" width="276" height="10" rx="5" fill="#e3e9f2"/>
+  <rect x="72" y="474" width="200" height="10" rx="5" fill="#e3e9f2"/>
+  <text x="210" y="516" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#8a99ab">Comprobante de ejemplo — DEMO</text>
+</svg>

@@ -1,0 +1,2541 @@
+<!DOCTYPE html>
+<html lang="es" data-user="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2747">
+<title>Finanzas · TorcuatoSublimacion (DEMO)</title>
+<script src="assets/js/theme.js?v=2"></script>
+<link rel="stylesheet" href="assets/css/app.css?v=75">
+</head>
+<body>
+<div class="app-shell" id="appShell">
+    <aside class="sidebar" id="sidebar">
+        <div class="brand">
+                            <img class="brand-logo" src="logo-torcuato.png" alt="TorcuatoSublimacion">
+                        <button class="sidebar-close" id="btnMenuClose" type="button" aria-label="Cerrar menú">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+            </button>
+        </div>
+        <nav class="nav">
+                                            <div class="nav-group">
+                                            <a class="nav-item " href="dashboard.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></svg>
+                            </span>
+                            <span class="nav-label">Panel</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="tickets.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v1.5a2.5 2.5 0 0 0 0 5V17a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3.5a2.5 2.5 0 0 0 0-5V7Z"/><path d="M14 7v10"/></svg>
+                            </span>
+                            <span class="nav-label">Tickets</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="ticket-new.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                            </span>
+                            <span class="nav-label">Nuevo ticket</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="clientes.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.6a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20"/><circle cx="9.5" cy="7.5" r="3.2"/><path d="M18 8.5a3 3 0 0 1 0 6"/></svg>
+                            </span>
+                            <span class="nav-label">Clientes</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="entregados.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg>
+                            </span>
+                            <span class="nav-label">Entregados</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="control.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.2-2.9 7.4-7 9-4.1-1.6-7-4.8-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+                            </span>
+                            <span class="nav-label">Control</span>
+                                                            <span class="nav-badge hot">15</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                    </div>
+                                            <div class="nav-group">
+                                            <a class="nav-item active" href="finanzas.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-9M12 20V4M19 20v-6"/><path d="M3 20h18"/></svg>
+                            </span>
+                            <span class="nav-label">Finanzas</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="stock.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.5 12 3 3 8.5v7L12 21l9-5.5v-7Z"/><path d="m3 8.5 9 5.5 9-5.5"/><path d="M12 21v-7"/></svg>
+                            </span>
+                            <span class="nav-label">Stock</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="papelera.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18"/><path d="M8 6V4.5A1.5 1.5 0 0 1 9.5 3h5A1.5 1.5 0 0 1 16 4.5V6"/><path d="M6 6v13a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V6"/><path d="M10 11v6M14 11v6"/></svg>
+                            </span>
+                            <span class="nav-label">Papelera</span>
+                                                            <span class="nav-badge ">1</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                    </div>
+                                            <div class="nav-group">
+                                            <a class="nav-item " href="feriados.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="17" rx="2.5"/><path d="M8 2.5v4M16 2.5v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01"/></svg>
+                            </span>
+                            <span class="nav-label">Feriados</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="admins.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9 2 2 0 1 1-2.8 2.8 1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6 2 2 0 1 1-4 0 1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3 2 2 0 1 1-2.8-2.8 1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.6-1 2 2 0 1 1 0-4 1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9 2 2 0 1 1 2.8-2.8 1.7 1.7 0 0 0 1.9.3 1.7 1.7 0 0 0 1-1.6 2 2 0 1 1 4 0 1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.9-.3 2 2 0 1 1 2.8 2.8 1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.6 1 2 2 0 1 1 0 4 1.7 1.7 0 0 0-1.6 1Z"/></svg>
+                            </span>
+                            <span class="nav-label">Administradores</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                            <a class="nav-item " href="respaldos.html">
+                            <span class="nav-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+                            </span>
+                            <span class="nav-label">Backup</span>
+                                                        <span class="nav-chev" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+                            </span>
+                        </a>
+                                    </div>
+                    </nav>
+    </aside>
+
+    <div class="main">
+        <header class="topbar">
+        <div class="topbar-inner">
+            <button class="hamburger" id="btnMenu" type="button" aria-label="Menú">☰</button>
+            <h1 class="page-title">Finanzas</h1>
+            <div class="topbar-right">
+                                    <a class="control-pill" href="control.html" title="15 en control"
+                       aria-label="15 pedidos en control">
+                        <span class="control-pill-text">15 en control</span>
+                        <span class="control-pill-ico" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5.5c0 4.2-2.9 7.4-7 9-4.1-1.6-7-4.8-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+                        </span>
+                        <span class="control-pill-badge" aria-hidden="true">15</span>
+                    </a>
+                
+                <div class="menu" data-menu>
+                    <button class="icon-btn" id="notifToggle" type="button" data-menu-toggle
+                            aria-haspopup="true" aria-expanded="false" aria-label="Notificaciones" title="Notificaciones">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                        </svg>
+                        <span class="notif-badge" aria-hidden="true">30</span>                    </button>
+                    <div class="menu-pop notif-pop" data-menu-panel hidden>
+                        <div class="menu-pop-head notif-head">
+                            <div class="notif-head-row">
+                                <span>Notificaciones</span>
+                                                                    <form method="post" action="#" class="notif-clear-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_clear">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-clear">Vaciar</button>
+                                    </form>
+                                                            </div>
+                            <span class="notif-head-sub">Todo lo que hacen los usuarios</span>
+                        </div>
+                                                    <div class="notif-list">
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-info" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Comprobante adjuntado: 2e6b0a8c-905e-4e83-8766-df283c8515bd.jpg</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00101</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 14 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h106">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Comprobante eliminado: 10339cf2-5b13-4e71-abdf-06d59d03df7d.jpg</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00101</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 14 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h105">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-info" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Comprobante adjuntado: 2e6b0a8c-905e-4e83-8766-df283c8515bd.jpg</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00100</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 14 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h104">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-info" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Comprobante adjuntado: 10339cf2-5b13-4e71-abdf-06d59d03df7d.jpg</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00101</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 14 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h103">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="stock.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.5 12 3 3 8.5v7L12 21l9-5.5v-7Z"/><path d="m3 8.5 9 5.5 9-5.5"/><path d="M12 21v-7"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Categoría reactivada: Vinilo</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a9">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="admins.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8-8M17 4l3 3M15 6l3 3"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Inicio de sesión de admin</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a8">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="admins.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8-8M17 4l3 3M15 6l3 3"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Inicio de sesión de admin</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a7">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="admins.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8-8M17 4l3 3M15 6l3 3"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Inicio de sesión de admin</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a6">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="admins.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8-8M17 4l3 3M15 6l3 3"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Inicio de sesión de admin</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a5">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="admins.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8-8M17 4l3 3M15 6l3 3"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Inicio de sesión de admin</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a4">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="admins.html">
+                                        <span class="notif-ico n-muted" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8-8M17 4l3 3M15 6l3 3"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Inicio de sesión de admin</strong>
+                                            <span class="notif-meta">
+                                                                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 15 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="a3">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00101 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00101</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 18 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h101">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <span class="notif-body">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00091 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00091</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 18 días                                            </span>
+                                        </span>
+                                    </span>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h91">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00087 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00087</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 18 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h87">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00055 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00055</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 20 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h55">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00050 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00050</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 20 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h50">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00043 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00043</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 21 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h43">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00068 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00068</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 22 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h68">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00001 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00001</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 23 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h1">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00085 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00085</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 26 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h85">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00032 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00032</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 26 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h32">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00005 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00005</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 26 días                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h5">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00074 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00074</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h74">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00030 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00030</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h30">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00014 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00014</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h14">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00006 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00006</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h6">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00035 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00035</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h35">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00029 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00029</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h29">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00017 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00017</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h17">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                                <div class="notif-item">
+                                    <a class="notif-body" href="ticket-view.html">
+                                        <span class="notif-ico n-ok" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
+                                        <span class="notif-txt">
+                                            <strong>Ticket TK-00067 creado.</strong>
+                                            <span class="notif-meta">
+                                                <b>TK-00067</b><span class="notif-sep">·</span>                                                <span class="notif-user">admin</span>
+                                                <span class="notif-sep">·</span>hace 1 meses                                            </span>
+                                        </span>
+                                    </a>
+                                    <form method="post" action="#" class="notif-del-form">
+                                        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                                        <input type="hidden" name="action" value="notif_dismiss">
+                                        <input type="hidden" name="key" value="h67">
+                                        <input type="hidden" name="redirect" value="finanzas.html">
+                                        <button type="submit" class="notif-del" aria-label="Eliminar notificación" title="Eliminar">&times;</button>
+                                    </form>
+                                </div>
+                                                            </div>
+                                            </div>
+                </div>
+
+                <button class="theme-toggle" id="themeToggle" type="button" role="switch"
+                        aria-checked="false" aria-label="Modo oscuro" title="Cambiar a modo oscuro">
+                    <span class="tt-thumb">
+                        <svg class="tt-ico tt-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                             stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4.2"/>
+                            <path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/>
+                        </svg>
+                        <svg class="tt-ico tt-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                             stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+                        </svg>
+                    </span>
+                </button>
+
+                <div class="menu user-menu" data-menu>
+                    <button class="user-menu-btn" type="button" data-menu-toggle
+                            aria-haspopup="true" aria-expanded="false">
+                        <span class="avatar avatar-sm" aria-hidden="true">S</span>
+                        <span class="user-menu-name">SEBASTIAN</span>
+                        <svg class="user-menu-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                    <div class="menu-pop user-pop" data-menu-panel hidden>
+                        <div class="user-pop-head">
+                            <span class="avatar" aria-hidden="true">S</span>
+                            <div class="user-pop-info">
+                                <strong>SEBASTIAN</strong>
+                                <span>@sebastian</span>
+                            </div>
+                        </div>
+                                                    <a class="menu-item" href="configuracion.html">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.1"/><path d="M19.4 13a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-2.87 1.2V21a2 2 0 1 1-4 0v-.11a1.7 1.7 0 0 0-2.87-1.2l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 3.6 13H3.5a2 2 0 1 1 0-4h.11a1.7 1.7 0 0 0 1.2-2.87l-.06-.06A2 2 0 1 1 7.58 3.24l.06.06A1.7 1.7 0 0 0 10.5 2.1V2a2 2 0 1 1 4 0v.11a1.7 1.7 0 0 0 2.87 1.2l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 21.4 9h.1a2 2 0 1 1 0 4h-.1Z"/></svg>
+                                Configuración
+                            </a>
+                                                <a class="menu-item menu-item-danger" href="index.html">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>
+                            Cerrar sesión
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </header>
+        <main class="content">
+            
+<div class="row row-between mb-1">
+    <div class="row" style="gap:8px">
+        <a class="btn btn-ghost btn-sm" href="finanzas-cuentas.html" title="Mes anterior">‹</a>
+        <strong style="text-transform:capitalize;font-size:1.05rem">diciembre 2026</strong>
+        <a class="btn btn-ghost btn-sm" href="finanzas-cuentas.html" title="Mes siguiente">›</a>
+            </div>
+    <button class="btn btn-sm" type="button" data-modal-open="modalMov">＋ Movimiento</button>
+</div>
+
+<div class="kpi-grid finanzas-kpi-grid mb-1">
+    <div class="kpi k-fin-in">
+        <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span>
+        <div class="kpi-num kpi-money">$182.068,00</div>
+        <div class="kpi-lbl">Ingresos</div>
+    </div>
+    <div class="kpi k-fin-out">
+        <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></span>
+        <div class="kpi-num kpi-money">$77.000,00</div>
+        <div class="kpi-lbl">Egresos</div>
+    </div>
+    <div class="kpi k-fin-res">
+        <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M7 15l4-5 3 3 5-7"/></svg></span>
+        <div class="kpi-num kpi-money">$105.068,00</div>
+        <div class="kpi-lbl">Resultado</div>
+    </div>
+    <a class="kpi k-fin-due" href="finanzas-cuentas.html">
+        <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v10H3z"/><path d="M3 11h18"/><circle cx="16" cy="12" r="1.6"/></svg></span>
+        <div class="kpi-num kpi-money">$3.688.823,00</div>
+        <div class="kpi-lbl">A cobrar</div>
+    </a>
+</div>
+
+<nav class="tabs" aria-label="Secciones de finanzas">
+    <a href="finanzas.html">
+        Movimientos
+        <span class="tab-count">9</span>
+    </a>
+    <a href="finanzas-cuentas.html" class="is-active" aria-current="page">
+        Cuentas por cobrar
+        <span class="tab-count">91</span>
+    </a>
+    <a href="finanzas-cierre.html">
+        Cierre de caja
+    </a>
+    <a href="finanzas-comprobantes.html">
+        Comprobantes
+        <span class="tab-count">2</span>
+    </a>
+</nav>
+
+<div class="tab-panel" hidden>
+<div class="card ticket-filter-card">
+    <details class="ticket-filter" >
+        <summary class="ticket-filter-summary">
+            <span class="ticket-filter-title">
+                <span class="ticket-filter-icon" aria-hidden="true"></span>
+                <span>
+                    <strong>Filtrar movimientos</strong>
+                    <small>Tipo, categoría o texto</small>
+                </span>
+            </span>
+            <span class="ticket-filter-state"><span class="ticket-filter-hint">Mostrar opciones</span></span>
+        </summary>
+        <div class="ticket-filter-content">
+            <form method="get" class="filters ticket-filter-grid fin-filter-grid">
+                <input type="hidden" name="mes" value="2026-12">
+                <div>
+                    <label for="fin-tipo">Tipo</label>
+                    <select id="fin-tipo" name="tipo">
+                        <option value="">Todos</option>
+                        <option value="ingreso" >Ingresos</option>
+                        <option value="egreso" >Egresos</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="fin-cat">Categoría</label>
+                    <select id="fin-cat" name="categoria">
+                        <option value="">Todas</option>
+                                                    <option value="venta_ticket" >Venta (ticket)</option>
+                                                    <option value="venta_manual" >Venta manual</option>
+                                                    <option value="otro_ingreso" >Otro ingreso</option>
+                                                    <option value="insumo" >Insumo / material</option>
+                                                    <option value="sueldo" >Sueldo</option>
+                                                    <option value="retiro" >Retiro</option>
+                                                    <option value="gasto_fijo" >Gasto fijo</option>
+                                                    <option value="otro_egreso" >Otro egreso</option>
+                                            </select>
+                </div>
+                <div class="fin-filter-search">
+                    <label for="fin-q">Buscar</label>
+                    <input id="fin-q" type="text" name="q" value="" placeholder="Descripción o cliente">
+                </div>
+                <div class="btn-row ticket-filter-actions">
+                    <button class="btn" type="submit">Aplicar</button>
+                    <a class="btn btn-ghost" href="finanzas.html">Limpiar</a>
+                </div>
+            </form>
+        </div>
+    </details>
+</div>
+
+<div class="card">
+    <div class="row row-between mb-1">
+        <h2 style="margin:0">Movimientos</h2>
+        <div class="row" style="gap:8px">
+            <span class="muted small">9 movimientos</span>
+            <a class="btn btn-ghost btn-sm" href="#" title="Descargar CSV de los movimientos filtrados">
+                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+                Exportar CSV
+            </a>
+        </div>
+    </div>
+
+            <div class="table-wrap">
+            <table class="data">
+                <thead>
+                    <tr>
+                        <th>Fecha</th><th>Concepto</th><th>Cliente</th><th>Medio</th>
+                        <th class="num">Monto</th><th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                                    <tr>
+                        <td>10/12/2026</td>
+                        <td>
+                            Seña ticket TK-00091                                                            <div class="muted small">
+                                    Venta (ticket)                                                                            · <a href="ticket-view.html">ver ticket</a>
+                                                                    </div>
+                                                    </td>
+                        <td>Federico Benítez</td>
+                        <td>Tarjeta</td>
+                        <td class="num fin-in">
+                            +$35.136,00                        </td>
+                        <td class="fin-actions-cell">
+                            <div class="fin-actions">
+                                <button class="btn btn-ghost btn-sm fin-edit-btn" type="button"
+                                        data-modal-open="modalFinEdit"
+                                        data-fin-edit
+                                        data-id="54"
+                                        data-categoria="venta_ticket"
+                                        data-monto="35136"
+                                        data-fecha="2026-12-10"
+                                        data-medio="tarjeta"
+                                        data-cliente="Federico Benítez"
+                                        data-descripcion="Seña ticket TK-00091"
+                                        data-sena="0">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm fin-delete-btn" type="button"
+                                        aria-label="Eliminar movimiento" title="Eliminar"
+                                        data-modal-open="modalFinDelete"
+                                        data-fin-delete
+                                        data-id="54">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>09/12/2026</td>
+                        <td>
+                            Compra de vinilo                                                            <div class="muted small">
+                                    Insumo / material                                                                    </div>
+                                                    </td>
+                        <td>—</td>
+                        <td>Efectivo</td>
+                        <td class="num fin-out">
+                            −$45.000,00                        </td>
+                        <td class="fin-actions-cell">
+                            <div class="fin-actions">
+                                <button class="btn btn-ghost btn-sm fin-edit-btn" type="button"
+                                        data-modal-open="modalFinEdit"
+                                        data-fin-edit
+                                        data-id="59"
+                                        data-categoria="insumo"
+                                        data-monto="45000"
+                                        data-fecha="2026-12-09"
+                                        data-medio="efectivo"
+                                        data-cliente=""
+                                        data-descripcion="Compra de vinilo"
+                                        data-sena="0">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm fin-delete-btn" type="button"
+                                        aria-label="Eliminar movimiento" title="Eliminar"
+                                        data-modal-open="modalFinDelete"
+                                        data-fin-delete
+                                        data-id="59">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>08/12/2026</td>
+                        <td>
+                            Seña ticket TK-00055                                                            <div class="muted small">
+                                    Venta (ticket)                                                                            · <a href="ticket-view.html">ver ticket</a>
+                                                                    </div>
+                                                    </td>
+                        <td>Cliente ocasional</td>
+                        <td>Efectivo</td>
+                        <td class="num fin-in">
+                            +$46.772,00                        </td>
+                        <td class="fin-actions-cell">
+                            <div class="fin-actions">
+                                <button class="btn btn-ghost btn-sm fin-edit-btn" type="button"
+                                        data-modal-open="modalFinEdit"
+                                        data-fin-edit
+                                        data-id="32"
+                                        data-categoria="venta_ticket"
+                                        data-monto="46772"
+                                        data-fecha="2026-12-08"
+                                        data-medio="efectivo"
+                                        data-cliente="Cliente ocasional"
+                                        data-descripcion="Seña ticket TK-00055"
+                                        data-sena="0">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm fin-delete-btn" type="button"
+                                        aria-label="Eliminar movimiento" title="Eliminar"
+                                        data-modal-open="modalFinDelete"
+                                        data-fin-delete
+                                        data-id="32">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>08/12/2026</td>
+                        <td>
+                            Seña ticket TK-00050                                                            <div class="muted small">
+                                    Venta (ticket)                                                                            · <a href="ticket-view.html">ver ticket</a>
+                                                                    </div>
+                                                    </td>
+                        <td>Vecino del barrio</td>
+                        <td>MercadoPago</td>
+                        <td class="num fin-in">
+                            +$20.263,00                        </td>
+                        <td class="fin-actions-cell">
+                            <div class="fin-actions">
+                                <button class="btn btn-ghost btn-sm fin-edit-btn" type="button"
+                                        data-modal-open="modalFinEdit"
+                                        data-fin-edit
+                                        data-id="30"
+                                        data-categoria="venta_ticket"
+                                        data-monto="20263"
+                                        data-fecha="2026-12-08"
+                                        data-medio="mercadopago"
+                                        data-cliente="Vecino del barrio"
+                                        data-descripcion="Seña ticket TK-00050"
+                                        data-sena="0">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm fin-delete-btn" type="button"
+                                        aria-label="Eliminar movimiento" title="Eliminar"
+                                        data-modal-open="modalFinDelete"
+                                        data-fin-delete
+                                        data-id="30">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>06/12/2026</td>
+                        <td>
+                            Seña ticket TK-00068                                                            <div class="muted small">
+                                    Venta (ticket)                                                                            · <a href="ticket-view.html">ver ticket</a>
+                                                                    </div>
+                                                    </td>
+                        <td>Agustina Acosta</td>
+                        <td>MercadoPago</td>
+                        <td class="num fin-in">
+                            +$8.022,00                        </td>
+                        <td class="fin-actions-cell">
+                            <div class="fin-actions">
+                                <button class="btn btn-ghost btn-sm fin-edit-btn" type="button"
+                                        data-modal-open="modalFinEdit"
+                                        data-fin-edit
+                                        data-id="40"
+                                        data-categoria="venta_ticket"
+                                        data-monto="8022"
+                                        data-fecha="2026-12-06"
+                                        data-medio="mercadopago"
+                                        data-cliente="Agustina Acosta"
+                                        data-descripcion="Seña ticket TK-00068"
+                                        data-sena="0">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm fin-delete-btn" type="button"
+                                        aria-label="Eliminar movimiento" title="Eliminar"
+                                        data-modal-open="modalFinDelete"
+                                        data-fin-delete
+                                        data-id="40">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>05/12/2026</td>
+                        <td>
+                            Internet                                                            <div class="muted small">
+                                    Gasto fijo                                                                    </div>
+                                                    </td>
+                        <td>—</td>
+                        <td>Efectivo</td>
+                        <td class="num fin-out">
+                            −$32.000,00                        </td>
+                        <td class="fin-actions-cell">
+                            <div class="fin-actions">
+                                <button class="btn btn-ghost btn-sm fin-edit-btn" type="button"
+                                        data-modal-open="modalFinEdit"
+                                        data-fin-edit
+                                        data-id="62"
+                                        data-categoria="gasto_fijo"
+                                        data-monto="32000"
+                                        data-fecha="2026-12-05"
+                                        data-medio="efectivo"
+                                        data-cliente=""
+                                        data-descripcion="Internet"
+                                        data-sena="0">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm fin-delete-btn" type="button"
+                                        aria-label="Eliminar movimiento" title="Eliminar"
+                                        data-modal-open="modalFinDelete"
+                                        data-fin-delete
+                                        data-id="62">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>05/12/2026</td>
+                        <td>
+                            Seña ticket TK-00001                                                            <div class="muted small">
+                                    Venta (ticket)                                                                            · <a href="ticket-view.html">ver ticket</a>
+                                                                    </div>
+                                                    </td>
+                        <td>Bodega Los Andes</td>
+                        <td>Tarjeta</td>
+                        <td class="num fin-in">
+                            +$15.150,00                        </td>
+                        <td class="fin-actions-cell">
+                            <div class="fin-actions">
+                                <button class="btn btn-ghost btn-sm fin-edit-btn" type="button"
+                                        data-modal-open="modalFinEdit"
+                                        data-fin-edit
+                                        data-id="1"
+                                        data-categoria="venta_ticket"
+                                        data-monto="15150"
+                                        data-fecha="2026-12-05"
+                                        data-medio="tarjeta"
+                                        data-cliente="Bodega Los Andes"
+                                        data-descripcion="Seña ticket TK-00001"
+                                        data-sena="0">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm fin-delete-btn" type="button"
+                                        aria-label="Eliminar movimiento" title="Eliminar"
+                                        data-modal-open="modalFinDelete"
+                                        data-fin-delete
+                                        data-id="1">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>02/12/2026</td>
+                        <td>
+                            Seña ticket TK-00085                                                            <div class="muted small">
+                                    Venta (ticket)                                                                            · <a href="ticket-view.html">ver ticket</a>
+                                                                    </div>
+                                                    </td>
+                        <td>Lucía López</td>
+                        <td>Efectivo</td>
+                        <td class="num fin-in">
+                            +$9.925,00                        </td>
+                        <td class="fin-actions-cell">
+                            <div class="fin-actions">
+                                <button class="btn btn-ghost btn-sm fin-edit-btn" type="button"
+                                        data-modal-open="modalFinEdit"
+                                        data-fin-edit
+                                        data-id="50"
+                                        data-categoria="venta_ticket"
+                                        data-monto="9925"
+                                        data-fecha="2026-12-02"
+                                        data-medio="efectivo"
+                                        data-cliente="Lucía López"
+                                        data-descripcion="Seña ticket TK-00085"
+                                        data-sena="0">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm fin-delete-btn" type="button"
+                                        aria-label="Eliminar movimiento" title="Eliminar"
+                                        data-modal-open="modalFinDelete"
+                                        data-fin-delete
+                                        data-id="50">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr>
+                        <td>02/12/2026</td>
+                        <td>
+                            Seña ticket TK-00032                                                            <div class="muted small">
+                                    Venta (ticket)                                                                            · <a href="ticket-view.html">ver ticket</a>
+                                                                    </div>
+                                                    </td>
+                        <td>Cliente ocasional</td>
+                        <td>Transferencia</td>
+                        <td class="num fin-in">
+                            +$46.800,00                        </td>
+                        <td class="fin-actions-cell">
+                            <div class="fin-actions">
+                                <button class="btn btn-ghost btn-sm fin-edit-btn" type="button"
+                                        data-modal-open="modalFinEdit"
+                                        data-fin-edit
+                                        data-id="20"
+                                        data-categoria="venta_ticket"
+                                        data-monto="46800"
+                                        data-fecha="2026-12-02"
+                                        data-medio="transferencia"
+                                        data-cliente="Cliente ocasional"
+                                        data-descripcion="Seña ticket TK-00032"
+                                        data-sena="0">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/></svg>
+                                    <span>Editar</span>
+                                </button>
+                                <button class="btn btn-ghost btn-sm fin-delete-btn" type="button"
+                                        aria-label="Eliminar movimiento" title="Eliminar"
+                                        data-modal-open="modalFinDelete"
+                                        data-fin-delete
+                                        data-id="20">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3"/></svg>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                                </tbody>
+            </table>
+        </div>
+                <p class="muted small mt-1">Mostrando 9 de 9 movimientos.</p>
+    </div>
+</div><!-- /tab-panel movimientos -->
+
+<div class="tab-panel">
+<div class="card" id="cuentas">
+    <div class="row row-between mb-1">
+        <h2 style="margin:0">Cuentas por cobrar</h2>
+        <div class="row" style="gap:8px">
+            <span class="muted small">91 tickets</span>
+            <a class="btn btn-ghost btn-sm" href="#" title="Descargar CSV de las cuentas por cobrar">
+                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+                Exportar CSV
+            </a>
+        </div>
+    </div>
+
+            <div class="table-wrap">
+            <table class="data">
+                <thead>
+                    <tr>
+                        <th>Ticket</th><th>Cliente</th><th>Entrega</th><th>Estado</th>
+                        <th class="num">Precio</th><th class="num">Cobrado</th><th class="num">Saldo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00045</a></td>
+                        <td>
+                            Belén Romero                                                    </td>
+                        <td>03/09/2026</td>
+                        <td><span class="badge ready">Listo para entregar</span></td>
+                        <td class="num">$3.200,00</td>
+                        <td class="num fin-in">$1.216,00</td>
+                        <td class="num fin-out">$1.984,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00095</a></td>
+                        <td>
+                            Emiliano Cabrera                                                    </td>
+                        <td>08/09/2026</td>
+                        <td><span class="badge pending">En cola de impresión</span></td>
+                        <td class="num">$15.500,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$15.500,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00024</a></td>
+                        <td>
+                            Sofía Giménez                                                    </td>
+                        <td>11/09/2026</td>
+                        <td><span class="badge warning">En control</span></td>
+                        <td class="num">$8.700,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$8.700,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00025</a></td>
+                        <td>
+                            Tamara López                                                    </td>
+                        <td>12/09/2026</td>
+                        <td><span class="badge ready">Listo para entregar</span></td>
+                        <td class="num">$12.800,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$12.800,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00073</a></td>
+                        <td>
+                            Federico Rojas                                                    </td>
+                        <td>13/09/2026</td>
+                        <td><span class="badge pending">En cola de impresión</span></td>
+                        <td class="num">$109.500,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$109.500,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00036</a></td>
+                        <td>
+                            Emiliano Gómez                                                    </td>
+                        <td>14/09/2026</td>
+                        <td><span class="badge pending">En cola de impresión</span></td>
+                        <td class="num">$93.100,00</td>
+                        <td class="num fin-in">$26.068,00</td>
+                        <td class="num fin-out">$67.032,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00015</a></td>
+                        <td>
+                            Valentina Giménez                                                    </td>
+                        <td>15/09/2026</td>
+                        <td><span class="badge done">Entregado</span></td>
+                        <td class="num">$39.100,00</td>
+                        <td class="num fin-in">$19.550,00</td>
+                        <td class="num fin-out">$19.550,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00083</a></td>
+                        <td>
+                            Vecino del barrio                            <span class="badge warning">Cta. cte.</span>                        </td>
+                        <td>15/09/2026</td>
+                        <td><span class="badge warning">En control</span></td>
+                        <td class="num">$26.000,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$26.000,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00064</a></td>
+                        <td>
+                            Estudio Contable Rivas                            <span class="badge warning">Cta. cte.</span>                        </td>
+                        <td>20/09/2026</td>
+                        <td><span class="badge ready">Listo para entregar</span></td>
+                        <td class="num">$117.200,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$117.200,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00069</a></td>
+                        <td>
+                            Cliente ocasional                                                    </td>
+                        <td>23/09/2026</td>
+                        <td><span class="badge production">En sublimación</span></td>
+                        <td class="num">$34.600,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$34.600,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00100</a></td>
+                        <td>
+                            Roberto Acosta                                                    </td>
+                        <td>23/09/2026</td>
+                        <td><span class="badge ready">Listo para entregar</span></td>
+                        <td class="num">$25.700,00</td>
+                        <td class="num fin-in">$9.252,00</td>
+                        <td class="num fin-out">$16.448,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00089</a></td>
+                        <td>
+                            Estudio Contable Rivas                                                    </td>
+                        <td>27/09/2026</td>
+                        <td><span class="badge done">Entregado</span></td>
+                        <td class="num">$13.100,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$13.100,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00022</a></td>
+                        <td>
+                            Valentina Giménez                                                    </td>
+                        <td>28/09/2026</td>
+                        <td><span class="badge production">En confección</span></td>
+                        <td class="num">$9.700,00</td>
+                        <td class="num fin-in">$3.686,00</td>
+                        <td class="num fin-out">$6.014,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00060</a></td>
+                        <td>
+                            Gimnasio PowerFit                                                    </td>
+                        <td>28/09/2026</td>
+                        <td><span class="badge done">Entregado</span></td>
+                        <td class="num">$38.600,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$38.600,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00013</a></td>
+                        <td>
+                            Cliente mostrador                                                    </td>
+                        <td>04/10/2026</td>
+                        <td><span class="badge warning">En control</span></td>
+                        <td class="num">$55.800,00</td>
+                        <td class="num fin-in">$27.900,00</td>
+                        <td class="num fin-out">$27.900,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00053</a></td>
+                        <td>
+                            Valentina Ramírez                            <span class="badge warning">Cta. cte.</span>                        </td>
+                        <td>04/10/2026</td>
+                        <td><span class="badge production">En confección</span></td>
+                        <td class="num">$113.100,00</td>
+                        <td class="num fin-in">$41.847,00</td>
+                        <td class="num fin-out">$71.253,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00066</a></td>
+                        <td>
+                            Hernán Pereyra                                                    </td>
+                        <td>04/10/2026</td>
+                        <td><span class="badge pending">En impresión</span></td>
+                        <td class="num">$51.300,00</td>
+                        <td class="num fin-in">$20.007,00</td>
+                        <td class="num fin-out">$31.293,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00081</a></td>
+                        <td>
+                            Hernán Pereyra                                                    </td>
+                        <td>04/10/2026</td>
+                        <td><span class="badge pending">En cola de impresión</span></td>
+                        <td class="num">$85.900,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$85.900,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00011</a></td>
+                        <td>
+                            Cliente mostrador                                                    </td>
+                        <td>06/10/2026</td>
+                        <td><span class="badge production">En confección</span></td>
+                        <td class="num">$87.500,00</td>
+                        <td class="num fin-in">$25.375,00</td>
+                        <td class="num fin-out">$62.125,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00042</a></td>
+                        <td>
+                            Pedro Ruiz                                                    </td>
+                        <td>06/10/2026</td>
+                        <td><span class="badge pending">En impresión</span></td>
+                        <td class="num">$3.900,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$3.900,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00070</a></td>
+                        <td>
+                            Estudio Contable Rivas                                                    </td>
+                        <td>08/10/2026</td>
+                        <td><span class="badge ready">Listo para entregar</span></td>
+                        <td class="num">$27.600,00</td>
+                        <td class="num fin-in">$9.384,00</td>
+                        <td class="num fin-out">$18.216,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00096</a></td>
+                        <td>
+                            Cliente mostrador                                                    </td>
+                        <td>09/10/2026</td>
+                        <td><span class="badge warning">En control</span></td>
+                        <td class="num">$88.500,00</td>
+                        <td class="num fin-in">$31.860,00</td>
+                        <td class="num fin-out">$56.640,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00039</a></td>
+                        <td>
+                            Diego Ruiz                                                    </td>
+                        <td>10/10/2026</td>
+                        <td><span class="badge pending">En impresión</span></td>
+                        <td class="num">$83.100,00</td>
+                        <td class="num fin-in">$32.409,00</td>
+                        <td class="num fin-out">$50.691,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00084</a></td>
+                        <td>
+                            Pedido telefónico                                                    </td>
+                        <td>10/10/2026</td>
+                        <td><span class="badge pending">En cola de impresión</span></td>
+                        <td class="num">$41.800,00</td>
+                        <td class="num fin-in">$12.540,00</td>
+                        <td class="num fin-out">$29.260,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00044</a></td>
+                        <td>
+                            Tamara López                                                    </td>
+                        <td>11/10/2026</td>
+                        <td><span class="badge pending">En cola de impresión</span></td>
+                        <td class="num">$31.800,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$31.800,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00038</a></td>
+                        <td>
+                            Micaela Pérez                                                    </td>
+                        <td>12/10/2026</td>
+                        <td><span class="badge ready">Listo para entregar</span></td>
+                        <td class="num">$27.000,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$27.000,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00003</a></td>
+                        <td>
+                            Cliente mostrador                            <span class="badge warning">Cta. cte.</span>                        </td>
+                        <td>13/10/2026</td>
+                        <td><span class="badge pending">En cola de sublimación</span></td>
+                        <td class="num">$52.200,00</td>
+                        <td class="num fin-in">$10.962,00</td>
+                        <td class="num fin-out">$41.238,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00082</a></td>
+                        <td>
+                            Tamara Benítez                                                    </td>
+                        <td>13/10/2026</td>
+                        <td><span class="badge done">Entregado</span></td>
+                        <td class="num">$17.400,00</td>
+                        <td class="num fin-in">$6.786,00</td>
+                        <td class="num fin-out">$10.614,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00018</a></td>
+                        <td>
+                            Sebastián Acosta                                                    </td>
+                        <td>14/10/2026</td>
+                        <td><span class="badge pending">En cola de sublimación</span></td>
+                        <td class="num">$10.500,00</td>
+                        <td class="num fin-in">$4.935,00</td>
+                        <td class="num fin-out">$5.565,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00071</a></td>
+                        <td>
+                            Tamara Ramírez                                                    </td>
+                        <td>14/10/2026</td>
+                        <td><span class="badge done">Entregado</span></td>
+                        <td class="num">$81.400,00</td>
+                        <td class="num fin-in">$27.676,00</td>
+                        <td class="num fin-out">$53.724,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00008</a></td>
+                        <td>
+                            María Medina                                                    </td>
+                        <td>17/10/2026</td>
+                        <td><span class="badge warning">En control</span></td>
+                        <td class="num">$34.200,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$34.200,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00062</a></td>
+                        <td>
+                            Cliente ocasional                                                    </td>
+                        <td>18/10/2026</td>
+                        <td><span class="badge warning">En control</span></td>
+                        <td class="num">$70.800,00</td>
+                        <td class="num fin-in">$24.072,00</td>
+                        <td class="num fin-out">$46.728,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00079</a></td>
+                        <td>
+                            Panadería La Espiga                                                    </td>
+                        <td>18/10/2026</td>
+                        <td><span class="badge done">Entregado</span></td>
+                        <td class="num">$63.800,00</td>
+                        <td class="num fin-in">$15.950,00</td>
+                        <td class="num fin-out">$47.850,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00004</a></td>
+                        <td>
+                            Club Atlético Torcuato                                                    </td>
+                        <td>19/10/2026</td>
+                        <td><span class="badge warning">En control</span></td>
+                        <td class="num">$3.100,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$3.100,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00098</a></td>
+                        <td>
+                            Roberto Giménez                                                    </td>
+                        <td>20/10/2026</td>
+                        <td><span class="badge production">En corte</span></td>
+                        <td class="num">$54.900,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$54.900,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00019</a></td>
+                        <td>
+                            Nicolás López                                                    </td>
+                        <td>21/10/2026</td>
+                        <td><span class="badge production">En corte</span></td>
+                        <td class="num">$105.500,00</td>
+                        <td class="num fin-in">$46.420,00</td>
+                        <td class="num fin-out">$59.080,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00028</a></td>
+                        <td>
+                            Pedro Ruiz                                                    </td>
+                        <td>21/10/2026</td>
+                        <td><span class="badge production">En corte</span></td>
+                        <td class="num">$32.100,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$32.100,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00078</a></td>
+                        <td>
+                            Emiliano Martínez                                                    </td>
+                        <td>21/10/2026</td>
+                        <td><span class="badge done">Entregado</span></td>
+                        <td class="num">$51.000,00</td>
+                        <td class="num fin-in">$24.990,00</td>
+                        <td class="num fin-out">$26.010,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00090</a></td>
+                        <td>
+                            Vecino del barrio                                                    </td>
+                        <td>21/10/2026</td>
+                        <td><span class="badge production">En sublimación</span></td>
+                        <td class="num">$56.200,00</td>
+                        <td class="num fin-in">$13.488,00</td>
+                        <td class="num fin-out">$42.712,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00099</a></td>
+                        <td>
+                            Sin registrar                                                    </td>
+                        <td>22/10/2026</td>
+                        <td><span class="badge warning">En control</span></td>
+                        <td class="num">$7.500,00</td>
+                        <td class="num fin-in">$3.375,00</td>
+                        <td class="num fin-out">$4.125,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00077</a></td>
+                        <td>
+                            Sin registrar                                                    </td>
+                        <td>24/10/2026</td>
+                        <td><span class="badge production">En sublimación</span></td>
+                        <td class="num">$3.800,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$3.800,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00061</a></td>
+                        <td>
+                            Julieta Benítez                                                    </td>
+                        <td>26/10/2026</td>
+                        <td><span class="badge done">Entregado</span></td>
+                        <td class="num">$86.300,00</td>
+                        <td class="num fin-in">$25.027,00</td>
+                        <td class="num fin-out">$61.273,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00065</a></td>
+                        <td>
+                            Colegio San Esteban                            <span class="badge warning">Cta. cte.</span>                        </td>
+                        <td>28/10/2026</td>
+                        <td><span class="badge done">Entregado</span></td>
+                        <td class="num">$39.300,00</td>
+                        <td class="num fin-in">$16.113,00</td>
+                        <td class="num fin-out">$23.187,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00059</a></td>
+                        <td>
+                            Lucía López                                                    </td>
+                        <td>29/10/2026</td>
+                        <td><span class="badge production">En confección</span></td>
+                        <td class="num">$48.200,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$48.200,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00041</a></td>
+                        <td>
+                            Federico Álvarez                                                    </td>
+                        <td>30/10/2026</td>
+                        <td><span class="badge pending">En cola de sublimación</span></td>
+                        <td class="num">$20.100,00</td>
+                        <td class="num fin-in">$6.834,00</td>
+                        <td class="num fin-out">$13.266,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00031</a></td>
+                        <td>
+                            Colegio San Esteban                                                    </td>
+                        <td>01/11/2026</td>
+                        <td><span class="badge production">En corte</span></td>
+                        <td class="num">$114.300,00</td>
+                        <td class="num fin-in">$43.434,00</td>
+                        <td class="num fin-out">$70.866,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00049</a></td>
+                        <td>
+                            Antonella Ortiz                                                    </td>
+                        <td>03/11/2026</td>
+                        <td><span class="badge done">Entregado</span></td>
+                        <td class="num">$4.300,00</td>
+                        <td class="num fin-in">$1.247,00</td>
+                        <td class="num fin-out">$3.053,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00007</a></td>
+                        <td>
+                            Pedro Ruiz                                                    </td>
+                        <td>04/11/2026</td>
+                        <td><span class="badge done">Entregado</span></td>
+                        <td class="num">$86.000,00</td>
+                        <td class="num fin-in">$41.280,00</td>
+                        <td class="num fin-out">$44.720,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00027</a></td>
+                        <td>
+                            Cliente mostrador                                                    </td>
+                        <td>04/11/2026</td>
+                        <td><span class="badge pending">En cola de impresión</span></td>
+                        <td class="num">$67.500,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$67.500,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00093</a></td>
+                        <td>
+                            Emiliano Gómez                                                    </td>
+                        <td>04/11/2026</td>
+                        <td><span class="badge production">En corte</span></td>
+                        <td class="num">$114.200,00</td>
+                        <td class="num fin-in">$30.834,00</td>
+                        <td class="num fin-out">$83.366,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00075</a></td>
+                        <td>
+                            Fundación Crecer                                                    </td>
+                        <td>05/11/2026</td>
+                        <td><span class="badge pending">En impresión</span></td>
+                        <td class="num">$82.100,00</td>
+                        <td class="num fin-in">$32.840,00</td>
+                        <td class="num fin-out">$49.260,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00056</a></td>
+                        <td>
+                            Nicolás Rojas                                                    </td>
+                        <td>09/11/2026</td>
+                        <td><span class="badge pending">En impresión</span></td>
+                        <td class="num">$90.500,00</td>
+                        <td class="num fin-in">$42.535,00</td>
+                        <td class="num fin-out">$47.965,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00080</a></td>
+                        <td>
+                            Panadería La Espiga                                                    </td>
+                        <td>09/11/2026</td>
+                        <td><span class="badge pending">En impresión</span></td>
+                        <td class="num">$59.900,00</td>
+                        <td class="num fin-in">$23.960,00</td>
+                        <td class="num fin-out">$35.940,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00063</a></td>
+                        <td>
+                            Rocío Romero                                                    </td>
+                        <td>11/11/2026</td>
+                        <td><span class="badge warning">En control</span></td>
+                        <td class="num">$6.700,00</td>
+                        <td class="num fin-in">$2.010,00</td>
+                        <td class="num fin-out">$4.690,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00037</a></td>
+                        <td>
+                            María Benítez                                                    </td>
+                        <td>12/11/2026</td>
+                        <td><span class="badge pending">En cola de impresión</span></td>
+                        <td class="num">$11.200,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$11.200,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00086</a></td>
+                        <td>
+                            Emiliano Gómez                                                    </td>
+                        <td>14/11/2026</td>
+                        <td><span class="badge warning">En control</span></td>
+                        <td class="num">$70.000,00</td>
+                        <td class="num fin-in">$28.700,00</td>
+                        <td class="num fin-out">$41.300,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00012</a></td>
+                        <td>
+                            Sofía Núñez                                                    </td>
+                        <td>15/11/2026</td>
+                        <td><span class="badge pending">En cola de sublimación</span></td>
+                        <td class="num">$82.900,00</td>
+                        <td class="num fin-in">$33.160,00</td>
+                        <td class="num fin-out">$49.740,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00088</a></td>
+                        <td>
+                            Martín Fernández                                                    </td>
+                        <td>16/11/2026</td>
+                        <td><span class="badge warning">En control</span></td>
+                        <td class="num">$43.700,00</td>
+                        <td class="num fin-in">$20.539,00</td>
+                        <td class="num fin-out">$23.161,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00021</a></td>
+                        <td>
+                            Pedido telefónico                                                    </td>
+                        <td>19/11/2026</td>
+                        <td><span class="badge production">En corte</span></td>
+                        <td class="num">$78.200,00</td>
+                        <td class="num fin-in">$20.332,00</td>
+                        <td class="num fin-out">$57.868,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00051</a></td>
+                        <td>
+                            Gimnasio PowerFit                                                    </td>
+                        <td>19/11/2026</td>
+                        <td><span class="badge warning">En control</span></td>
+                        <td class="num">$13.900,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$13.900,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00092</a></td>
+                        <td>
+                            Pedido telefónico                                                    </td>
+                        <td>19/11/2026</td>
+                        <td><span class="badge production">En confección</span></td>
+                        <td class="num">$102.400,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$102.400,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00046</a></td>
+                        <td>
+                            Cliente ocasional                                                    </td>
+                        <td>20/11/2026</td>
+                        <td><span class="badge pending">En cola de sublimación</span></td>
+                        <td class="num">$64.800,00</td>
+                        <td class="num fin-in">$25.272,00</td>
+                        <td class="num fin-out">$39.528,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00072</a></td>
+                        <td>
+                            Cliente mostrador                            <span class="badge warning">Cta. cte.</span>                        </td>
+                        <td>20/11/2026</td>
+                        <td><span class="badge ready">Listo para entregar</span></td>
+                        <td class="num">$110.800,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$110.800,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00097</a></td>
+                        <td>
+                            Cliente ocasional                                                    </td>
+                        <td>20/11/2026</td>
+                        <td><span class="badge pending">En cola de sublimación</span></td>
+                        <td class="num">$46.100,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$46.100,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00047</a></td>
+                        <td>
+                            Nicolás Molina                                                    </td>
+                        <td>21/11/2026</td>
+                        <td><span class="badge done">Entregado</span></td>
+                        <td class="num">$101.400,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$101.400,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00052</a></td>
+                        <td>
+                            Valentina Giménez                                                    </td>
+                        <td>22/11/2026</td>
+                        <td><span class="badge pending">En impresión</span></td>
+                        <td class="num">$19.400,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$19.400,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00094</a></td>
+                        <td>
+                            Noelia Ramírez                                                    </td>
+                        <td>22/11/2026</td>
+                        <td><span class="badge warning">En control</span></td>
+                        <td class="num">$110.100,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$110.100,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00002</a></td>
+                        <td>
+                            Sofía Núñez                                                    </td>
+                        <td>23/11/2026</td>
+                        <td><span class="badge pending">En cola de impresión</span></td>
+                        <td class="num">$6.700,00</td>
+                        <td class="num fin-in">$1.541,00</td>
+                        <td class="num fin-out">$5.159,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00009</a></td>
+                        <td>
+                            Micaela Ruiz                                                    </td>
+                        <td>23/11/2026</td>
+                        <td><span class="badge ready">Listo para entregar</span></td>
+                        <td class="num">$75.300,00</td>
+                        <td class="num fin-in">$20.331,00</td>
+                        <td class="num fin-out">$54.969,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00076</a></td>
+                        <td>
+                            Vecino del barrio                                                    </td>
+                        <td>23/11/2026</td>
+                        <td><span class="badge pending">En cola de impresión</span></td>
+                        <td class="num">$37.200,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$37.200,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00034</a></td>
+                        <td>
+                            Pedido telefónico                                                    </td>
+                        <td>25/11/2026</td>
+                        <td><span class="badge done">Entregado</span></td>
+                        <td class="num">$98.400,00</td>
+                        <td class="num fin-in">$25.584,00</td>
+                        <td class="num fin-out">$72.816,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00040</a></td>
+                        <td>
+                            Cliente mostrador                                                    </td>
+                        <td>26/11/2026</td>
+                        <td><span class="badge done">Entregado</span></td>
+                        <td class="num">$64.300,00</td>
+                        <td class="num fin-in">$32.150,00</td>
+                        <td class="num fin-out">$32.150,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00017</a></td>
+                        <td>
+                            María Pereyra                                                    </td>
+                        <td>27/11/2026</td>
+                        <td><span class="badge pending">En cola de impresión</span></td>
+                        <td class="num">$5.500,00</td>
+                        <td class="num fin-in">$1.705,00</td>
+                        <td class="num fin-out">$3.795,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00030</a></td>
+                        <td>
+                            Radio del Norte                                                    </td>
+                        <td>29/11/2026</td>
+                        <td><span class="badge pending">En cola de impresión</span></td>
+                        <td class="num">$24.000,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$24.000,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00058</a></td>
+                        <td>
+                            Tamara Ramírez                                                    </td>
+                        <td>29/11/2026</td>
+                        <td><span class="badge done">Entregado</span></td>
+                        <td class="num">$31.200,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$31.200,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00067</a></td>
+                        <td>
+                            Cliente mostrador                                                    </td>
+                        <td>01/12/2026</td>
+                        <td><span class="badge warning">En control</span></td>
+                        <td class="num">$77.500,00</td>
+                        <td class="num fin-in">$27.900,00</td>
+                        <td class="num fin-out">$49.600,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00020</a></td>
+                        <td>
+                            Pedido telefónico                                                    </td>
+                        <td>02/12/2026</td>
+                        <td><span class="badge done">Entregado</span></td>
+                        <td class="num">$57.500,00</td>
+                        <td class="num fin-in">$16.675,00</td>
+                        <td class="num fin-out">$40.825,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00006</a></td>
+                        <td>
+                            Sin registrar                                                    </td>
+                        <td>04/12/2026</td>
+                        <td><span class="badge production">En corte</span></td>
+                        <td class="num">$37.300,00</td>
+                        <td class="num fin-in">$8.579,00</td>
+                        <td class="num fin-out">$28.721,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00074</a></td>
+                        <td>
+                            Noelia Romero                                                    </td>
+                        <td>05/12/2026</td>
+                        <td><span class="badge production">En confección</span></td>
+                        <td class="num">$12.300,00</td>
+                        <td class="num fin-in">$2.460,00</td>
+                        <td class="num fin-out">$9.840,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00085</a></td>
+                        <td>
+                            Lucía López                                                    </td>
+                        <td>05/12/2026</td>
+                        <td><span class="badge production">En corte</span></td>
+                        <td class="num">$39.700,00</td>
+                        <td class="num fin-in">$9.925,00</td>
+                        <td class="num fin-out">$29.775,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00035</a></td>
+                        <td>
+                            Sin registrar                                                    </td>
+                        <td>06/12/2026</td>
+                        <td><span class="badge pending">En impresión</span></td>
+                        <td class="num">$24.000,00</td>
+                        <td class="num fin-in">$5.520,00</td>
+                        <td class="num fin-out">$18.480,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00029</a></td>
+                        <td>
+                            Agustina Ramírez                                                    </td>
+                        <td>07/12/2026</td>
+                        <td><span class="badge production">En corte</span></td>
+                        <td class="num">$48.300,00</td>
+                        <td class="num fin-in">$16.905,00</td>
+                        <td class="num fin-out">$31.395,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00005</a></td>
+                        <td>
+                            Sin registrar                            <span class="badge warning">Cta. cte.</span>                        </td>
+                        <td>08/12/2026</td>
+                        <td><span class="badge pending">En impresión</span></td>
+                        <td class="num">$30.300,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$30.300,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00014</a></td>
+                        <td>
+                            Vecino del barrio                                                    </td>
+                        <td>10/12/2026</td>
+                        <td><span class="badge ready">Listo para entregar</span></td>
+                        <td class="num">$93.000,00</td>
+                        <td class="num fin-in">$28.830,00</td>
+                        <td class="num fin-out">$64.170,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00068</a></td>
+                        <td>
+                            Agustina Acosta                                                    </td>
+                        <td>10/12/2026</td>
+                        <td><span class="badge pending">En impresión</span></td>
+                        <td class="num">$38.200,00</td>
+                        <td class="num fin-in">$8.022,00</td>
+                        <td class="num fin-out">$30.178,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00043</a></td>
+                        <td>
+                            Julieta Benítez                            <span class="badge warning">Cta. cte.</span>                        </td>
+                        <td>11/12/2026</td>
+                        <td><span class="badge pending">En cola de impresión</span></td>
+                        <td class="num">$60.700,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$60.700,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00032</a></td>
+                        <td>
+                            Cliente ocasional                                                    </td>
+                        <td>12/12/2026</td>
+                        <td><span class="badge pending">En cola de sublimación</span></td>
+                        <td class="num">$120.000,00</td>
+                        <td class="num fin-in">$46.800,00</td>
+                        <td class="num fin-out">$73.200,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00087</a></td>
+                        <td>
+                            Nicolás López                                                    </td>
+                        <td>14/12/2026</td>
+                        <td><span class="badge pending">En impresión</span></td>
+                        <td class="num">$68.700,00</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$68.700,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00001</a></td>
+                        <td>
+                            Bodega Los Andes                                                    </td>
+                        <td>16/12/2026</td>
+                        <td><span class="badge production">En confección</span></td>
+                        <td class="num">$50.500,00</td>
+                        <td class="num fin-in">$15.150,00</td>
+                        <td class="num fin-out">$35.350,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00055</a></td>
+                        <td>
+                            Cliente ocasional                                                    </td>
+                        <td>16/12/2026</td>
+                        <td><span class="badge production">En sublimación</span></td>
+                        <td class="num">$106.300,00</td>
+                        <td class="num fin-in">$46.772,00</td>
+                        <td class="num fin-out">$59.528,00</td>
+                    </tr>
+                                    <tr>
+                        <td><a class="num-tk" href="ticket-view.html">TK-00050</a></td>
+                        <td>
+                            Vecino del barrio                                                    </td>
+                        <td>19/12/2026</td>
+                        <td><span class="badge ready">Listo para entregar</span></td>
+                        <td class="num">$88.100,00</td>
+                        <td class="num fin-in">$20.263,00</td>
+                        <td class="num fin-out">$67.837,00</td>
+                    </tr>
+                                </tbody>
+            </table>
+        </div>
+        <p class="muted small mt-1">Total a cobrar: <strong class="fin-out">$3.688.823,00</strong>. Los clientes de cuenta corriente se entregan sin exigir el saldo y se cobran a fin de mes.</p>
+    </div>
+</div><!-- /tab-panel cuentas -->
+
+<div class="tab-panel" hidden>
+<div class="card">
+    <div class="row row-between mb-1">
+        <h2 style="margin:0">Cierre de caja · <span style="text-transform:capitalize">diciembre 2026</span></h2>
+    </div>
+    <div class="kpi-grid finanzas-kpi-grid mb-1">
+        <div class="kpi k-fin-res">
+            <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M7 15l4-5 3 3 5-7"/></svg></span>
+            <div class="kpi-num kpi-money">$105.068,00</div>
+            <div class="kpi-lbl">Resultado del mes</div>
+        </div>
+        <div class="kpi k-fin-in">
+            <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v10H3z"/><path d="M3 11h18"/><circle cx="16" cy="12" r="1.6"/></svg></span>
+            <div class="kpi-num kpi-money">-$20.303,00</div>
+            <div class="kpi-lbl">Efectivo disponible</div>
+        </div>
+    </div>
+    <p class="hint">El <strong>Resultado del mes</strong> es el neto de todos los medios de pago (ingresos − egresos). No es lo mismo que el <strong>efectivo disponible</strong>, que es el saldo inicial de caja más el neto del mes cobrado en efectivo.</p>
+</div>
+
+<div class="card">
+    <div class="row row-between mb-1">
+        <h2 style="margin:0">Conciliación por medio de pago</h2>
+    </div>
+    <form method="post" action="#">
+        <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">        <input type="hidden" name="action" value="fin_cierre_save">
+        <input type="hidden" name="mes" value="2026-12">
+        <input type="hidden" name="redirect" value="finanzas-cierre.html">
+
+        <label for="fin-caja-inicial">Saldo inicial de caja (efectivo)</label>
+        <input id="fin-caja-inicial" type="number" name="caja_inicial" step="0.01" inputmode="decimal"
+               value="0.00">
+
+        <div class="table-wrap mt-2">
+            <table class="data">
+                <thead>
+                    <tr>
+                        <th>Medio de pago</th>
+                        <th class="num">Ingresos</th>
+                        <th class="num">Egresos</th>
+                        <th class="num">Neto (sistema)</th>
+                        <th class="num">Contado</th>
+                        <th class="num">Diferencia</th>
+                    </tr>
+                </thead>
+                <tbody>
+                                    <tr>
+                        <td>Efectivo</td>
+                        <td class="num fin-in">$56.697,00</td>
+                        <td class="num fin-out">$77.000,00</td>
+                        <td class="num">-$20.303,00</td>
+                        <td class="num">
+                            <input type="number" name="conteo_efectivo" step="0.01" inputmode="decimal"
+                                   class="fin-conteo-input"
+                                   value=""
+                                   placeholder="—">
+                        </td>
+                        <td class="num ">
+                                                            <span class="muted">—</span>
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <td>Transferencia</td>
+                        <td class="num fin-in">$46.800,00</td>
+                        <td class="num fin-out">$0,00</td>
+                        <td class="num">$46.800,00</td>
+                        <td class="num">
+                            <input type="number" name="conteo_transferencia" step="0.01" inputmode="decimal"
+                                   class="fin-conteo-input"
+                                   value=""
+                                   placeholder="—">
+                        </td>
+                        <td class="num ">
+                                                            <span class="muted">—</span>
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <td>MercadoPago</td>
+                        <td class="num fin-in">$28.285,00</td>
+                        <td class="num fin-out">$0,00</td>
+                        <td class="num">$28.285,00</td>
+                        <td class="num">
+                            <input type="number" name="conteo_mercadopago" step="0.01" inputmode="decimal"
+                                   class="fin-conteo-input"
+                                   value=""
+                                   placeholder="—">
+                        </td>
+                        <td class="num ">
+                                                            <span class="muted">—</span>
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <td>Tarjeta</td>
+                        <td class="num fin-in">$50.286,00</td>
+                        <td class="num fin-out">$0,00</td>
+                        <td class="num">$50.286,00</td>
+                        <td class="num">
+                            <input type="number" name="conteo_tarjeta" step="0.01" inputmode="decimal"
+                                   class="fin-conteo-input"
+                                   value=""
+                                   placeholder="—">
+                        </td>
+                        <td class="num ">
+                                                            <span class="muted">—</span>
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <td>Otro</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$0,00</td>
+                        <td class="num">$0,00</td>
+                        <td class="num">
+                            <input type="number" name="conteo_otro" step="0.01" inputmode="decimal"
+                                   class="fin-conteo-input"
+                                   value=""
+                                   placeholder="—">
+                        </td>
+                        <td class="num ">
+                                                            <span class="muted">—</span>
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <td>Sin especificar</td>
+                        <td class="num fin-in">$0,00</td>
+                        <td class="num fin-out">$0,00</td>
+                        <td class="num">$0,00</td>
+                        <td class="num">
+                            <input type="number" name="conteo_sin" step="0.01" inputmode="decimal"
+                                   class="fin-conteo-input"
+                                   value=""
+                                   placeholder="—">
+                        </td>
+                        <td class="num ">
+                                                            <span class="muted">—</span>
+                                                    </td>
+                    </tr>
+                                </tbody>
+            </table>
+        </div>
+        <p class="hint mt-1">Cargá en <strong>Contado</strong> lo que realmente contaste o recibiste por cada medio. La diferencia se calcula contra el neto que registra el sistema.</p>
+        <div class="btn-row mt-1">
+            <button class="btn btn-ok" type="submit">GUARDAR CIERRE</button>
+        </div>
+    </form>
+</div>
+</div><!-- /tab-panel cierre -->
+
+<div class="tab-panel" hidden>
+<div class="card">
+    <div class="row row-between mb-1" style="flex-wrap:wrap;gap:8px">
+        <h2 style="margin:0">Comprobantes · <span style="text-transform:capitalize">diciembre 2026</span></h2>
+        <form method="get" class="search-form">
+            <input type="hidden" name="tab" value="comprobantes">
+            <input type="hidden" name="mes" value="2026-12">
+            <div class="search-group">
+                <input type="search" name="cq" value="" placeholder="Buscar por ticket o cliente…" aria-label="Buscar comprobantes">
+                <button class="search-go" type="submit" aria-label="Buscar" title="Buscar">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                </button>
+            </div>
+                    </form>
+    </div>
+
+    <div class="comp-summary">
+        <span class="comp-stat"><strong>2</strong> comprobantes este mes</span>
+        <span class="comp-stat"><strong>2</strong> tickets con comprobante</span>
+        <span class="comp-stat is-warn"><strong>16</strong> entregados sin comprobante</span>
+    </div>
+
+                    <div class="comp-group">
+            <div class="row row-between comp-group-head">
+                <div class="row" style="gap:12px;flex-wrap:wrap">
+                    <a class="comp-tk" href="ticket-view.html">TK-00101</a>
+                    <strong>Camisetas Algabo</strong>
+                    <span class="muted">· victor</span>                </div>
+                <div class="row" style="gap:12px;align-items:center">
+                    <span class="badge pending">En cola de impresión</span>
+                    <span class="comp-head-date">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 3v3M16 3v3"/></svg>
+                        Entrega: 11/12/2026                    </span>
+                </div>
+            </div>
+            <ul class="comp-file-list">
+                                    <li class="comp-file">
+                        <span class="comp-tag">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.5 12.6 21a5 5 0 0 1-7-7l8.4-8.4a3.4 3.4 0 0 1 4.8 4.8l-8.5 8.5a1.8 1.8 0 0 1-2.6-2.6l7.9-7.9"/></svg>
+                            Comprobante                        </span>
+                                                    <button type="button" class="comp-thumb comp-thumb-img" data-modal-open="modalComp3" title="Ver comprobante" aria-label="Ver 2e6b0a8c-905e-4e83-8766-df283c8515bd.jpg">
+                                <img src="assets/img/comprobante.svg" alt="2e6b0a8c-905e-4e83-8766-df283c8515bd.jpg" loading="lazy">
+                            </button>
+                            <button type="button" class="comp-name comp-name-btn" data-modal-open="modalComp3">2e6b0a8c-905e-4e83-8766-df283c8515bd.jpg</button>
+                                                <span class="comp-size">76 KB</span>
+                        <form class="inline-form comp-del" method="post" action="#">
+                            <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                            <input type="hidden" name="action" value="delete_file">
+                            <input type="hidden" name="file_id" value="3">
+                            <input type="hidden" name="redirect" value="finanzas-comprobantes.html">
+                            <button class="btn btn-ghost btn-sm comp-del-btn" type="submit" data-confirm="¿Eliminar este comprobante?">
+                                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9.5 7V4.8h5V7M6.5 7l.9 13h9.2l.9-13"/></svg>
+                                Quitar
+                            </button>
+                        </form>
+                    </li>
+                            </ul>
+        </div>
+                <div class="comp-group">
+            <div class="row row-between comp-group-head">
+                <div class="row" style="gap:12px;flex-wrap:wrap">
+                    <a class="comp-tk" href="ticket-view.html">TK-00100</a>
+                    <strong>Gigantografía 100</strong>
+                    <span class="muted">· Roberto Acosta</span>                </div>
+                <div class="row" style="gap:12px;align-items:center">
+                    <span class="badge ready">Listo para entregar</span>
+                    <span class="comp-head-date">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 3v3M16 3v3"/></svg>
+                        Entrega: 23/09/2026                    </span>
+                </div>
+            </div>
+            <ul class="comp-file-list">
+                                    <li class="comp-file">
+                        <span class="comp-tag">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.5 12.6 21a5 5 0 0 1-7-7l8.4-8.4a3.4 3.4 0 0 1 4.8 4.8l-8.5 8.5a1.8 1.8 0 0 1-2.6-2.6l7.9-7.9"/></svg>
+                            Comprobante                        </span>
+                                                    <button type="button" class="comp-thumb comp-thumb-img" data-modal-open="modalComp2" title="Ver comprobante" aria-label="Ver 2e6b0a8c-905e-4e83-8766-df283c8515bd.jpg">
+                                <img src="assets/img/comprobante.svg" alt="2e6b0a8c-905e-4e83-8766-df283c8515bd.jpg" loading="lazy">
+                            </button>
+                            <button type="button" class="comp-name comp-name-btn" data-modal-open="modalComp2">2e6b0a8c-905e-4e83-8766-df283c8515bd.jpg</button>
+                                                <span class="comp-size">76 KB</span>
+                        <form class="inline-form comp-del" method="post" action="#">
+                            <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">                            <input type="hidden" name="action" value="delete_file">
+                            <input type="hidden" name="file_id" value="2">
+                            <input type="hidden" name="redirect" value="finanzas-comprobantes.html">
+                            <button class="btn btn-ghost btn-sm comp-del-btn" type="submit" data-confirm="¿Eliminar este comprobante?">
+                                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9.5 7V4.8h5V7M6.5 7l.9 13h9.2l.9-13"/></svg>
+                                Quitar
+                            </button>
+                        </form>
+                    </li>
+                            </ul>
+        </div>
+            </div>
+</div><!-- /tab-panel comprobantes -->
+
+    <div class="modal-backdrop" id="modalComp3">
+        <div class="modal modal-img">
+            <h3>2e6b0a8c-905e-4e83-8766-df283c8515bd.jpg</h3>
+            <img class="comp-modal-img" src="assets/img/comprobante.svg" alt="2e6b0a8c-905e-4e83-8766-df283c8515bd.jpg">
+            <div class="modal-actions">
+                <a class="btn btn-ghost" href="#">Descargar</a>
+                <button class="btn" type="button" data-modal-close>Cerrar</button>
+            </div>
+        </div>
+    </div>
+    <div class="modal-backdrop" id="modalComp2">
+        <div class="modal modal-img">
+            <h3>2e6b0a8c-905e-4e83-8766-df283c8515bd.jpg</h3>
+            <img class="comp-modal-img" src="assets/img/comprobante.svg" alt="2e6b0a8c-905e-4e83-8766-df283c8515bd.jpg">
+            <div class="modal-actions">
+                <a class="btn btn-ghost" href="#">Descargar</a>
+                <button class="btn" type="button" data-modal-close>Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+<!-- ================== MODAL: CONFIRMAR ELIMINACIÓN ================== -->
+<div class="modal-backdrop" id="modalFinDelete">
+    <div class="modal fin-delete-modal" role="alertdialog" aria-modal="true" aria-labelledby="finDeleteTitle">
+        <div class="fin-warning-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3 2.8 19h18.4L12 3Z"/><path d="M12 9v4m0 3h.01"/></svg>
+        </div>
+        <h3 id="finDeleteTitle">¿Estás seguro de eliminar este movimiento?</h3>
+        <p class="modal-sub">El movimiento dejará de sumarse a los totales, pero quedará registrado en el historial.</p>
+        <form method="post" action="#">
+            <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">            <input type="hidden" name="action" value="fin_void">
+            <input type="hidden" name="mov_id" value="">
+            <input type="hidden" name="redirect" value="finanzas.html">
+            <label for="fin-del-motivo">Motivo de la anulación</label>
+            <input id="fin-del-motivo" type="text" name="motivo" required maxlength="500"
+                   placeholder="Ej.: carga duplicada, monto equivocado…">
+            <div class="modal-actions">
+                <button class="btn btn-ghost" type="button" data-modal-close>CANCELAR</button>
+                <button class="btn btn-bad" type="submit">SÍ, ELIMINAR</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- ================== MODAL: EDITAR MOVIMIENTO ================== -->
+<div class="modal-backdrop" id="modalFinEdit">
+    <div class="modal">
+        <h3>Editar movimiento</h3>
+        <p class="modal-sub" id="finEditSenaNote" hidden>Esta seña está vinculada al ticket: el importe también se actualizará en el ticket.</p>
+        <form method="post" action="#">
+            <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">            <input type="hidden" name="action" value="fin_edit">
+            <input type="hidden" name="mov_id">
+            <input type="hidden" name="redirect" value="finanzas.html">
+
+            <label for="fin-edit-categoria">Categoría</label>
+            <select id="fin-edit-categoria" name="categoria" required>
+                <optgroup label="Ingresos">
+                                            <option value="venta_ticket">Venta (ticket)</option>
+                                            <option value="venta_manual">Venta manual</option>
+                                            <option value="otro_ingreso">Otro ingreso</option>
+                                    </optgroup>
+                <optgroup label="Egresos">
+                                            <option value="insumo">Insumo / material</option>
+                                            <option value="sueldo">Sueldo</option>
+                                            <option value="retiro">Retiro</option>
+                                            <option value="gasto_fijo">Gasto fijo</option>
+                                            <option value="otro_egreso">Otro egreso</option>
+                                    </optgroup>
+            </select>
+
+            <label for="fin-edit-monto">Monto</label>
+            <input id="fin-edit-monto" type="number" name="monto" step="0.01" min="0.01" required inputmode="decimal">
+
+            <label for="fin-edit-fecha">Fecha</label>
+            <input id="fin-edit-fecha" type="date" name="fecha" required>
+
+            <label for="fin-edit-medio">Medio de pago</label>
+            <select id="fin-edit-medio" name="medio_pago">
+                <option value="">Sin especificar</option>
+                                    <option value="efectivo">Efectivo</option>
+                                    <option value="transferencia">Transferencia</option>
+                                    <option value="mercadopago">MercadoPago</option>
+                                    <option value="tarjeta">Tarjeta</option>
+                                    <option value="otro">Otro</option>
+                            </select>
+
+            <label for="fin-edit-cliente">Cliente (opcional)</label>
+            <input id="fin-edit-cliente" type="text" name="cliente" maxlength="120">
+
+            <label for="fin-edit-descripcion">Descripción (opcional)</label>
+            <input id="fin-edit-descripcion" type="text" name="descripcion" maxlength="150">
+
+            <label for="fin-edit-motivo">Motivo del cambio</label>
+            <input id="fin-edit-motivo" type="text" name="motivo" required maxlength="500"
+                   placeholder="Ej.: monto mal cargado, corrección de fecha…">
+
+            <div class="modal-actions">
+                <button class="btn btn-ghost" type="button" data-modal-close>CANCELAR</button>
+                <button class="btn btn-ok" type="submit">GUARDAR CAMBIOS</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- ================== MODAL: NUEVO MOVIMIENTO ================== -->
+<div class="modal-backdrop" id="modalMov">
+    <div class="modal">
+        <h3>Nuevo movimiento</h3>
+        <p class="modal-sub">Cargá un ingreso o egreso de caja que no proviene de un ticket.</p>
+        <form method="post" action="#">
+            <input type="hidden" name="csrf_token" value="682fae1d1a42568277d0c102622dc9b1c1b649b6c129e6dbea58259f7f6df0cb">            <input type="hidden" name="action" value="fin_add">
+            <input type="hidden" name="redirect" value="finanzas.html">
+
+            <label>Categoría</label>
+            <select name="categoria" required>
+                <optgroup label="Ingresos">
+                                            <option value="venta_ticket">Venta (ticket)</option>
+                                            <option value="venta_manual">Venta manual</option>
+                                            <option value="otro_ingreso">Otro ingreso</option>
+                                    </optgroup>
+                <optgroup label="Egresos">
+                                            <option value="insumo">Insumo / material</option>
+                                            <option value="sueldo">Sueldo</option>
+                                            <option value="retiro">Retiro</option>
+                                            <option value="gasto_fijo">Gasto fijo</option>
+                                            <option value="otro_egreso">Otro egreso</option>
+                                    </optgroup>
+            </select>
+
+            <label>Monto</label>
+            <input type="number" name="monto" step="0.01" min="0.01" required inputmode="decimal" placeholder="0,00">
+
+            <label>Fecha</label>
+            <input type="date" name="fecha" value="2026-12-28">
+
+            <label>Medio de pago</label>
+            <select name="medio_pago">
+                                    <option value="efectivo">Efectivo</option>
+                                    <option value="transferencia">Transferencia</option>
+                                    <option value="mercadopago">MercadoPago</option>
+                                    <option value="tarjeta">Tarjeta</option>
+                                    <option value="otro">Otro</option>
+                            </select>
+
+            <label>Cliente (opcional)</label>
+            <input type="text" name="cliente" maxlength="120" placeholder="Nombre del cliente">
+
+            <label>Descripción (opcional)</label>
+            <input type="text" name="descripcion" maxlength="150" placeholder="Ej.: venta de remera, compra de tela…">
+
+            <div class="modal-actions">
+                <button class="btn btn-ghost" type="button" data-modal-close>CANCELAR</button>
+                <button class="btn btn-ok" type="submit">GUARDAR MOVIMIENTO</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+        </main>
+    </div>
+</div>
+<div class="overlay" id="overlay"></div>
+<script src="assets/js/demo.js"></script>
+<script src="assets/js/app.js?v=32"></script>
+</body>
+</html>

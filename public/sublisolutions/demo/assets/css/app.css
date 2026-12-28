@@ -231,6 +231,13 @@ h1,h2,h3 { margin: 0 0 .6rem; }
     animation: pulse 2s infinite;
 }
 @keyframes pulse { 0%,100%{ box-shadow:0 0 0 0 rgba(230,167,0,.5);} 50%{ box-shadow:0 0 0 8px rgba(230,167,0,0);} }
+/* En escritorio el indicador de control es una píldora con texto: el ícono y el
+   contador en badge solo aparecen en mobile (ver media query). */
+.control-pill-ico, .control-pill-badge { display: none; }
+.control-pill-ico svg {
+    width: 19px; height: 19px; fill: none; stroke: currentColor;
+    stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round;
+}
 
 .hamburger {
     display: none; background: none; border: none; font-size: 1.5rem; color: var(--navy); cursor: pointer;
@@ -866,6 +873,20 @@ html[data-ticket-view="table"] .view-cards { display: none; }
     .hamburger { display: block; }
     .overlay.open { display: block; position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 55; }
     .user-menu-name { display: none; }
+    /* Control en mobile: icono redondo (tipo campana) manteniendo el color y
+       estilo de control (amarillo) con el contador en badge. */
+    .control-pill {
+        position: relative; display: inline-flex; align-items: center; justify-content: center;
+        width: 40px; height: 32px; padding: 0;
+    }
+    .control-pill-text { display: none; }
+    .control-pill-ico { display: inline-flex; }
+    .control-pill-badge {
+        display: inline-block; position: absolute; top: -5px; right: -5px;
+        min-width: 17px; height: 17px; padding: 0 5px; border-radius: 999px;
+        background: var(--bad); color: #fff; font-size: .66rem; font-weight: 700;
+        line-height: 17px; text-align: center; box-shadow: 0 0 0 2px var(--warn);
+    }
     .kpi-grid { grid-template-columns: repeat(2,1fr); }
     .ticket-cards { grid-template-columns: 1fr; }
     .page-title { font-size: 1.05rem; }
@@ -1509,6 +1530,9 @@ table.data td.num { text-align: right; font-variant-numeric: tabular-nums; }
 .kpi.k-cli-wa   { --c1:#22c55e; --c2:#15803d; }
 .kpi.k-cli-mail { --c1:#8b5cf6; --c2:#6d28d9; }
 .kpi.k-cli-off  { --c1:#64748b; --c2:#334155; }
+/* Tarjetas de Clientes clicables: etiqueta corta y estado de filtro activo. */
+.kpi-lbl .lbl-sm { display: none; }
+.kpi.is-active { box-shadow: inset 0 0 0 2px rgba(255,255,255,.92), 0 8px 18px rgba(15,23,42,.18); }
 
 .clientes-toolbar { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; }
 .clientes-toolbar .clientes-search { flex: 1 1 260px; display: flex; gap: 8px; align-items: center; min-width: 0; }
@@ -1528,6 +1552,7 @@ table.data td.num { text-align: right; font-variant-numeric: tabular-nums; }
 .clientes-actions .btn { gap: 6px; }
 .clientes-actions .btn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .clientes-baja-btn { color: var(--bad); }
+.clientes-delete-btn { color: var(--bad); }
 
 /* Buscador de cliente (combobox propio del alta/edición de ticket) */
 .cli-combo { position: relative; }
@@ -1553,10 +1578,111 @@ table.data td.num { text-align: right; font-variant-numeric: tabular-nums; }
 }
 
 @media (max-width: 760px) {
-    .kpi-grid.clientes-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    /* En mobile las 4 métricas de Clientes se muestran como pills en una sola
+       línea (scroll horizontal si no entran), conservando el color de cada una. */
+    .kpi-grid.clientes-kpi-grid {
+        display: flex; flex-wrap: nowrap; gap: 8px;
+        overflow-x: auto; -webkit-overflow-scrolling: touch;
+        padding-bottom: 2px; scrollbar-width: none;
+    }
+    .kpi-grid.clientes-kpi-grid::-webkit-scrollbar { display: none; }
+    .clientes-kpi-grid .kpi {
+        flex: 0 0 auto;
+        display: inline-flex; align-items: center; gap: 7px;
+        padding: 8px 13px; border-radius: 999px; box-shadow: none;
+    }
+    .clientes-kpi-grid .kpi:not(.is-active):hover { transform: none; box-shadow: none; }
+    .clientes-kpi-grid .kpi.is-active { box-shadow: inset 0 0 0 2px rgba(255,255,255,.95); }
+    .clientes-kpi-grid .kpi .kpi-num { font-size: 1.05rem; }
+    .clientes-kpi-grid .kpi .kpi-lbl {
+        margin: 0; padding: 0; border-top: 0;
+        font-size: .8rem; font-weight: 600;
+        text-transform: none; letter-spacing: 0; white-space: nowrap;
+    }
+    .clientes-kpi-grid .kpi .kpi-lbl .lbl-lg { display: none; }
+    .clientes-kpi-grid .kpi .kpi-lbl .lbl-sm { display: inline; }
+    .clientes-kpi-grid .kpi-icon { display: none; }
     .clientes-actions .btn span { display: none; }
     .clientes-actions .btn { padding: 10px; }
+    /* En mobile el botón de alta ocupa todo el ancho de la barra. */
+    .clientes-toolbar .clientes-new-btn { flex: 1 1 100%; width: 100%; }
 }
+
+/* ============================================================
+   RESPALDOS
+   ============================================================ */
+/* Tarjetas de estado: reutilizan .kpi con gradientes propios */
+.kpi.k-bk-ok   { --c1:#22c55e; --c2:#15803d; }
+.kpi.k-bk-warn { --c1:#f59e0b; --c2:#b45309; }
+.kpi.k-bk-info { --c1:#3b82f6; --c2:#1d4ed8; }
+.kpi.k-bk-mut  { --c1:#64748b; --c2:#334155; }
+.bk-grid .kpi-num { font-size: 1.7rem; }
+
+/* Restaurar: acción destructiva */
+.card-danger { border-left: 5px solid var(--bad); }
+.card-danger .card-h svg { stroke: var(--bad); }
+
+/* Confirmación de restauración */
+.bk-confirm {
+    display: flex; align-items: flex-start; gap: 9px;
+    margin-top: 14px; font-size: .88rem; font-weight: 600; color: var(--navy);
+    cursor: pointer;
+}
+.bk-confirm input { width: auto; margin-top: 2px; flex: 0 0 auto; }
+
+/* Bloque plegable de cPanel */
+.bk-details summary {
+    cursor: pointer; font-weight: 700; font-size: 1.02rem; color: var(--navy);
+    display: flex; align-items: center; gap: 8px; list-style: none;
+}
+.bk-details summary::-webkit-details-marker { display: none; }
+.bk-details summary::after {
+    content: '+'; margin-left: auto; line-height: 1;
+    font-size: 1.35rem; font-weight: 600; color: var(--muted);
+}
+.bk-details[open] summary::after { content: '−'; }
+.bk-details > *:not(summary) { margin-top: 12px; }
+
+/* Rutas de archivos */
+.bk-paths { display: grid; gap: 8px; }
+.bk-paths > div { min-width: 0; background: #f6f9fc; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+.bk-paths span { display: block; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+.bk-paths code { display: block; margin-top: 4px; font-size: .85rem; color: var(--navy); word-break: break-all; }
+[data-theme="dark"] .bk-paths > div { background: #101a2b; }
+
+/* Comandos del cron (caja con botón Copiar) */
+.bk-cmd {
+    display: flex; align-items: center; gap: 10px;
+    background: #f6f9fc; border: 1px solid var(--line); border-radius: 10px;
+    padding: 8px 8px 8px 12px;
+}
+.bk-cmd code {
+    flex: 1 1 auto; min-width: 0; padding: 4px 0;
+    font-size: .82rem; color: var(--navy);
+    white-space: nowrap; overflow-x: auto;
+}
+.bk-cmd .btn { flex: 0 0 auto; }
+
+/* Acciones del bloque automático */
+.bk-cmd-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 16px; }
+.bk-cmd-actions form { margin: 0; }
+
+/* Selector de retención */
+.bk-keep { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0; }
+
+/* Lista de respaldos guardados en el servidor */
+.bk-list { display: grid; gap: 8px; }
+.bk-item {
+    display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+    background: #f6f9fc; border: 1px solid var(--line); border-radius: 10px;
+    padding: 10px 12px;
+}
+.bk-item-info { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.bk-item-info strong { font-size: .9rem; color: var(--navy); word-break: break-all; }
+.bk-item-actions { flex: 0 0 auto; display: flex; align-items: center; gap: 8px; }
+.bk-item-actions form { margin: 0; }
+[data-theme="dark"] .bk-cmd,
+[data-theme="dark"] .bk-item { background: #101a2b; }
 
 /* ============================================================
    TEMA OSCURO

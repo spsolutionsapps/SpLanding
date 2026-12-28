@@ -10,7 +10,6 @@
     * { box-sizing:border-box; }
     body { margin:0; font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:var(--bg); color:#1c2b3a; }
     .wrap { max-width:720px; margin:0 auto; padding:22px 16px 50px; }
-    .demo-ribbon{display:block;text-align:center;background:#ffb703;color:#3a2a00;font-size:.72rem;font-weight:800;letter-spacing:.12em;padding:7px 10px;border-radius:999px;max-width:220px;margin:0 auto 14px}
     .head { background:#000; color:#fff; border-radius:16px; padding:28px 24px; text-align:center; box-shadow:0 12px 34px rgba(0,0,0,.32); }
     .head .logo { display:block; margin:0 auto 16px; max-width:190px; width:62%; height:auto; }
     .head h1 { margin:0; font-size:1.25rem; font-weight:700; }
@@ -38,63 +37,62 @@
     .notice-s { margin-top:8px; font-size:1.02rem; font-weight:600; color:#7a5b00; }
     .obs { margin-top:14px; padding:12px 14px; background:#f6f8fb; border:1px solid var(--line); border-radius:10px; font-size:.94rem; line-height:1.45; word-break:break-word; }
     .obs-t { font-weight:700; color:#64758a; font-size:.78rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px; }
+    .notfound { text-align:center; padding:60px 20px; color:#64758a; }
     .foot { text-align:center; color:#8a99ab; font-size:.8rem; margin-top:24px; }
 </style>
 </head>
 <body>
 <div class="wrap">
-    <span class="demo-ribbon">VERSIÓN DEMO</span>
     <div class="head">
-        <img class="logo" src="logo-torcuato.png" alt="TorcuatoSublimacion">
-        <h1>Seguimiento de tu pedido</h1>
+                    <img class="logo" src="../logo-torcuato.png" alt="TorcuatoSublimacion">
+                <h1>Seguimiento de tu pedido</h1>
     </div>
 
-    <div class="card">
-        <div class="rowx" style="border-bottom:none;padding-top:0">
-            <span style="font-weight:800;font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--navy);font-size:1.15rem">TK-1035</span>
-            <span class="badge ready">Listo para entregar</span>
+            <div class="card">
+            <div class="rowx" style="border-bottom:none;padding-top:0">
+                <span style="font-weight:800;font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--navy);font-size:1.15rem">TK-00086</span>
+                <span class="badge warning">En control</span>
+            </div>
+            <h2 style="margin-top:8px">Menú laminado 86</h2>
+
+                            <div class="msg-warn mt-1">Tu pedido está en revisión final de calidad.</div>
+            
+            <div class="progress"><span style="width:50%"></span></div>
+            <div class="steps">
+                                    <span class="s on"></span>
+                                    <span class="s on"></span>
+                                    <span class="s cur"></span>
+                                    <span class="s "></span>
+                                    <span class="s "></span>
+                            </div>
+            <p class="foot" style="margin-top:10px">Etapa actual: <strong>En control</strong></p>
         </div>
-        <h2 style="margin-top:8px">Tazas sublimadas con logo</h2>
 
-        <div class="msg-ok" style="margin-top:8px">✅ ¡Tu pedido está listo para entregar!</div>
+        <div class="card">
+            <div class="rows">
+                                    <div class="rowx"><span>Cliente</span><strong>Emiliano Gómez</strong></div>
+                                <div class="rowx"><span>Tipo de trabajo</span><strong>Impresión de papel</strong></div>
+                                    <div class="rowx"><span>Cantidad</span><strong>50 rollo</strong></div>
+                                <div class="rowx"><span>Fecha de ingreso</span><strong>03/11/2026</strong></div>
+                <div class="rowx"><span>Entrega estimada</span><strong>14/11/2026</strong></div>
+                                                    <div class="rowx"><span>Saldo pendiente</span><strong>$41.300,00</strong></div>
+                            </div>
+                            <div class="obs">
+                    <div class="obs-t">Observación</div>
+                    <div>Entregar antes del evento.</div>
+                </div>
+                    </div>
 
-        <div class="progress"><span style="width:83%"></span></div>
-        <div class="steps">
-            <span class="s on"></span>
-            <span class="s on"></span>
-            <span class="s on"></span>
-            <span class="s on"></span>
-            <span class="s on"></span>
-            <span class="s cur"></span>
-            <span class="s"></span>
+        <div class="notice">
+            <div class="notice-h">Entregas de 14hs a 18hs</div>
+            <div class="notice-s">Consultar por WhatsApp antes de venir al taller</div>
         </div>
-        <p class="foot" style="margin-top:10px">Etapa actual: <strong>Listo para entregar</strong></p>
-    </div>
-
-    <div class="card">
-        <div class="rows">
-            <div class="rowx"><span>Cliente</span><strong>Gimnasio FitZone</strong></div>
-            <div class="rowx"><span>Tipo de trabajo</span><strong>Sublimación por metro</strong></div>
-            <div class="rowx"><span>Cantidad</span><strong>60 unidad</strong></div>
-            <div class="rowx"><span>Fecha de ingreso</span><strong>11/12/2026</strong></div>
-            <div class="rowx"><span>Entrega estimada</span><strong>19/12/2026</strong></div>
-        </div>
-        <div class="obs">
-            <div class="obs-t">Observación</div>
-            <div>12 tazas con logo institucional y 48 con nombres individuales.</div>
-        </div>
-    </div>
-
-    <div class="notice">
-        <div class="notice-h">Entregas de 14hs a 18hs</div>
-        <div class="notice-s">Consultar por WhatsApp antes de venir al taller</div>
-    </div>
-
+    
     <p class="foot">TorcuatoSublimacion · Sistema de gestión de producción</p>
     <p class="foot" style="margin-top:6px;font-size:.72rem">
-        Esta es una vista de demostración. Desarrollado por
-        <a href="https://www.spsolutions.app/" target="_blank" rel="noopener" style="color:#8a99ab;text-decoration:underline">SpSolutions</a>
+        Desarrollado por <a href="https://www.spsolutions.app/" target="_blank" rel="noopener" style="color:#8a99ab;text-decoration:underline">SpSolutions</a>
     </p>
 </div>
+<script src="assets/js/demo.js"></script>
 </body>
 </html>
